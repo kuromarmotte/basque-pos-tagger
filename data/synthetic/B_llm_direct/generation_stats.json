@@ -1,0 +1,9 @@
+{
+  "generated": 104,
+  "valid": 101,
+  "invalid": 3,
+  "duplicates": 15,
+  "batches": 11,
+  "accepted": 200,
+  "unique_ratio": 1.9230769230769231
+}

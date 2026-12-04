@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -12,3 +13,9 @@ venv/
 
 # OS
 .DS_Store
+
+# Raw UD corpus (download separately)
+data/raw/
+
+# Model weights (too large for regular Git)
+pos_tagger_configs/*/model.safetensors

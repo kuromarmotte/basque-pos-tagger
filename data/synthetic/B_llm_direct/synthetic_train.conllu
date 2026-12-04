@@ -1,0 +1,2491 @@
+# sent_id = synthetic-1
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiribidean	_	PROPN	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	dugu	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	gizarte	_	NOUN	_	_	_	_	_	_
+7	harrigarria	_	ADJ	_	_	_	_	_	_
+8	dugu	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-2
+1	Hiri	_	NOUN	_	_	_	_	_	_
+2	herritar	_	NOUN	_	_	_	_	_	_
+3	guztiak	_	PRON	_	_	_	_	_	_
+4	harrigarri	_	ADJ	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	gazteak	_	NOUN	_	_	_	_	_	_
+8	erakuskuntza	_	NOUN	_	_	_	_	_	_
+9	jartzen	_	VERB	_	_	_	_	_	_
+10	dute	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-3
+1	Guzti	_	NUM	_	_	_	_	_	_
+2	hiri	_	NOUN	_	_	_	_	_	_
+3	herritar	_	NOUN	_	_	_	_	_	_
+4	ekintza	_	NOUN	_	_	_	_	_	_
+5	tzar	_	VERB	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	laborategi	_	NOUN	_	_	_	_	_	_
+9	herritar	_	NOUN	_	_	_	_	_	_
+10	labora	_	NOUN	_	_	_	_	_	_
+11	dute	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-4
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiribidean	_	PROPN	_	_	_	_	_	_
+3	hiri	_	NOUN	_	_	_	_	_	_
+4	herritar	_	NOUN	_	_	_	_	_	_
+5	harrigarri	_	ADJ	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	hiri	_	NOUN	_	_	_	_	_	_
+9	herritar	_	NOUN	_	_	_	_	_	_
+10	labora	_	NOUN	_	_	_	_	_	_
+11	dute	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-5
+1	Ez	_	PART	_	_	_	_	_	_
+2	dago	_	VERB	_	_	_	_	_	_
+3	herritar	_	NOUN	_	_	_	_	_	_
+4	erakuskuntza	_	NOUN	_	_	_	_	_	_
+5	jartzen	_	VERB	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	hiri	_	NOUN	_	_	_	_	_	_
+9	herritar	_	NOUN	_	_	_	_	_	_
+10	labora	_	NOUN	_	_	_	_	_	_
+11	dute	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-6
+1	Hiri	_	NOUN	_	_	_	_	_	_
+2	herritar	_	NOUN	_	_	_	_	_	_
+3	guztiak	_	PRON	_	_	_	_	_	_
+4	labora	_	NOUN	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hiri	_	NOUN	_	_	_	_	_	_
+8	herritar	_	NOUN	_	_	_	_	_	_
+9	harrigarri	_	ADJ	_	_	_	_	_	_
+10	dute	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-7
+1	Herritar	_	NOUN	_	_	_	_	_	_
+2	guztiak	_	PRON	_	_	_	_	_	_
+3	harrigarri	_	ADJ	_	_	_	_	_	_
+4	dute	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hiri	_	NOUN	_	_	_	_	_	_
+7	herritar	_	NOUN	_	_	_	_	_	_
+8	labora	_	NOUN	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-8
+1	Ez	_	PART	_	_	_	_	_	_
+2	dago	_	VERB	_	_	_	_	_	_
+3	herritar	_	NOUN	_	_	_	_	_	_
+4	labora	_	NOUN	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	gazteak	_	NOUN	_	_	_	_	_	_
+8	labora	_	NOUN	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-9
+1	Herritar	_	NOUN	_	_	_	_	_	_
+2	guztiak	_	PRON	_	_	_	_	_	_
+3	labora	_	NOUN	_	_	_	_	_	_
+4	dute	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hiri	_	NOUN	_	_	_	_	_	_
+7	herritar	_	NOUN	_	_	_	_	_	_
+8	harrigarri	_	ADJ	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-10
+1	Hirian	_	NOUN	_	_	_	_	_	_
+2	herritar	_	NOUN	_	_	_	_	_	_
+3	guztiak	_	PRON	_	_	_	_	_	_
+4	labora	_	NOUN	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hiri	_	NOUN	_	_	_	_	_	_
+8	herritar	_	NOUN	_	_	_	_	_	_
+9	harrigarri	_	ADJ	_	_	_	_	_	_
+10	dute	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-11
+1	Gauza	_	NOUN	_	_	_	_	_	_
+2	bat	_	DET	_	_	_	_	_	_
+3	ez	_	PART	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	hemen	_	PRON	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-12
+1	Zer	_	DET	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	da	_	AUX	_	_	_	_	_	_
+4	hemen	_	PRON	_	_	_	_	_	_
+5	?	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-13
+1	Gizakia	_	NOUN	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	herritarren	_	NOUN	_	_	_	_	_	_
+4	ondokoa	_	NOUN	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-14
+1	Bai	_	INTJ	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	guztiak	_	NOUN	_	_	_	_	_	_
+4	zizkizun	_	VERB	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-15
+1	Gauza	_	NOUN	_	_	_	_	_	_
+2	bat	_	DET	_	_	_	_	_	_
+3	hemen	_	PRON	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-16
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	bat	_	DET	_	_	_	_	_	_
+3	hemen	_	PRON	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-17
+1	Mugarri	_	NOUN	_	_	_	_	_	_
+2	hiriaren	_	NOUN	_	_	_	_	_	_
+3	guztiak	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-18
+1	Nahi	_	VERB	_	_	_	_	_	_
+2	dugu	_	AUX	_	_	_	_	_	_
+3	eskerrik',	_	AUX	_	_	_	_	_	_
+4	zuek	_	PRON	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-19
+1	Zer	_	DET	_	_	_	_	_	_
+2	ez	_	PART	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	hemen	_	PRON	_	_	_	_	_	_
+5	?	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-20
+1	Guztiak	_	NOUN	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	hemen	_	PRON	_	_	_	_	_	_
+4	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-21
+1	Euskal	_	ADJ	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	hitzak	_	NOUN	_	_	_	_	_	_
+4	gertatzen	_	VERB	_	_	_	_	_	_
+5	du	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hitz	_	NOUN	_	_	_	_	_	_
+8	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+9	dira	_	VERB	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-22
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	beste	_	PRON	_	_	_	_	_	_
+3	lortzen	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	hitz	_	NOUN	_	_	_	_	_	_
+6	zorrotzak	_	ADJ	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	hitz	_	NOUN	_	_	_	_	_	_
+9	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-23
+1	Gizarte	_	NOUN	_	_	_	_	_	_
+2	ekintzaileak	_	NOUN	_	_	_	_	_	_
+3	hitzak	_	NOUN	_	_	_	_	_	_
+4	hitz	_	NOUN	_	_	_	_	_	_
+5	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+6	dira	_	VERB	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	hitz	_	NOUN	_	_	_	_	_	_
+9	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+10	hiztzen	_	VERB	_	_	_	_	_	_
+11	duzu	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-24
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+3	hiztzen	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+8	hiztzen	_	VERB	_	_	_	_	_	_
+9	duzu	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-25
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+3	hiztzen	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+8	hiztzen	_	VERB	_	_	_	_	_	_
+9	duzu	_	AUX	_	_	_	_	_	_
+10	besterik	_	ADV	_	_	_	_	_	_
+11	ez	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-26
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+3	hiztzen	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+8	hiztzen	_	VERB	_	_	_	_	_	_
+9	duzu	_	AUX	_	_	_	_	_	_
+10	eta	_	CCONJ	_	_	_	_	_	_
+11	hitz	_	NOUN	_	_	_	_	_	_
+12	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+13	hiztzen	_	VERB	_	_	_	_	_	_
+14	duzu	_	AUX	_	_	_	_	_	_
+15	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-27
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+3	hiztzen	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+8	hiztzen	_	VERB	_	_	_	_	_	_
+9	duzu	_	AUX	_	_	_	_	_	_
+10	eta	_	CCONJ	_	_	_	_	_	_
+11	hitz	_	NOUN	_	_	_	_	_	_
+12	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+13	hiztzen	_	VERB	_	_	_	_	_	_
+14	duzu	_	AUX	_	_	_	_	_	_
+15	eta	_	CCONJ	_	_	_	_	_	_
+16	hitz	_	NOUN	_	_	_	_	_	_
+17	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+18	hiztzen	_	VERB	_	_	_	_	_	_
+19	duzu	_	AUX	_	_	_	_	_	_
+20	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-28
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+3	hiztzen	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+8	hiztzen	_	VERB	_	_	_	_	_	_
+9	duzu	_	AUX	_	_	_	_	_	_
+10	eta	_	CCONJ	_	_	_	_	_	_
+11	hitz	_	NOUN	_	_	_	_	_	_
+12	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+13	hiztzen	_	VERB	_	_	_	_	_	_
+14	duzu	_	AUX	_	_	_	_	_	_
+15	eta	_	CCONJ	_	_	_	_	_	_
+16	hitz	_	NOUN	_	_	_	_	_	_
+17	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+18	hiztzen	_	VERB	_	_	_	_	_	_
+19	duzu	_	AUX	_	_	_	_	_	_
+20	eta	_	CCONJ	_	_	_	_	_	_
+21	hitz	_	NOUN	_	_	_	_	_	_
+22	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+23	hiztzen	_	VERB	_	_	_	_	_	_
+24	duzu	_	AUX	_	_	_	_	_	_
+25	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-29
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+3	hiztzen	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+8	hiztzen	_	VERB	_	_	_	_	_	_
+9	duzu	_	AUX	_	_	_	_	_	_
+10	eta	_	CCONJ	_	_	_	_	_	_
+11	hitz	_	NOUN	_	_	_	_	_	_
+12	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+13	hiztzen	_	VERB	_	_	_	_	_	_
+14	duzu	_	AUX	_	_	_	_	_	_
+15	eta	_	CCONJ	_	_	_	_	_	_
+16	hitz	_	NOUN	_	_	_	_	_	_
+17	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+18	hiztzen	_	VERB	_	_	_	_	_	_
+19	duzu	_	AUX	_	_	_	_	_	_
+20	eta	_	CCONJ	_	_	_	_	_	_
+21	hitz	_	NOUN	_	_	_	_	_	_
+22	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+23	hiztzen	_	VERB	_	_	_	_	_	_
+24	duzu	_	AUX	_	_	_	_	_	_
+25	eta	_	CCONJ	_	_	_	_	_	_
+26	hitz	_	NOUN	_	_	_	_	_	_
+27	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+28	hiztzen	_	VERB	_	_	_	_	_	_
+29	duzu	_	AUX	_	_	_	_	_	_
+30	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-30
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+3	hiztzen	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+8	hiztzen	_	VERB	_	_	_	_	_	_
+9	duzu	_	AUX	_	_	_	_	_	_
+10	eta	_	CCONJ	_	_	_	_	_	_
+11	hitz	_	NOUN	_	_	_	_	_	_
+12	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+13	hiztzen	_	VERB	_	_	_	_	_	_
+14	duzu	_	AUX	_	_	_	_	_	_
+15	eta	_	CCONJ	_	_	_	_	_	_
+16	hitz	_	NOUN	_	_	_	_	_	_
+17	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+18	hiztzen	_	VERB	_	_	_	_	_	_
+19	duzu	_	AUX	_	_	_	_	_	_
+20	eta	_	CCONJ	_	_	_	_	_	_
+21	hitz	_	NOUN	_	_	_	_	_	_
+22	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+23	hiztzen	_	VERB	_	_	_	_	_	_
+24	duzu	_	AUX	_	_	_	_	_	_
+25	eta	_	CCONJ	_	_	_	_	_	_
+26	hitz	_	NOUN	_	_	_	_	_	_
+27	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+28	hiztzen	_	VERB	_	_	_	_	_	_
+29	duzu	_	AUX	_	_	_	_	_	_
+30	eta	_	CCONJ	_	_	_	_	_	_
+31	hitz	_	NOUN	_	_	_	_	_	_
+32	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+33	hiztzen	_	VERB	_	_	_	_	_	_
+34	duzu	_	AUX	_	_	_	_	_	_
+35	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-31
+1	"	_	PUNCT	_	_	_	_	_	_
+2	Hitz	_	NOUN	_	_	_	_	_	_
+3	bat	_	NUM	_	_	_	_	_	_
+4	esandakoa	_	VERB	_	_	_	_	_	_
+5	zen	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hitz	_	NOUN	_	_	_	_	_	_
+8	bat	_	NUM	_	_	_	_	_	_
+9	esandakoa	_	VERB	_	_	_	_	_	_
+10	zen	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	hitz	_	NOUN	_	_	_	_	_	_
+13	bat	_	NUM	_	_	_	_	_	_
+14	esandakoa	_	VERB	_	_	_	_	_	_
+15	zen	_	AUX	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-32
+1	"	_	PUNCT	_	_	_	_	_	_
+2	Gizakia	_	NOUN	_	_	_	_	_	_
+3	bat	_	NUM	_	_	_	_	_	_
+4	esandakoa	_	VERB	_	_	_	_	_	_
+5	zen	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	gizakia	_	NOUN	_	_	_	_	_	_
+8	bat	_	NUM	_	_	_	_	_	_
+9	esandakoa	_	VERB	_	_	_	_	_	_
+10	zen	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	gizakia	_	NOUN	_	_	_	_	_	_
+13	bat	_	NUM	_	_	_	_	_	_
+14	esandakoa	_	VERB	_	_	_	_	_	_
+15	zen	_	AUX	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-33
+1	"	_	PUNCT	_	_	_	_	_	_
+2	Zientzia	_	NOUN	_	_	_	_	_	_
+3	bat	_	NUM	_	_	_	_	_	_
+4	esandakoa	_	VERB	_	_	_	_	_	_
+5	zen	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	zientzia	_	NOUN	_	_	_	_	_	_
+8	bat	_	NUM	_	_	_	_	_	_
+9	esandakoa	_	VERB	_	_	_	_	_	_
+10	zen	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	zientzia	_	NOUN	_	_	_	_	_	_
+13	bat	_	NUM	_	_	_	_	_	_
+14	esandakoa	_	VERB	_	_	_	_	_	_
+15	zen	_	AUX	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-34
+1	"	_	PUNCT	_	_	_	_	_	_
+2	Aholkua	_	NOUN	_	_	_	_	_	_
+3	bat	_	NUM	_	_	_	_	_	_
+4	esandakoa	_	VERB	_	_	_	_	_	_
+5	zen	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	aholkua	_	NOUN	_	_	_	_	_	_
+8	bat	_	NUM	_	_	_	_	_	_
+9	esandakoa	_	VERB	_	_	_	_	_	_
+10	zen	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	aholkua	_	NOUN	_	_	_	_	_	_
+13	bat	_	NUM	_	_	_	_	_	_
+14	esandakoa	_	VERB	_	_	_	_	_	_
+15	zen	_	AUX	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-35
+1	"	_	PUNCT	_	_	_	_	_	_
+2	Gizarte	_	NOUN	_	_	_	_	_	_
+3	bat	_	NUM	_	_	_	_	_	_
+4	esandakoa	_	VERB	_	_	_	_	_	_
+5	zen	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	gizarte	_	NOUN	_	_	_	_	_	_
+8	bat	_	NUM	_	_	_	_	_	_
+9	esandakoa	_	VERB	_	_	_	_	_	_
+10	zen	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	gizarte	_	NOUN	_	_	_	_	_	_
+13	bat	_	NUM	_	_	_	_	_	_
+14	esandakoa	_	VERB	_	_	_	_	_	_
+15	zen	_	AUX	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-36
+1	Zientzialariak	_	PROPN	_	_	_	_	_	_
+2	hiztegiak	_	NOUN	_	_	_	_	_	_
+3	bidea	_	NOUN	_	_	_	_	_	_
+4	lortu	_	VERB	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	gaur	_	ADV	_	_	_	_	_	_
+7	hiztegi	_	NOUN	_	_	_	_	_	_
+8	harrigarri	_	ADJ	_	_	_	_	_	_
+9	dela	_	NOUN	_	_	_	_	_	_
+10	espezialisten	_	NOUN	_	_	_	_	_	_
+11	eskuetan	_	ADP	_	_	_	_	_	_
+12	utzi	_	VERB	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-37
+1	Euskal	_	ADJ	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	egiteko	_	VERB	_	_	_	_	_	_
+4	laborategiak	_	NOUN	_	_	_	_	_	_
+5	sortu	_	VERB	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	gaur	_	ADV	_	_	_	_	_	_
+8	gizarte	_	NOUN	_	_	_	_	_	_
+9	hizkuntza	_	NOUN	_	_	_	_	_	_
+10	bidea	_	NOUN	_	_	_	_	_	_
+11	lortu	_	VERB	_	_	_	_	_	_
+12	dute	_	AUX	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-38
+1	Euskal	_	ADJ	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	hiztegiak	_	NOUN	_	_	_	_	_	_
+4	sortu	_	VERB	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	gaur	_	ADV	_	_	_	_	_	_
+7	hiztegi	_	NOUN	_	_	_	_	_	_
+8	harrigarri	_	ADJ	_	_	_	_	_	_
+9	dela	_	NOUN	_	_	_	_	_	_
+10	espezialisten	_	NOUN	_	_	_	_	_	_
+11	eskuetan	_	ADP	_	_	_	_	_	_
+12	utzi	_	VERB	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-39
+1	Ongi	_	ADJ	_	_	_	_	_	_
+2	baliokidea	_	NOUN	_	_	_	_	_	_
+3	ez	_	ADV	_	_	_	_	_	_
+4	du	_	AUX	_	_	_	_	_	_
+5	hurrengo	_	ADJ	_	_	_	_	_	_
+6	ikuspegi	_	NOUN	_	_	_	_	_	_
+7	hain',	_	PUNCT	_	_	_	_	_	_
+8	zuzena	_	ADJ	_	_	_	_	_	_
+9	da	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-40
+1	Ez	_	ADV	_	_	_	_	_	_
+2	dute	_	AUX	_	_	_	_	_	_
+3	hitzek	_	NOUN	_	_	_	_	_	_
+4	egiteko	_	VERB	_	_	_	_	_	_
+5	nazioarteko	_	ADJ	_	_	_	_	_	_
+6	harategiaren	_	NOUN	_	_	_	_	_	_
+7	barruan	_	ADP	_	_	_	_	_	_
+8	sartu	_	VERB	_	_	_	_	_	_
+9	ditez	_	AUX	_	_	_	_	_	_
+10	te	_	PRON	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-41
+1	Eskerrik',	_	INTJ	_	_	_	_	_	_
+2	beste	_	ADJ	_	_	_	_	_	_
+3	modu',	_	NOUN	_	_	_	_	_	_
+4	ez',	_	ADV	_	_	_	_	_	_
+5	dago	_	AUX	_	_	_	_	_	_
+6	sailkapen',	_	NOUN	_	_	_	_	_	_
+7	hain',	_	PUNCT	_	_	_	_	_	_
+8	gertatzen	_	VERB	_	_	_	_	_	_
+9	da	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-42
+1	Zer	_	PRON	_	_	_	_	_	_
+2	egiten	_	VERB	_	_	_	_	_	_
+3	duzu	_	AUX	_	_	_	_	_	_
+4	hurrengo	_	ADJ	_	_	_	_	_	_
+5	ikuspegi',	_	NOUN	_	_	_	_	_	_
+6	hain',	_	PUNCT	_	_	_	_	_	_
+7	zuzena	_	ADJ	_	_	_	_	_	_
+8	da	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-43
+1	Ez	_	ADV	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	hitzek	_	NOUN	_	_	_	_	_	_
+4	egiteko	_	VERB	_	_	_	_	_	_
+5	nazioarteko	_	ADJ	_	_	_	_	_	_
+6	harategiaren	_	NOUN	_	_	_	_	_	_
+7	barruan	_	ADP	_	_	_	_	_	_
+8	sartu	_	VERB	_	_	_	_	_	_
+9	ditez	_	AUX	_	_	_	_	_	_
+10	te	_	PRON	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-44
+1	Hemen	_	PRON	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	baita	_	ADV	_	_	_	_	_	_
+4	ikuspegi',	_	NOUN	_	_	_	_	_	_
+5	hain',	_	PUNCT	_	_	_	_	_	_
+6	zuzena	_	ADJ	_	_	_	_	_	_
+7	da	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-45
+1	Azken	_	ADJ	_	_	_	_	_	_
+2	herritarren	_	NOUN	_	_	_	_	_	_
+3	hitzak	_	VERB	_	_	_	_	_	_
+4	guztiak	_	PRON	_	_	_	_	_	_
+5	hiriaren	_	NOUN	_	_	_	_	_	_
+6	ontzian	_	NOUN	_	_	_	_	_	_
+7	baliatzen	_	VERB	_	_	_	_	_	_
+8	dute	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-46
+1	Gure	_	DET	_	_	_	_	_	_
+2	ekitaldira	_	NOUN	_	_	_	_	_	_
+3	guztiak	_	PRON	_	_	_	_	_	_
+4	herritarren	_	NOUN	_	_	_	_	_	_
+5	alderdiak	_	NOUN	_	_	_	_	_	_
+6	partekatzen	_	VERB	_	_	_	_	_	_
+7	dute	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-47
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	hiri	_	NOUN	_	_	_	_	_	_
+3	baita	_	AUX	_	_	_	_	_	_
+4	herritarren	_	NOUN	_	_	_	_	_	_
+5	ikaskuntzan	_	NOUN	_	_	_	_	_	_
+6	lanean	_	NOUN	_	_	_	_	_	_
+7	dago	_	AUX	_	_	_	_	_	_
+8	beste	_	ADJ	_	_	_	_	_	_
+9	hiri	_	NOUN	_	_	_	_	_	_
+10	baita	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-48
+1	Oharriz	_	ADP	_	_	_	_	_	_
+2	guztiak	_	PRON	_	_	_	_	_	_
+3	lanean	_	NOUN	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	herritarren	_	NOUN	_	_	_	_	_	_
+6	ikaskuntzan	_	NOUN	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	hiriaren	_	NOUN	_	_	_	_	_	_
+9	ontzia	_	NOUN	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-49
+1	Ez	_	ADV	_	_	_	_	_	_
+2	duzu	_	AUX	_	_	_	_	_	_
+3	herritarren	_	NOUN	_	_	_	_	_	_
+4	ikaskuntzan	_	NOUN	_	_	_	_	_	_
+5	lanean	_	NOUN	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hiriaren	_	NOUN	_	_	_	_	_	_
+8	ontzia	_	NOUN	_	_	_	_	_	_
+9	baliatzen	_	VERB	_	_	_	_	_	_
+10	ditekezu	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-50
+1	Gure	_	DET	_	_	_	_	_	_
+2	herritarren	_	NOUN	_	_	_	_	_	_
+3	ikaskuntzan	_	NOUN	_	_	_	_	_	_
+4	lanean	_	NOUN	_	_	_	_	_	_
+5	dago	_	AUX	_	_	_	_	_	_
+6	hiriaren	_	NOUN	_	_	_	_	_	_
+7	ontzia	_	NOUN	_	_	_	_	_	_
+8	baliatzen	_	VERB	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-51
+1	Hiriko	_	ADJ	_	_	_	_	_	_
+2	herritarren	_	NOUN	_	_	_	_	_	_
+3	ikaskuntzan	_	NOUN	_	_	_	_	_	_
+4	lanean	_	NOUN	_	_	_	_	_	_
+5	duzu	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hiriaren	_	NOUN	_	_	_	_	_	_
+8	ontzia	_	NOUN	_	_	_	_	_	_
+9	baliatzen	_	VERB	_	_	_	_	_	_
+10	ditekezu	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-52
+1	Hiriko	_	ADJ	_	_	_	_	_	_
+2	herritarren	_	NOUN	_	_	_	_	_	_
+3	ikaskuntzan	_	NOUN	_	_	_	_	_	_
+4	lanean	_	NOUN	_	_	_	_	_	_
+5	dago	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hiriaren	_	NOUN	_	_	_	_	_	_
+8	ontzia	_	NOUN	_	_	_	_	_	_
+9	baliatzen	_	VERB	_	_	_	_	_	_
+10	dut	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-53
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	gertatu	_	VERB	_	_	_	_	_	_
+3	zuen	_	AUX	_	_	_	_	_	_
+4	hurrengo	_	ADJ	_	_	_	_	_	_
+5	astean	_	NOUN	_	_	_	_	_	_
+6	?	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-54
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiru	_	NUM	_	_	_	_	_	_
+3	Herriak	_	PROPN	_	_	_	_	_	_
+4	bizi	_	VERB	_	_	_	_	_	_
+5	duzula	_	PRON	_	_	_	_	_	_
+6	gogoratu	_	VERB	_	_	_	_	_	_
+7	zarenu	_	PRON	_	_	_	_	_	_
+8	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-55
+1	Guztiak	_	DET	_	_	_	_	_	_
+2	bizikideak	_	NOUN	_	_	_	_	_	_
+3	izenak	_	NOUN	_	_	_	_	_	_
+4	dut	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	haren	_	PRON	_	_	_	_	_	_
+7	ikusten	_	VERB	_	_	_	_	_	_
+8	duzu	_	PRON	_	_	_	_	_	_
+9	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-56
+1	Hitzak	_	NOUN	_	_	_	_	_	_
+2	hitzak	_	NOUN	_	_	_	_	_	_
+3	eta	_	CCONJ	_	_	_	_	_	_
+4	hitzak	_	NOUN	_	_	_	_	_	_
+5	hitzak	_	NOUN	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hitzak	_	NOUN	_	_	_	_	_	_
+8	hitzak	_	NOUN	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-57
+1	Oharra	_	NOUN	_	_	_	_	_	_
+2	ezezaguna	_	ADJ	_	_	_	_	_	_
+3	ez	_	AUX	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	guztiak	_	DET	_	_	_	_	_	_
+7	hiztegia	_	NOUN	_	_	_	_	_	_
+8	dut	_	AUX	_	_	_	_	_	_
+9	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-58
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	batera	_	ADP	_	_	_	_	_	_
+3	guztiak	_	DET	_	_	_	_	_	_
+4	lortu	_	VERB	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hiztegia	_	NOUN	_	_	_	_	_	_
+8	dut	_	AUX	_	_	_	_	_	_
+9	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-59
+1	Guztiak	_	DET	_	_	_	_	_	_
+2	hiztegia	_	NOUN	_	_	_	_	_	_
+3	dut	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	hiztegia	_	NOUN	_	_	_	_	_	_
+6	dut	_	AUX	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	hiztegia	_	NOUN	_	_	_	_	_	_
+9	dut	_	AUX	_	_	_	_	_	_
+10	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-60
+1	Hiztegi	_	NOUN	_	_	_	_	_	_
+2	hiztegi	_	NOUN	_	_	_	_	_	_
+3	hiztegi	_	NOUN	_	_	_	_	_	_
+4	hiztegi	_	NOUN	_	_	_	_	_	_
+5	hiztegi	_	NOUN	_	_	_	_	_	_
+6	hiztegi	_	NOUN	_	_	_	_	_	_
+7	hiztegi	_	NOUN	_	_	_	_	_	_
+8	hiztegi	_	NOUN	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-61
+1	Hiztegia	_	NOUN	_	_	_	_	_	_
+2	hiztegia	_	NOUN	_	_	_	_	_	_
+3	dut	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	hiztegia	_	NOUN	_	_	_	_	_	_
+6	hiztegia	_	NOUN	_	_	_	_	_	_
+7	dut	_	AUX	_	_	_	_	_	_
+8	eta	_	CCONJ	_	_	_	_	_	_
+9	hiztegia	_	NOUN	_	_	_	_	_	_
+10	dut	_	AUX	_	_	_	_	_	_
+11	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-62
+1	Hiztegiak	_	NOUN	_	_	_	_	_	_
+2	hiztegiak	_	NOUN	_	_	_	_	_	_
+3	hiztegiak	_	NOUN	_	_	_	_	_	_
+4	hiztegiak	_	NOUN	_	_	_	_	_	_
+5	dut	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hiztegia	_	NOUN	_	_	_	_	_	_
+8	dut	_	AUX	_	_	_	_	_	_
+9	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-63
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	PROPN	_	_	_	_	_	_
+3	hitz	_	NOUN	_	_	_	_	_	_
+4	bat	_	NUM	_	_	_	_	_	_
+5	ez	_	PART	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	hitz	_	NOUN	_	_	_	_	_	_
+8	bat	_	NUM	_	_	_	_	_	_
+9	egiten	_	VERB	_	_	_	_	_	_
+10	dute	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-64
+1	Zer	_	DET	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	den	_	AUX	_	_	_	_	_	_
+4	hona	_	NOUN	_	_	_	_	_	_
+5	hona	_	NOUN	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	bat	_	NUM	_	_	_	_	_	_
+8	ez	_	PART	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-65
+1	Bere	_	PRON	_	_	_	_	_	_
+2	sukaldean	_	NOUN	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	dute	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	bere	_	PRON	_	_	_	_	_	_
+7	herriko	_	ADJ	_	_	_	_	_	_
+8	kalean	_	NOUN	_	_	_	_	_	_
+9	bizi	_	VERB	_	_	_	_	_	_
+10	dute	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-66
+1	Zer	_	DET	_	_	_	_	_	_
+2	beste	_	ADV	_	_	_	_	_	_
+3	esan	_	VERB	_	_	_	_	_	_
+4	dute	_	AUX	_	_	_	_	_	_
+5	beste	_	DET	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	bat	_	NUM	_	_	_	_	_	_
+8	ez	_	PART	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-67
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	bat	_	NUM	_	_	_	_	_	_
+3	ez	_	PART	_	_	_	_	_	_
+4	dute	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	bat	_	NUM	_	_	_	_	_	_
+8	dute	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-68
+1	Zer	_	DET	_	_	_	_	_	_
+2	beste	_	ADV	_	_	_	_	_	_
+3	beste	_	ADV	_	_	_	_	_	_
+4	beste	_	ADV	_	_	_	_	_	_
+5	hitz	_	NOUN	_	_	_	_	_	_
+6	bat	_	NUM	_	_	_	_	_	_
+7	ez	_	PART	_	_	_	_	_	_
+8	dute	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-69
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	bat	_	NUM	_	_	_	_	_	_
+3	dute	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	hitz	_	NOUN	_	_	_	_	_	_
+6	bat	_	NUM	_	_	_	_	_	_
+7	ez	_	PART	_	_	_	_	_	_
+8	dute	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-70
+1	Zer	_	DET	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	den	_	AUX	_	_	_	_	_	_
+4	hitz	_	NOUN	_	_	_	_	_	_
+5	bat	_	NUM	_	_	_	_	_	_
+6	ez	_	PART	_	_	_	_	_	_
+7	dute	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-71
+1	Zer	_	DET	_	_	_	_	_	_
+2	beste	_	ADV	_	_	_	_	_	_
+3	beste	_	ADV	_	_	_	_	_	_
+4	hitz	_	NOUN	_	_	_	_	_	_
+5	bat	_	NUM	_	_	_	_	_	_
+6	ez	_	PART	_	_	_	_	_	_
+7	dute	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-72
+1	Bere	_	PRON	_	_	_	_	_	_
+2	ikusi	_	VERB	_	_	_	_	_	_
+3	du	_	AUX	_	_	_	_	_	_
+4	nire	_	PRON	_	_	_	_	_	_
+5	guztiak	_	NOUN	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	nire	_	PRON	_	_	_	_	_	_
+8	guztiak	_	NOUN	_	_	_	_	_	_
+9	hurrengo	_	ADJ	_	_	_	_	_	_
+10	hurrengo	_	ADJ	_	_	_	_	_	_
+11	lau	_	NUM	_	_	_	_	_	_
+12	urtean	_	NOUN	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-73
+1	Gizakia	_	NOUN	_	_	_	_	_	_
+2	bizi	_	VERB	_	_	_	_	_	_
+3	da	_	AUX	_	_	_	_	_	_
+4	Zibilia	_	PROPN	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	Zibilia	_	PROPN	_	_	_	_	_	_
+7	herriko	_	ADJ	_	_	_	_	_	_
+8	bizi	_	VERB	_	_	_	_	_	_
+9	denez	_	AUX	_	_	_	_	_	_
+10	lurra	_	NOUN	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	herrira	_	NOUN	_	_	_	_	_	_
+13	burutu	_	VERB	_	_	_	_	_	_
+14	da	_	AUX	_	_	_	_	_	_
+15	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-74
+1	A	_	PART	_	_	_	_	_	_
+2	nola	_	ADV	_	_	_	_	_	_
+3	zara	_	AUX	_	_	_	_	_	_
+4	Euskal	_	PROPN	_	_	_	_	_	_
+5	Hitzaren	_	PROPN	_	_	_	_	_	_
+6	Hiria	_	PROPN	_	_	_	_	_	_
+7	nire	_	PRON	_	_	_	_	_	_
+8	herritarrak	_	NOUN	_	_	_	_	_	_
+9	guztiak	_	NOUN	_	_	_	_	_	_
+10	bizi	_	VERB	_	_	_	_	_	_
+11	dute	_	AUX	_	_	_	_	_	_
+12	eta	_	CCONJ	_	_	_	_	_	_
+13	nire	_	PRON	_	_	_	_	_	_
+14	herritarrak	_	NOUN	_	_	_	_	_	_
+15	guztiak	_	NOUN	_	_	_	_	_	_
+16	hurrengo	_	ADJ	_	_	_	_	_	_
+17	urtean	_	NOUN	_	_	_	_	_	_
+18	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-75
+1	Ez	_	PART	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	herritarrak	_	NOUN	_	_	_	_	_	_
+4	hurrengo	_	ADJ	_	_	_	_	_	_
+5	urtean	_	NOUN	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	herritarrak	_	NOUN	_	_	_	_	_	_
+8	hurrengo	_	ADJ	_	_	_	_	_	_
+9	urtean	_	NOUN	_	_	_	_	_	_
+10	bizi	_	VERB	_	_	_	_	_	_
+11	dute	_	AUX	_	_	_	_	_	_
+12	eta	_	CCONJ	_	_	_	_	_	_
+13	herritarrak	_	NOUN	_	_	_	_	_	_
+14	hurrengo	_	ADJ	_	_	_	_	_	_
+15	urtean	_	NOUN	_	_	_	_	_	_
+16	dago	_	AUX	_	_	_	_	_	_
+17	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-76
+1	Ez	_	PART	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	guztiak	_	NOUN	_	_	_	_	_	_
+4	hurrengo	_	ADJ	_	_	_	_	_	_
+5	urtean	_	NOUN	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	guztiak	_	NOUN	_	_	_	_	_	_
+8	hurrengo	_	ADJ	_	_	_	_	_	_
+9	urtean	_	NOUN	_	_	_	_	_	_
+10	bizi	_	VERB	_	_	_	_	_	_
+11	dute	_	AUX	_	_	_	_	_	_
+12	eta	_	CCONJ	_	_	_	_	_	_
+13	guztiak	_	NOUN	_	_	_	_	_	_
+14	hurrengo	_	ADJ	_	_	_	_	_	_
+15	urtean	_	NOUN	_	_	_	_	_	_
+16	dago	_	AUX	_	_	_	_	_	_
+17	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-77
+1	Ez	_	PART	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	nire	_	PRON	_	_	_	_	_	_
+4	herritarrak	_	NOUN	_	_	_	_	_	_
+5	hurrengo	_	ADJ	_	_	_	_	_	_
+6	urtean	_	NOUN	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	nire	_	PRON	_	_	_	_	_	_
+9	herritarrak	_	NOUN	_	_	_	_	_	_
+10	hurrengo	_	ADJ	_	_	_	_	_	_
+11	urtean	_	NOUN	_	_	_	_	_	_
+12	bizi	_	VERB	_	_	_	_	_	_
+13	dute	_	AUX	_	_	_	_	_	_
+14	eta	_	CCONJ	_	_	_	_	_	_
+15	nire	_	PRON	_	_	_	_	_	_
+16	herritarrak	_	NOUN	_	_	_	_	_	_
+17	hurrengo	_	ADJ	_	_	_	_	_	_
+18	urtean	_	NOUN	_	_	_	_	_	_
+19	dago	_	AUX	_	_	_	_	_	_
+20	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-78
+1	A	_	PART	_	_	_	_	_	_
+2	nola	_	ADV	_	_	_	_	_	_
+3	zara	_	AUX	_	_	_	_	_	_
+4	herritarrak	_	NOUN	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	herritarrak	_	NOUN	_	_	_	_	_	_
+7	hurrengo	_	ADJ	_	_	_	_	_	_
+8	urtean	_	NOUN	_	_	_	_	_	_
+9	bizi	_	VERB	_	_	_	_	_	_
+10	dute	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	herritarrak	_	NOUN	_	_	_	_	_	_
+13	hurrengo	_	ADJ	_	_	_	_	_	_
+14	urtean	_	NOUN	_	_	_	_	_	_
+15	dago	_	AUX	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-79
+1	Euskalherriko	_	PROPN	_	_	_	_	_	_
+2	hiriak	_	NOUN	_	_	_	_	_	_
+3	zehaztu	_	VERB	_	_	_	_	_	_
+4	dituzu	_	AUX	_	_	_	_	_	_
+5	gaur	_	NOUN	_	_	_	_	_	_
+6	zeharka	_	ADJ	_	_	_	_	_	_
+7	gertatzen	_	VERB	_	_	_	_	_	_
+8	aurretik	_	ADV	_	_	_	_	_	_
+9	hiriaren	_	NOUN	_	_	_	_	_	_
+10	erreferentziarik	_	NOUN	_	_	_	_	_	_
+11	izenak	_	NOUN	_	_	_	_	_	_
+12	beste	_	ADJ	_	_	_	_	_	_
+13	beste	_	ADJ	_	_	_	_	_	_
+14	bizi	_	VERB	_	_	_	_	_	_
+15	dut	_	AUX	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-80
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	da	_	AUX	_	_	_	_	_	_
+4	hemen	_	ADV	_	_	_	_	_	_
+5	zuk	_	PRON	_	_	_	_	_	_
+6	hemen	_	ADV	_	_	_	_	_	_
+7	jartzen	_	VERB	_	_	_	_	_	_
+8	duzu	_	AUX	_	_	_	_	_	_
+9	esker	_	ADJ	_	_	_	_	_	_
+10	lanean	_	NOUN	_	_	_	_	_	_
+11	dut	_	AUX	_	_	_	_	_	_
+12	baita	_	ADV	_	_	_	_	_	_
+13	guztiak	_	PRON	_	_	_	_	_	_
+14	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-81
+1	Aurkitu	_	VERB	_	_	_	_	_	_
+2	dute	_	AUX	_	_	_	_	_	_
+3	hona	_	ADV	_	_	_	_	_	_
+4	hona	_	ADV	_	_	_	_	_	_
+5	hiriaren	_	NOUN	_	_	_	_	_	_
+6	herritar	_	NOUN	_	_	_	_	_	_
+7	besterik	_	PART	_	_	_	_	_	_
+8	ez	_	PART	_	_	_	_	_	_
+9	dago	_	AUX	_	_	_	_	_	_
+10	baita	_	AUX	_	_	_	_	_	_
+11	hiriaren	_	NOUN	_	_	_	_	_	_
+12	guztiak	_	PRON	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-82
+1	Egia	_	ADJ	_	_	_	_	_	_
+2	dute	_	AUX	_	_	_	_	_	_
+3	zuk	_	PRON	_	_	_	_	_	_
+4	hiriaren	_	NOUN	_	_	_	_	_	_
+5	guztiak	_	NOUN	_	_	_	_	_	_
+6	izenak	_	NOUN	_	_	_	_	_	_
+7	zehaztu	_	VERB	_	_	_	_	_	_
+8	dut	_	AUX	_	_	_	_	_	_
+9	baita	_	AUX	_	_	_	_	_	_
+10	hiriaren	_	NOUN	_	_	_	_	_	_
+11	ikasleak	_	NOUN	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-83
+1	Guztiak	_	PRON	_	_	_	_	_	_
+2	bizi	_	VERB	_	_	_	_	_	_
+3	dut	_	AUX	_	_	_	_	_	_
+4	honetan	_	NOUN	_	_	_	_	_	_
+5	hiriaren	_	NOUN	_	_	_	_	_	_
+6	herritar	_	NOUN	_	_	_	_	_	_
+7	besterik	_	PART	_	_	_	_	_	_
+8	ez	_	PART	_	_	_	_	_	_
+9	dago	_	AUX	_	_	_	_	_	_
+10	baita	_	AUX	_	_	_	_	_	_
+11	hiriaren	_	NOUN	_	_	_	_	_	_
+12	guztiak	_	PRON	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-84
+1	Hemen	_	ADV	_	_	_	_	_	_
+2	zuk	_	PRON	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	dut	_	AUX	_	_	_	_	_	_
+5	esker	_	ADJ	_	_	_	_	_	_
+6	lanean	_	NOUN	_	_	_	_	_	_
+7	dut	_	AUX	_	_	_	_	_	_
+8	baita	_	AUX	_	_	_	_	_	_
+9	hiriaren	_	NOUN	_	_	_	_	_	_
+10	guztiak	_	PRON	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-85
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	da	_	AUX	_	_	_	_	_	_
+4	hemen	_	ADV	_	_	_	_	_	_
+5	guztiak	_	PRON	_	_	_	_	_	_
+6	hiriaren	_	NOUN	_	_	_	_	_	_
+7	herritar	_	NOUN	_	_	_	_	_	_
+8	besterik	_	PART	_	_	_	_	_	_
+9	ez	_	PART	_	_	_	_	_	_
+10	dago	_	AUX	_	_	_	_	_	_
+11	baita	_	AUX	_	_	_	_	_	_
+12	guztiak	_	PRON	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-86
+1	Hiriaren	_	NOUN	_	_	_	_	_	_
+2	herritar	_	NOUN	_	_	_	_	_	_
+3	besterik	_	PART	_	_	_	_	_	_
+4	ez	_	PART	_	_	_	_	_	_
+5	dago	_	AUX	_	_	_	_	_	_
+6	baita	_	AUX	_	_	_	_	_	_
+7	hiriaren	_	NOUN	_	_	_	_	_	_
+8	guztiak	_	PRON	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-87
+1	Bizi	_	VERB	_	_	_	_	_	_
+2	dut	_	AUX	_	_	_	_	_	_
+3	hemen	_	ADV	_	_	_	_	_	_
+4	esker	_	ADJ	_	_	_	_	_	_
+5	lanean	_	NOUN	_	_	_	_	_	_
+6	dut	_	AUX	_	_	_	_	_	_
+7	baita	_	AUX	_	_	_	_	_	_
+8	hiriaren	_	NOUN	_	_	_	_	_	_
+9	guztiak	_	PRON	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-88
+1	Hiriaren	_	NOUN	_	_	_	_	_	_
+2	guztiak	_	PRON	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	dut	_	AUX	_	_	_	_	_	_
+5	esker	_	ADJ	_	_	_	_	_	_
+6	lanean	_	NOUN	_	_	_	_	_	_
+7	dut	_	AUX	_	_	_	_	_	_
+8	baita	_	AUX	_	_	_	_	_	_
+9	hiriaren	_	NOUN	_	_	_	_	_	_
+10	herritar	_	NOUN	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-89
+1	Zuzenaren	_	NOUN	_	_	_	_	_	_
+2	hautatutako	_	VERB	_	_	_	_	_	_
+3	kaleak	_	NOUN	_	_	_	_	_	_
+4	bada	_	AUX	_	_	_	_	_	_
+5	guztiak	_	PRON	_	_	_	_	_	_
+6	errespetu	_	VERB	_	_	_	_	_	_
+7	dute	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-90
+1	Gertatzen	_	VERB	_	_	_	_	_	_
+2	da	_	AUX	_	_	_	_	_	_
+3	bada	_	AUX	_	_	_	_	_	_
+4	eskiatzen	_	VERB	_	_	_	_	_	_
+5	den	_	AUX	_	_	_	_	_	_
+6	herritarren	_	NOUN	_	_	_	_	_	_
+7	kutxa	_	NOUN	_	_	_	_	_	_
+8	baten	_	NUM	_	_	_	_	_	_
+9	kostua	_	NOUN	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-91
+1	Zergatik	_	ADP	_	_	_	_	_	_
+2	lurraldean	_	NOUN	_	_	_	_	_	_
+3	zuzeneko	_	ADJ	_	_	_	_	_	_
+4	hautatutako	_	VERB	_	_	_	_	_	_
+5	kaleak	_	NOUN	_	_	_	_	_	_
+6	bada	_	AUX	_	_	_	_	_	_
+7	zuzeneko	_	ADJ	_	_	_	_	_	_
+8	kaleak	_	NOUN	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-92
+1	Lurraldeko	_	ADJ	_	_	_	_	_	_
+2	herritarrek	_	NOUN	_	_	_	_	_	_
+3	erakundeen	_	NOUN	_	_	_	_	_	_
+4	kostua	_	NOUN	_	_	_	_	_	_
+5	bada	_	AUX	_	_	_	_	_	_
+6	zuzeneko	_	ADJ	_	_	_	_	_	_
+7	hautatutako	_	VERB	_	_	_	_	_	_
+8	kaleak	_	NOUN	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-93
+1	Zuzeneko	_	ADJ	_	_	_	_	_	_
+2	kaleak	_	NOUN	_	_	_	_	_	_
+3	bada	_	AUX	_	_	_	_	_	_
+4	erakundeak	_	NOUN	_	_	_	_	_	_
+5	hautatzen	_	VERB	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	lehenengo	_	ADJ	_	_	_	_	_	_
+8	egunean	_	NOUN	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-94
+1	Eskertzen	_	VERB	_	_	_	_	_	_
+2	da	_	AUX	_	_	_	_	_	_
+3	guztiak	_	PRON	_	_	_	_	_	_
+4	errespetu	_	VERB	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	herritarren	_	NOUN	_	_	_	_	_	_
+7	kutxa	_	NOUN	_	_	_	_	_	_
+8	baten	_	NUM	_	_	_	_	_	_
+9	kostua	_	NOUN	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-95
+1	Eskertzen	_	VERB	_	_	_	_	_	_
+2	da	_	AUX	_	_	_	_	_	_
+3	zuzeneko	_	ADJ	_	_	_	_	_	_
+4	hautatutako	_	VERB	_	_	_	_	_	_
+5	kaleak	_	NOUN	_	_	_	_	_	_
+6	bada	_	AUX	_	_	_	_	_	_
+7	erakundeak	_	NOUN	_	_	_	_	_	_
+8	kostua	_	NOUN	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-96
+1	Lurraldeko	_	ADJ	_	_	_	_	_	_
+2	erakundeak	_	NOUN	_	_	_	_	_	_
+3	kostua	_	NOUN	_	_	_	_	_	_
+4	bada	_	AUX	_	_	_	_	_	_
+5	errespetu	_	VERB	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	herritarren	_	NOUN	_	_	_	_	_	_
+8	kutxa	_	NOUN	_	_	_	_	_	_
+9	baten	_	NUM	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-97
+1	Kostua	_	NOUN	_	_	_	_	_	_
+2	bada	_	AUX	_	_	_	_	_	_
+3	errespetu	_	VERB	_	_	_	_	_	_
+4	dute	_	AUX	_	_	_	_	_	_
+5	herritarren	_	NOUN	_	_	_	_	_	_
+6	kutxa	_	NOUN	_	_	_	_	_	_
+7	baten	_	NUM	_	_	_	_	_	_
+8	zuzeneko	_	ADJ	_	_	_	_	_	_
+9	hautatutako	_	VERB	_	_	_	_	_	_
+10	kaleak	_	NOUN	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-98
+1	Herritarren	_	NOUN	_	_	_	_	_	_
+2	kutxa	_	NOUN	_	_	_	_	_	_
+3	baten	_	NUM	_	_	_	_	_	_
+4	kostua	_	NOUN	_	_	_	_	_	_
+5	bada	_	AUX	_	_	_	_	_	_
+6	zuzeneko	_	ADJ	_	_	_	_	_	_
+7	kaleak	_	NOUN	_	_	_	_	_	_
+8	errespetu	_	VERB	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-99
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	hizkuntza	_	NOUN	_	_	_	_	_	_
+3	haren	_	PRON	_	_	_	_	_	_
+4	zientzia	_	NOUN	_	_	_	_	_	_
+5	lortu	_	VERB	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	hizkuntza	_	NOUN	_	_	_	_	_	_
+9	haren	_	PRON	_	_	_	_	_	_
+10	erreferentzia	_	NOUN	_	_	_	_	_	_
+11	dago	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-100
+1	Nire	_	PRON	_	_	_	_	_	_
+2	sailkapena	_	NOUN	_	_	_	_	_	_
+3	hain	_	ADV	_	_	_	_	_	_
+4	gogorragoa	_	ADJ	_	_	_	_	_	_
+5	dago	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	haren	_	PRON	_	_	_	_	_	_
+9	erreferentzia	_	NOUN	_	_	_	_	_	_
+10	dago	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-101
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	haren	_	PRON	_	_	_	_	_	_
+3	erreferentzia	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	sailkapena	_	NOUN	_	_	_	_	_	_
+7	hain	_	ADV	_	_	_	_	_	_
+8	gogorragoa	_	ADJ	_	_	_	_	_	_
+9	dago	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-102
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	haren	_	PRON	_	_	_	_	_	_
+3	erreferentzia	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	nire	_	PRON	_	_	_	_	_	_
+7	sailkapena	_	NOUN	_	_	_	_	_	_
+8	hain	_	ADV	_	_	_	_	_	_
+9	gogorragoa	_	ADJ	_	_	_	_	_	_
+10	dago	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-103
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	haren	_	PRON	_	_	_	_	_	_
+3	erreferentzia	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	hizkuntza	_	NOUN	_	_	_	_	_	_
+7	haren	_	PRON	_	_	_	_	_	_
+8	sailkapena	_	NOUN	_	_	_	_	_	_
+9	hain	_	ADV	_	_	_	_	_	_
+10	gogorragoa	_	ADJ	_	_	_	_	_	_
+11	dago	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-104
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	haren	_	PRON	_	_	_	_	_	_
+3	erreferentzia	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	nire	_	PRON	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	haren	_	PRON	_	_	_	_	_	_
+9	sailkapena	_	NOUN	_	_	_	_	_	_
+10	hain	_	ADV	_	_	_	_	_	_
+11	gogorragoa	_	ADJ	_	_	_	_	_	_
+12	dago	_	AUX	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-105
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	haren	_	PRON	_	_	_	_	_	_
+3	erreferentzia	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	nire	_	PRON	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	haren	_	PRON	_	_	_	_	_	_
+9	erreferentzia	_	NOUN	_	_	_	_	_	_
+10	dago	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-106
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	haren	_	PRON	_	_	_	_	_	_
+3	erreferentzia	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	nire	_	PRON	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	haren	_	PRON	_	_	_	_	_	_
+9	erreferentzia	_	NOUN	_	_	_	_	_	_
+10	dago	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	hizkuntza	_	NOUN	_	_	_	_	_	_
+13	haren	_	PRON	_	_	_	_	_	_
+14	sailkapena	_	NOUN	_	_	_	_	_	_
+15	hain	_	ADV	_	_	_	_	_	_
+16	gogorragoa	_	ADJ	_	_	_	_	_	_
+17	dago	_	AUX	_	_	_	_	_	_
+18	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-107
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	haren	_	PRON	_	_	_	_	_	_
+3	erreferentzia	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	nire	_	PRON	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	haren	_	PRON	_	_	_	_	_	_
+9	erreferentzia	_	NOUN	_	_	_	_	_	_
+10	dago	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	nire	_	PRON	_	_	_	_	_	_
+13	hizkuntza	_	NOUN	_	_	_	_	_	_
+14	haren	_	PRON	_	_	_	_	_	_
+15	sailkapena	_	NOUN	_	_	_	_	_	_
+16	hain	_	ADV	_	_	_	_	_	_
+17	gogorragoa	_	ADJ	_	_	_	_	_	_
+18	dago	_	AUX	_	_	_	_	_	_
+19	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-108
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	haren	_	PRON	_	_	_	_	_	_
+3	erreferentzia	_	NOUN	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	nire	_	PRON	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	haren	_	PRON	_	_	_	_	_	_
+9	erreferentzia	_	NOUN	_	_	_	_	_	_
+10	dago	_	AUX	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	nire	_	PRON	_	_	_	_	_	_
+13	hizkuntza	_	NOUN	_	_	_	_	_	_
+14	haren	_	PRON	_	_	_	_	_	_
+15	sailkapena	_	NOUN	_	_	_	_	_	_
+16	hain	_	ADV	_	_	_	_	_	_
+17	gogorragoa	_	ADJ	_	_	_	_	_	_
+18	dago	_	AUX	_	_	_	_	_	_
+19	eta	_	CCONJ	_	_	_	_	_	_
+20	hizkuntza	_	NOUN	_	_	_	_	_	_
+21	haren	_	PRON	_	_	_	_	_	_
+22	erreferentzia	_	NOUN	_	_	_	_	_	_
+23	dago	_	AUX	_	_	_	_	_	_
+24	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-109
+1	Kalean	_	NOUN	_	_	_	_	_	_
+2	guztiak	_	DET	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	duzula	_	AUX	_	_	_	_	_	_
+5	zuek	_	PRON	_	_	_	_	_	_
+6	esango	_	VERB	_	_	_	_	_	_
+7	zara	_	AUX	_	_	_	_	_	_
+8	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-110
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	du	_	AUX	_	_	_	_	_	_
+4	gaur	_	NOUN	_	_	_	_	_	_
+5	hiriarekin	_	NOUN	_	_	_	_	_	_
+6	zorionek	_	PRON	_	_	_	_	_	_
+7	erabili	_	VERB	_	_	_	_	_	_
+8	dut	_	AUX	_	_	_	_	_	_
+9	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-111
+1	Euskal	_	ADJ	_	_	_	_	_	_
+2	Hiria	_	PROPN	_	_	_	_	_	_
+3	nire	_	PRON	_	_	_	_	_	_
+4	herriko	_	ADJ	_	_	_	_	_	_
+5	zuzendaria	_	NOUN	_	_	_	_	_	_
+6	da	_	AUX	_	_	_	_	_	_
+7	Zazpiakos	_	PROPN	_	_	_	_	_	_
+8	Hiria	_	PROPN	_	_	_	_	_	_
+9	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-112
+1	Gazteak	_	NOUN	_	_	_	_	_	_
+2	sartu	_	VERB	_	_	_	_	_	_
+3	dute	_	AUX	_	_	_	_	_	_
+4	herritarrak	_	NOUN	_	_	_	_	_	_
+5	guztiak	_	DET	_	_	_	_	_	_
+6	zerekin	_	PRON	_	_	_	_	_	_
+7	!	_	PUNCT	_	_	_	_	_	_
+8	hain	_	ADV	_	_	_	_	_	_
+9	dents	_	NOUN	_	_	_	_	_	_
+10	!	_	PUNCT	_	_	_	_	_	_
+11	baldin	_	ADV	_	_	_	_	_	_
+12	zerekin	_	PRON	_	_	_	_	_	_
+13	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-113
+1	Gizona	_	NOUN	_	_	_	_	_	_
+2	guztiak	_	DET	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	duzula	_	AUX	_	_	_	_	_	_
+5	zuek	_	PRON	_	_	_	_	_	_
+6	esango	_	VERB	_	_	_	_	_	_
+7	zara	_	AUX	_	_	_	_	_	_
+8	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-114
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	besterik	_	ADV	_	_	_	_	_	_
+3	ez	_	AUX	_	_	_	_	_	_
+4	dago	_	AUX	_	_	_	_	_	_
+5	hemen	_	PRON	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	hemen	_	PRON	_	_	_	_	_	_
+8	!	_	PUNCT	_	_	_	_	_	_
+9	zuek	_	PRON	_	_	_	_	_	_
+10	esango	_	VERB	_	_	_	_	_	_
+11	zara	_	AUX	_	_	_	_	_	_
+12	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-115
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	PROPN	_	_	_	_	_	_
+3	hizkuntza	_	NOUN	_	_	_	_	_	_
+4	ontziek	_	NOUN	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	berriz	_	ADV	_	_	_	_	_	_
+9	egin	_	VERB	_	_	_	_	_	_
+10	zuen	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-116
+1	Bere	_	DET	_	_	_	_	_	_
+2	hizkuntza	_	NOUN	_	_	_	_	_	_
+3	ikasteko	_	VERB	_	_	_	_	_	_
+4	oharrak	_	NOUN	_	_	_	_	_	_
+5	egin	_	VERB	_	_	_	_	_	_
+6	zituen	_	AUX	_	_	_	_	_	_
+7	guztiak	_	ADJ	_	_	_	_	_	_
+8	sartu	_	VERB	_	_	_	_	_	_
+9	zituen	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-117
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	esateko	_	VERB	_	_	_	_	_	_
+3	dago	_	VERB	_	_	_	_	_	_
+4	hitz	_	NOUN	_	_	_	_	_	_
+5	bat	_	DET	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	beste	_	DET	_	_	_	_	_	_
+8	bat	_	DET	_	_	_	_	_	_
+9	dago	_	VERB	_	_	_	_	_	_
+10	beste	_	DET	_	_	_	_	_	_
+11	hitz	_	NOUN	_	_	_	_	_	_
+12	baita	_	ADV	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-118
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	hizkuntza	_	NOUN	_	_	_	_	_	_
+3	hizkuntza	_	NOUN	_	_	_	_	_	_
+4	hizkuntza	_	NOUN	_	_	_	_	_	_
+5	hizkuntza	_	NOUN	_	_	_	_	_	_
+6	hizkuntza	_	NOUN	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	hizkuntza	_	NOUN	_	_	_	_	_	_
+9	hizkuntza	_	NOUN	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-119
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	hizkuntza	_	NOUN	_	_	_	_	_	_
+3	hizkuntza	_	NOUN	_	_	_	_	_	_
+4	hizkuntza	_	NOUN	_	_	_	_	_	_
+5	hizkuntza	_	NOUN	_	_	_	_	_	_
+6	hizkuntza	_	NOUN	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	hizkuntza	_	NOUN	_	_	_	_	_	_
+9	hizkuntza	_	NOUN	_	_	_	_	_	_
+10	hizkuntza	_	NOUN	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-120
+1	Gizona	_	NOUN	_	_	_	_	_	_
+2	hiriari	_	ADP	_	_	_	_	_	_
+3	jo	_	VERB	_	_	_	_	_	_
+4	zaiola	_	AUX	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-121
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	hizkuntza	_	NOUN	_	_	_	_	_	_
+3	hain	_	ADV	_	_	_	_	_	_
+4	bizi	_	VERB	_	_	_	_	_	_
+5	da	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-122
+1	Kontsultatzen	_	VERB	_	_	_	_	_	_
+2	duzu	_	AUX	_	_	_	_	_	_
+3	niri	_	PRON	_	_	_	_	_	_
+4	guztiari	_	PRON	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-123
+1	Ongi	_	ADV	_	_	_	_	_	_
+2	esker	_	NOUN	_	_	_	_	_	_
+3	sartu	_	VERB	_	_	_	_	_	_
+4	zarete	_	AUX	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-124
+1	Aurpegi	_	NOUN	_	_	_	_	_	_
+2	bidea	_	NOUN	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	zuek	_	PRON	_	_	_	_	_	_
+5	hemen	_	PRON	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-125
+1	Hitzak	_	NOUN	_	_	_	_	_	_
+2	kutsatzen	_	VERB	_	_	_	_	_	_
+3	du	_	AUX	_	_	_	_	_	_
+4	zuek	_	PRON	_	_	_	_	_	_
+5	guztiak	_	PRON	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-126
+1	Hitzak	_	NOUN	_	_	_	_	_	_
+2	guztiak	_	PRON	_	_	_	_	_	_
+3	bete	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	nirekin	_	PRON	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-127
+1	Guztiak	_	PRON	_	_	_	_	_	_
+2	bete	_	VERB	_	_	_	_	_	_
+3	duzu	_	AUX	_	_	_	_	_	_
+4	nirekin	_	PRON	_	_	_	_	_	_
+5	hemen	_	PRON	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-128
+1	Nire	_	PRON	_	_	_	_	_	_
+2	sarean	_	NOUN	_	_	_	_	_	_
+3	ego	_	VERB	_	_	_	_	_	_
+4	zarete	_	AUX	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-129
+1	Hizkuntza	_	NOUN	_	_	_	_	_	_
+2	zuk	_	PRON	_	_	_	_	_	_
+3	guztiari	_	PRON	_	_	_	_	_	_
+4	esker	_	NOUN	_	_	_	_	_	_
+5	dugu	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-130
+1	Euskal	_	NOUN	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	esploratu	_	VERB	_	_	_	_	_	_
+4	ziren	_	AUX	_	_	_	_	_	_
+5	herritarrak	_	NOUN	_	_	_	_	_	_
+6	gaur	_	ADV	_	_	_	_	_	_
+7	harrapena	_	NOUN	_	_	_	_	_	_
+8	lortzea	_	VERB	_	_	_	_	_	_
+9	egin	_	VERB	_	_	_	_	_	_
+10	zuten	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-131
+1	Txikiago	_	ADJ	_	_	_	_	_	_
+2	ziren	_	AUX	_	_	_	_	_	_
+3	hiriak	_	NOUN	_	_	_	_	_	_
+4	hiriaren	_	NOUN	_	_	_	_	_	_
+5	nabarmen	_	NOUN	_	_	_	_	_	_
+6	lortzea	_	VERB	_	_	_	_	_	_
+7	egiteko	_	PART	_	_	_	_	_	_
+8	baimen	_	NOUN	_	_	_	_	_	_
+9	lortu	_	VERB	_	_	_	_	_	_
+10	zuten	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-132
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	esploratu	_	VERB	_	_	_	_	_	_
+3	ziren	_	AUX	_	_	_	_	_	_
+4	herritarrak	_	NOUN	_	_	_	_	_	_
+5	gaur	_	ADV	_	_	_	_	_	_
+6	harrapena	_	NOUN	_	_	_	_	_	_
+7	lortzea	_	VERB	_	_	_	_	_	_
+8	egin	_	VERB	_	_	_	_	_	_
+9	zuten	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-133
+1	Azken	_	ADJ	_	_	_	_	_	_
+2	herritarrak	_	NOUN	_	_	_	_	_	_
+3	gaur	_	ADV	_	_	_	_	_	_
+4	harrapena	_	NOUN	_	_	_	_	_	_
+5	lortzea	_	VERB	_	_	_	_	_	_
+6	egin	_	VERB	_	_	_	_	_	_
+7	zuten	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-134
+1	Haurrak	_	NOUN	_	_	_	_	_	_
+2	guztiak	_	NOUN	_	_	_	_	_	_
+3	dagozkien	_	VERB	_	_	_	_	_	_
+4	bizi	_	VERB	_	_	_	_	_	_
+5	izaten	_	AUX	_	_	_	_	_	_
+6	du	_	AUX	_	_	_	_	_	_
+7	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-135
+1	Euskal	_	ADJ	_	_	_	_	_	_
+2	Horniak	_	PROPN	_	_	_	_	_	_
+3	nola	_	ADV	_	_	_	_	_	_
+4	jartzen	_	VERB	_	_	_	_	_	_
+5	duzu	_	PRON	_	_	_	_	_	_
+6	?	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-136
+1	Ez	_	PART	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	ikuspen	_	NOUN	_	_	_	_	_	_
+4	izan	_	VERB	_	_	_	_	_	_
+5	ditzakegu	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-137
+1	Nabarmen	_	ADJ	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	haurraren	_	NOUN	_	_	_	_	_	_
+4	estatua	_	NOUN	_	_	_	_	_	_
+5	kutsatuta	_	VERB	_	_	_	_	_	_
+6	dago	_	AUX	_	_	_	_	_	_
+7	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-138
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	hemen	_	PRON	_	_	_	_	_	_
+4	hala	_	ADV	_	_	_	_	_	_
+5	ez	_	PART	_	_	_	_	_	_
+6	dago	_	AUX	_	_	_	_	_	_
+7	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-139
+1	Besterik	_	PART	_	_	_	_	_	_
+2	ez	_	PART	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	baita	_	ADV	_	_	_	_	_	_
+5	beste	_	PART	_	_	_	_	_	_
+6	hizkuntzak	_	NOUN	_	_	_	_	_	_
+7	dago	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-140
+1	Ez	_	PART	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	egun	_	NOUN	_	_	_	_	_	_
+4	baita	_	ADV	_	_	_	_	_	_
+5	zazpi	_	NUM	_	_	_	_	_	_
+6	egun	_	NOUN	_	_	_	_	_	_
+7	dago	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-141
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	baita	_	ADV	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	hemen	_	PRON	_	_	_	_	_	_
+5	hitz	_	NOUN	_	_	_	_	_	_
+6	baita	_	ADV	_	_	_	_	_	_
+7	dago	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-142
+1	Ez	_	PART	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	izan	_	VERB	_	_	_	_	_	_
+4	ditzakegu	_	AUX	_	_	_	_	_	_
+5	hizkuntzaz	_	NOUN	_	_	_	_	_	_
+6	hitz	_	NOUN	_	_	_	_	_	_
+7	dago	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-143
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	PROPN	_	_	_	_	_	_
+3	hainbat	_	ADJ	_	_	_	_	_	_
+4	erreferente	_	NOUN	_	_	_	_	_	_
+5	duzu	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-144
+1	Hori	_	PRON	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	denez	_	AUX	_	_	_	_	_	_
+4	baldin	_	ADV	_	_	_	_	_	_
+5	esan	_	VERB	_	_	_	_	_	_
+6	nizue	_	PRON	_	_	_	_	_	_
+7	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-145
+1	Hitzak	_	NOUN	_	_	_	_	_	_
+2	hain	_	ADJ	_	_	_	_	_	_
+3	zorrotz	_	ADJ	_	_	_	_	_	_
+4	ez	_	PART	_	_	_	_	_	_
+5	dakizu	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-146
+1	Ongi	_	INTJ	_	_	_	_	_	_
+2	sartu	_	VERB	_	_	_	_	_	_
+3	zara	_	AUX	_	_	_	_	_	_
+4	hemen	_	ADV	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-147
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	hau	_	PRON	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	nun	_	ADV	_	_	_	_	_	_
+5	dabil	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-148
+1	Baliabide	_	NOUN	_	_	_	_	_	_
+2	bat	_	NUM	_	_	_	_	_	_
+3	sartu	_	VERB	_	_	_	_	_	_
+4	nizue	_	PRON	_	_	_	_	_	_
+5	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-149
+1	Ez	_	PART	_	_	_	_	_	_
+2	dakizu	_	AUX	_	_	_	_	_	_
+3	nire	_	DET	_	_	_	_	_	_
+4	hizkuntza	_	NOUN	_	_	_	_	_	_
+5	hau	_	PRON	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-150
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	hau	_	PRON	_	_	_	_	_	_
+3	mugar	_	VERB	_	_	_	_	_	_
+4	nun	_	ADV	_	_	_	_	_	_
+5	dabil	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-151
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	PROPN	_	_	_	_	_	_
+3	hain	_	ADJ	_	_	_	_	_	_
+4	zorrotz	_	ADJ	_	_	_	_	_	_
+5	dakizu	_	AUX	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-152
+1	Ez	_	PART	_	_	_	_	_	_
+2	dugu	_	AUX	_	_	_	_	_	_
+3	garrantzitsuen	_	ADJ	_	_	_	_	_	_
+4	informazioa	_	NOUN	_	_	_	_	_	_
+5	honetan	_	PRON	_	_	_	_	_	_
+6	hala	_	ADV	_	_	_	_	_	_
+7	baita	_	CCONJ	_	_	_	_	_	_
+8	hitzak	_	NOUN	_	_	_	_	_	_
+9	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+10	dira	_	AUX	_	_	_	_	_	_
+11	,	_	PUNCT	_	_	_	_	_	_
+12	garrantzitsuena	_	ADJ	_	_	_	_	_	_
+13	da	_	AUX	_	_	_	_	_	_
+14	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-153
+1	Zer	_	PRON	_	_	_	_	_	_
+2	dira	_	AUX	_	_	_	_	_	_
+3	hainbat	_	ADJ	_	_	_	_	_	_
+4	adituen	_	NOUN	_	_	_	_	_	_
+5	hitzak	_	NOUN	_	_	_	_	_	_
+6	hona	_	PRON	_	_	_	_	_	_
+7	hona	_	PRON	_	_	_	_	_	_
+8	hain	_	ADV	_	_	_	_	_	_
+9	zorrotz	_	ADV	_	_	_	_	_	_
+10	diren	_	AUX	_	_	_	_	_	_
+11	kateak	_	NOUN	_	_	_	_	_	_
+12	,	_	PUNCT	_	_	_	_	_	_
+13	hona	_	PRON	_	_	_	_	_	_
+14	hona	_	PRON	_	_	_	_	_	_
+15	kateak	_	NOUN	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-154
+1	Ez	_	PART	_	_	_	_	_	_
+2	zere	_	PRON	_	_	_	_	_	_
+3	dut	_	AUX	_	_	_	_	_	_
+4	zuk	_	PRON	_	_	_	_	_	_
+5	guztiak	_	ADJ	_	_	_	_	_	_
+6	dizun	_	VERB	_	_	_	_	_	_
+7	hitzak	_	NOUN	_	_	_	_	_	_
+8	hondoko	_	ADV	_	_	_	_	_	_
+9	zizkizun	_	AUX	_	_	_	_	_	_
+10	zere	_	PRON	_	_	_	_	_	_
+11	dut	_	AUX	_	_	_	_	_	_
+12	,	_	PUNCT	_	_	_	_	_	_
+13	guztiak	_	ADJ	_	_	_	_	_	_
+14	hondoko	_	ADV	_	_	_	_	_	_
+15	zizkizun	_	AUX	_	_	_	_	_	_
+16	zere	_	PRON	_	_	_	_	_	_
+17	dut	_	AUX	_	_	_	_	_	_
+18	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-155
+1	Aurreko	_	ADJ	_	_	_	_	_	_
+2	liskaritza	_	NOUN	_	_	_	_	_	_
+3	hain	_	ADV	_	_	_	_	_	_
+4	zorrotz	_	ADV	_	_	_	_	_	_
+5	dute	_	AUX	_	_	_	_	_	_
+6	hitzak	_	NOUN	_	_	_	_	_	_
+7	guztiak	_	ADJ	_	_	_	_	_	_
+8	hondoko	_	ADV	_	_	_	_	_	_
+9	zizkizun	_	AUX	_	_	_	_	_	_
+10	zere	_	PRON	_	_	_	_	_	_
+11	dut	_	AUX	_	_	_	_	_	_
+12	,	_	PUNCT	_	_	_	_	_	_
+13	hondoko	_	ADV	_	_	_	_	_	_
+14	zizkizun	_	AUX	_	_	_	_	_	_
+15	zere	_	PRON	_	_	_	_	_	_
+16	dut	_	AUX	_	_	_	_	_	_
+17	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-156
+1	Zer	_	PRON	_	_	_	_	_	_
+2	dira	_	AUX	_	_	_	_	_	_
+3	hainbat	_	ADJ	_	_	_	_	_	_
+4	hitzak	_	NOUN	_	_	_	_	_	_
+5	hona	_	PRON	_	_	_	_	_	_
+6	hona	_	PRON	_	_	_	_	_	_
+7	hain	_	ADV	_	_	_	_	_	_
+8	zorrotz	_	ADV	_	_	_	_	_	_
+9	diren	_	AUX	_	_	_	_	_	_
+10	kateak	_	NOUN	_	_	_	_	_	_
+11	,	_	PUNCT	_	_	_	_	_	_
+12	hona	_	PRON	_	_	_	_	_	_
+13	hona	_	PRON	_	_	_	_	_	_
+14	kateak	_	NOUN	_	_	_	_	_	_
+15	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-157
+1	Ez	_	PART	_	_	_	_	_	_
+2	dugu	_	AUX	_	_	_	_	_	_
+3	hitzak	_	NOUN	_	_	_	_	_	_
+4	hondoko	_	ADV	_	_	_	_	_	_
+5	zizkizun	_	AUX	_	_	_	_	_	_
+6	zere	_	PRON	_	_	_	_	_	_
+7	dut	_	AUX	_	_	_	_	_	_
+8	,	_	PUNCT	_	_	_	_	_	_
+9	hondoko	_	ADV	_	_	_	_	_	_
+10	zizkizun	_	AUX	_	_	_	_	_	_
+11	zere	_	PRON	_	_	_	_	_	_
+12	dut	_	AUX	_	_	_	_	_	_
+13	nire	_	PRON	_	_	_	_	_	_
+14	haurraren	_	NOUN	_	_	_	_	_	_
+15	gainean	_	NOUN	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-158
+1	Guztiak	_	ADJ	_	_	_	_	_	_
+2	hondoko	_	ADV	_	_	_	_	_	_
+3	zizkizun	_	AUX	_	_	_	_	_	_
+4	zere	_	PRON	_	_	_	_	_	_
+5	dut	_	AUX	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	hondoko	_	ADV	_	_	_	_	_	_
+8	zizkizun	_	AUX	_	_	_	_	_	_
+9	zere	_	PRON	_	_	_	_	_	_
+10	dut	_	AUX	_	_	_	_	_	_
+11	nire	_	PRON	_	_	_	_	_	_
+12	haurraren	_	NOUN	_	_	_	_	_	_
+13	gainean	_	NOUN	_	_	_	_	_	_
+14	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-159
+1	Zer	_	PRON	_	_	_	_	_	_
+2	dira	_	AUX	_	_	_	_	_	_
+3	hitzak	_	NOUN	_	_	_	_	_	_
+4	hona	_	PRON	_	_	_	_	_	_
+5	hona	_	PRON	_	_	_	_	_	_
+6	hain	_	ADV	_	_	_	_	_	_
+7	zorrotz	_	ADV	_	_	_	_	_	_
+8	diren	_	AUX	_	_	_	_	_	_
+9	kateak	_	NOUN	_	_	_	_	_	_
+10	,	_	PUNCT	_	_	_	_	_	_
+11	hona	_	PRON	_	_	_	_	_	_
+12	hona	_	PRON	_	_	_	_	_	_
+13	kateak	_	NOUN	_	_	_	_	_	_
+14	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-160
+1	Ez	_	PART	_	_	_	_	_	_
+2	dugu	_	AUX	_	_	_	_	_	_
+3	hitzak	_	NOUN	_	_	_	_	_	_
+4	hondoko	_	ADV	_	_	_	_	_	_
+5	zizkizun	_	AUX	_	_	_	_	_	_
+6	zere	_	PRON	_	_	_	_	_	_
+7	dut	_	AUX	_	_	_	_	_	_
+8	nire	_	PRON	_	_	_	_	_	_
+9	haurraren	_	NOUN	_	_	_	_	_	_
+10	gainean	_	NOUN	_	_	_	_	_	_
+11	,	_	PUNCT	_	_	_	_	_	_
+12	hondoko	_	ADV	_	_	_	_	_	_
+13	zizkizun	_	AUX	_	_	_	_	_	_
+14	zere	_	PRON	_	_	_	_	_	_
+15	dut	_	AUX	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-161
+1	Bere	_	PRON	_	_	_	_	_	_
+2	ikusi	_	VERB	_	_	_	_	_	_
+3	zuen	_	AUX	_	_	_	_	_	_
+4	hurrengo	_	ADJ	_	_	_	_	_	_
+5	lau	_	NUM	_	_	_	_	_	_
+6	egunetan	_	NOUN	_	_	_	_	_	_
+7	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-162
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	nola	_	ADV	_	_	_	_	_	_
+4	ez	_	PART	_	_	_	_	_	_
+5	esaten	_	VERB	_	_	_	_	_	_
+6	duzu	_	AUX	_	_	_	_	_	_
+7	?	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-163
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	bat	_	NUM	_	_	_	_	_	_
+3	eskatu	_	VERB	_	_	_	_	_	_
+4	dute	_	AUX	_	_	_	_	_	_
+5	horrela	_	ADV	_	_	_	_	_	_
+6	beste	_	ADJ	_	_	_	_	_	_
+7	lau	_	NUM	_	_	_	_	_	_
+8	hizkuntzan	_	NOUN	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-164
+1	Nola	_	ADV	_	_	_	_	_	_
+2	dago	_	AUX	_	_	_	_	_	_
+3	hiriaren	_	NOUN	_	_	_	_	_	_
+4	bordurak	_	NOUN	_	_	_	_	_	_
+5	horrela	_	ADV	_	_	_	_	_	_
+6	dabilakoa	_	ADJ	_	_	_	_	_	_
+7	denez	_	ADP	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-165
+1	Gizona	_	NOUN	_	_	_	_	_	_
+2	baita	_	CCONJ	_	_	_	_	_	_
+3	haren	_	PRON	_	_	_	_	_	_
+4	esker	_	NOUN	_	_	_	_	_	_
+5	izan	_	VERB	_	_	_	_	_	_
+6	diteke	_	AUX	_	_	_	_	_	_
+7	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-166
+1	Marmol	_	NOUN	_	_	_	_	_	_
+2	baita	_	CCONJ	_	_	_	_	_	_
+3	haren	_	PRON	_	_	_	_	_	_
+4	kalea	_	NOUN	_	_	_	_	_	_
+5	dago	_	VERB	_	_	_	_	_	_
+6	nola	_	ADV	_	_	_	_	_	_
+7	da	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-167
+1	Zuk	_	PRON	_	_	_	_	_	_
+2	nola	_	ADV	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	hiriaren	_	NOUN	_	_	_	_	_	_
+5	zentroan	_	NOUN	_	_	_	_	_	_
+6	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-168
+1	Ez	_	PART	_	_	_	_	_	_
+2	zuk	_	PRON	_	_	_	_	_	_
+3	esaten	_	VERB	_	_	_	_	_	_
+4	duzu	_	AUX	_	_	_	_	_	_
+5	hau	_	PRON	_	_	_	_	_	_
+6	beste	_	ADJ	_	_	_	_	_	_
+7	hizkuntzak	_	NOUN	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-169
+1	Kalea	_	NOUN	_	_	_	_	_	_
+2	baita	_	CCONJ	_	_	_	_	_	_
+3	haren	_	PRON	_	_	_	_	_	_
+4	guztiak	_	NOUN	_	_	_	_	_	_
+5	dago	_	VERB	_	_	_	_	_	_
+6	nola	_	ADV	_	_	_	_	_	_
+7	da	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-170
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	nola	_	ADV	_	_	_	_	_	_
+4	esaten	_	VERB	_	_	_	_	_	_
+5	duzu	_	AUX	_	_	_	_	_	_
+6	beste	_	ADJ	_	_	_	_	_	_
+7	lau	_	NUM	_	_	_	_	_	_
+8	hizkuntzan	_	NOUN	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-171
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	PROPN	_	_	_	_	_	_
+3	harritz	_	VERB	_	_	_	_	_	_
+4	dut	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	zertan	_	PRON	_	_	_	_	_	_
+7	zaindu	_	VERB	_	_	_	_	_	_
+8	dute	_	AUX	_	_	_	_	_	_
+9	guztiak	_	NOUN	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-172
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	bat	_	NUM	_	_	_	_	_	_
+3	hartzeko	_	VERB	_	_	_	_	_	_
+4	ez	_	PART	_	_	_	_	_	_
+5	dakizu	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	guztiak	_	NOUN	_	_	_	_	_	_
+8	hitz	_	NOUN	_	_	_	_	_	_
+9	bat	_	NUM	_	_	_	_	_	_
+10	hartzeko	_	VERB	_	_	_	_	_	_
+11	dut	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-173
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	beste	_	PRON	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	zertan	_	PRON	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	zuk	_	PRON	_	_	_	_	_	_
+7	dut	_	AUX	_	_	_	_	_	_
+8	zertan	_	PRON	_	_	_	_	_	_
+9	beste	_	PRON	_	_	_	_	_	_
+10	dago	_	AUX	_	_	_	_	_	_
+11	zertan	_	PRON	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-174
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	bati	_	PRON	_	_	_	_	_	_
+3	hartzeko	_	VERB	_	_	_	_	_	_
+4	dut	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	zuk	_	PRON	_	_	_	_	_	_
+7	zertan	_	PRON	_	_	_	_	_	_
+8	beste	_	PRON	_	_	_	_	_	_
+9	hitz	_	NOUN	_	_	_	_	_	_
+10	bati	_	PRON	_	_	_	_	_	_
+11	hartzeko	_	VERB	_	_	_	_	_	_
+12	dut	_	AUX	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-175
+1	Beste	_	PRON	_	_	_	_	_	_
+2	hitz	_	NOUN	_	_	_	_	_	_
+3	bati	_	PRON	_	_	_	_	_	_
+4	hartzeko	_	VERB	_	_	_	_	_	_
+5	dut	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	zuk	_	PRON	_	_	_	_	_	_
+8	hitz	_	NOUN	_	_	_	_	_	_
+9	bati	_	PRON	_	_	_	_	_	_
+10	hartzeko	_	VERB	_	_	_	_	_	_
+11	dut	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-176
+1	Zuk	_	PRON	_	_	_	_	_	_
+2	hitz	_	NOUN	_	_	_	_	_	_
+3	bati	_	PRON	_	_	_	_	_	_
+4	hartzeko	_	VERB	_	_	_	_	_	_
+5	dut	_	AUX	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	beste	_	PRON	_	_	_	_	_	_
+8	hitz	_	NOUN	_	_	_	_	_	_
+9	bati	_	PRON	_	_	_	_	_	_
+10	hartzeko	_	VERB	_	_	_	_	_	_
+11	dut	_	AUX	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-177
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	bati	_	PRON	_	_	_	_	_	_
+3	hartzeko	_	VERB	_	_	_	_	_	_
+4	dut	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	zuk	_	PRON	_	_	_	_	_	_
+7	hitz	_	NOUN	_	_	_	_	_	_
+8	bati	_	PRON	_	_	_	_	_	_
+9	hartzeko	_	VERB	_	_	_	_	_	_
+10	dut	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-178
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	beste	_	PRON	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	zertan	_	PRON	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	beste	_	PRON	_	_	_	_	_	_
+7	hitz	_	NOUN	_	_	_	_	_	_
+8	bati	_	PRON	_	_	_	_	_	_
+9	hartzeko	_	VERB	_	_	_	_	_	_
+10	dut	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-179
+1	Hitz	_	NOUN	_	_	_	_	_	_
+2	bat	_	NUM	_	_	_	_	_	_
+3	hartzeko	_	VERB	_	_	_	_	_	_
+4	dut	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	zuk	_	PRON	_	_	_	_	_	_
+7	hitz	_	NOUN	_	_	_	_	_	_
+8	bat	_	NUM	_	_	_	_	_	_
+9	hartzeko	_	VERB	_	_	_	_	_	_
+10	dut	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-180
+1	Zer	_	INTJ	_	_	_	_	_	_
+2	beste	_	PRON	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	zertan	_	PRON	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	zuk	_	PRON	_	_	_	_	_	_
+7	hitz	_	NOUN	_	_	_	_	_	_
+8	bat	_	NUM	_	_	_	_	_	_
+9	hartzeko	_	VERB	_	_	_	_	_	_
+10	dut	_	AUX	_	_	_	_	_	_
+11	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-181
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	PROPN	_	_	_	_	_	_
+3	hizkuntza	_	NOUN	_	_	_	_	_	_
+4	ez	_	ADV	_	_	_	_	_	_
+5	lortu	_	VERB	_	_	_	_	_	_
+6	zitekezu	_	AUX	_	_	_	_	_	_
+7	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-182
+1	Bilboan	_	PROPN	_	_	_	_	_	_
+2	bizi	_	VERB	_	_	_	_	_	_
+3	duzu	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	guzti	_	PRON	_	_	_	_	_	_
+6	zuk	_	PRON	_	_	_	_	_	_
+7	bizi	_	VERB	_	_	_	_	_	_
+8	dute	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-183
+1	Etxean	_	NOUN	_	_	_	_	_	_
+2	bizi	_	VERB	_	_	_	_	_	_
+3	duzu	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	maitasuna	_	NOUN	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	duzu	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-184
+1	Gaztea	_	NOUN	_	_	_	_	_	_
+2	egun	_	NOUN	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	dute	_	AUX	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	guzti	_	PRON	_	_	_	_	_	_
+7	kontasuna	_	NOUN	_	_	_	_	_	_
+8	gertatu	_	VERB	_	_	_	_	_	_
+9	zitekezu	_	AUX	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-185
+1	Nola	_	ADV	_	_	_	_	_	_
+2	da	_	AUX	_	_	_	_	_	_
+3	hurrengo	_	ADJ	_	_	_	_	_	_
+4	egun	_	NOUN	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	nora	_	PRON	_	_	_	_	_	_
+7	jo	_	VERB	_	_	_	_	_	_
+8	zara	_	PRON	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-186
+1	Bere	_	DET	_	_	_	_	_	_
+2	ikuspena	_	NOUN	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	horrela	_	ADV	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	beste	_	DET	_	_	_	_	_	_
+7	ikuspena	_	NOUN	_	_	_	_	_	_
+8	dago	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-187
+1	Hitzak	_	NOUN	_	_	_	_	_	_
+2	erabiltzen	_	VERB	_	_	_	_	_	_
+3	duzu	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	hitzak	_	NOUN	_	_	_	_	_	_
+6	guzti	_	PRON	_	_	_	_	_	_
+7	baliokidea	_	ADJ	_	_	_	_	_	_
+8	duzu	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-188
+1	Hitzak	_	NOUN	_	_	_	_	_	_
+2	lortu	_	VERB	_	_	_	_	_	_
+3	zitekezu	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	hitzak	_	NOUN	_	_	_	_	_	_
+6	guzti	_	PRON	_	_	_	_	_	_
+7	baliokidea	_	ADJ	_	_	_	_	_	_
+8	duzu	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-189
+1	Bere	_	DET	_	_	_	_	_	_
+2	ikuspena	_	NOUN	_	_	_	_	_	_
+3	dago	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	nola	_	ADV	_	_	_	_	_	_
+6	da	_	AUX	_	_	_	_	_	_
+7	zorrotza	_	ADJ	_	_	_	_	_	_
+8	eta	_	CCONJ	_	_	_	_	_	_
+9	nora	_	PRON	_	_	_	_	_	_
+10	jo	_	VERB	_	_	_	_	_	_
+11	zara	_	PRON	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-190
+1	Bilboan	_	PROPN	_	_	_	_	_	_
+2	izeneko	_	ADJ	_	_	_	_	_	_
+3	herritarrak	_	NOUN	_	_	_	_	_	_
+4	ziren	_	AUX	_	_	_	_	_	_
+5	hurrengo	_	ADV	_	_	_	_	_	_
+6	ostera	_	NOUN	_	_	_	_	_	_
+7	zuten	_	VERB	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-191
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	dugu	_	VERB	_	_	_	_	_	_
+4	hitzak	_	NOUN	_	_	_	_	_	_
+5	eskatu	_	VERB	_	_	_	_	_	_
+6	zitzaion	_	AUX	_	_	_	_	_	_
+7	hitzak	_	NOUN	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-192
+1	Nire	_	PRON	_	_	_	_	_	_
+2	herritik	_	NOUN	_	_	_	_	_	_
+3	hurritu	_	VERB	_	_	_	_	_	_
+4	dut	_	AUX	_	_	_	_	_	_
+5	herritarrak	_	NOUN	_	_	_	_	_	_
+6	estatua	_	NOUN	_	_	_	_	_	_
+7	eratzen	_	VERB	_	_	_	_	_	_
+8	dute	_	AUX	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-193
+1	Gizakia	_	NOUN	_	_	_	_	_	_
+2	baita	_	CCONJ	_	_	_	_	_	_
+3	hitzak	_	NOUN	_	_	_	_	_	_
+4	baita	_	CCONJ	_	_	_	_	_	_
+5	hitzak	_	NOUN	_	_	_	_	_	_
+6	gertatzen	_	VERB	_	_	_	_	_	_
+7	du	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-194
+1	Nahastu	_	VERB	_	_	_	_	_	_
+2	zenuke	_	AUX	_	_	_	_	_	_
+3	sukaldean	_	NOUN	_	_	_	_	_	_
+4	hitzak	_	NOUN	_	_	_	_	_	_
+5	zizkiz	_	VERB	_	_	_	_	_	_
+6	hitzak	_	NOUN	_	_	_	_	_	_
+7	dut	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-195
+1	Hitzak	_	NOUN	_	_	_	_	_	_
+2	hitzak	_	NOUN	_	_	_	_	_	_
+3	zizkiz	_	VERB	_	_	_	_	_	_
+4	hitzak	_	NOUN	_	_	_	_	_	_
+5	hitzak	_	NOUN	_	_	_	_	_	_
+6	baita	_	CCONJ	_	_	_	_	_	_
+7	hitzak	_	NOUN	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-196
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	sukaldean	_	NOUN	_	_	_	_	_	_
+4	hitzak	_	NOUN	_	_	_	_	_	_
+5	zizkiz	_	VERB	_	_	_	_	_	_
+6	hitzak	_	NOUN	_	_	_	_	_	_
+7	dut	_	AUX	_	_	_	_	_	_
+8	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-197
+1	Kalean	_	NOUN	_	_	_	_	_	_
+2	dago	_	VERB	_	_	_	_	_	_
+3	haurra	_	NOUN	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	haren	_	PRON	_	_	_	_	_	_
+7	mama	_	NOUN	_	_	_	_	_	_
+8	dago	_	VERB	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-198
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiria	_	PROPN	_	_	_	_	_	_
+3	eta	_	CCONJ	_	_	_	_	_	_
+4	guztiak	_	PRON	_	_	_	_	_	_
+5	bizi	_	VERB	_	_	_	_	_	_
+6	duten	_	AUX	_	_	_	_	_	_
+7	pertsonek	_	NOUN	_	_	_	_	_	_
+8	esaten	_	VERB	_	_	_	_	_	_
+9	dute	_	AUX	_	_	_	_	_	_
+10	haren	_	PRON	_	_	_	_	_	_
+11	guztiak	_	PRON	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-199
+1	Hitzak	_	NOUN	_	_	_	_	_	_
+2	erreferentzia	_	NOUN	_	_	_	_	_	_
+3	dute	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	horiek	_	PRON	_	_	_	_	_	_
+6	zertan	_	PRON	_	_	_	_	_	_
+7	dute	_	AUX	_	_	_	_	_	_
+8	esan	_	VERB	_	_	_	_	_	_
+9	diteza	_	AUX	_	_	_	_	_	_
+10	zuk	_	PRON	_	_	_	_	_	_
+11	ez	_	ADV	_	_	_	_	_	_
+12	dakizuna	_	AUX	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-200
+1	Guztiak	_	PRON	_	_	_	_	_	_
+2	hiri	_	NOUN	_	_	_	_	_	_
+3	eta	_	CCONJ	_	_	_	_	_	_
+4	harana	_	NOUN	_	_	_	_	_	_
+5	guztiak	_	PRON	_	_	_	_	_	_
+6	mugarri	_	NOUN	_	_	_	_	_	_
+7	duten	_	AUX	_	_	_	_	_	_
+8	guztiak	_	PRON	_	_	_	_	_	_
+9	dute	_	VERB	_	_	_	_	_	_
+10	.	_	PUNCT	_	_	_	_	_	_
+

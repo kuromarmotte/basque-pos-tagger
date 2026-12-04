@@ -1,0 +1,2649 @@
+# sent_id = synthetic-1
+1	Maita	_	PROPN	_	_	_	_	_	_
+2	ek	_	PRON	_	_	_	_	_	_
+3	haurra	_	NOUN	_	_	_	_	_	_
+4	egon	_	VERB	_	_	_	_	_	_
+5	beharko	_	VERB	_	_	_	_	_	_
+6	du	_	AUX	_	_	_	_	_	_
+7	;	_	PUNCT	_	_	_	_	_	_
+8	haurra	_	NOUN	_	_	_	_	_	_
+9	da	_	AUX	_	_	_	_	_	_
+10	umeari	_	VERB	_	_	_	_	_	_
+11	buruz	_	ADP	_	_	_	_	_	_
+12	erabakitzeko	_	VERB	_	_	_	_	_	_
+13	pertsonarik	_	DET	_	_	_	_	_	_
+14	egokiena	_	NOUN	_	_	_	_	_	_
+15	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-2
+1	Partiduko	_	PROPN	_	_	_	_	_	_
+2	arbitroak	_	NOUN	_	_	_	_	_	_
+3	Euskal	_	PROPN	_	_	_	_	_	_
+4	Hitzak	_	NOUN	_	_	_	_	_	_
+5	izango	_	VERB	_	_	_	_	_	_
+6	dira	_	VERB	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	Frantziakoak	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-3
+1	Iragan	_	PROPN	_	_	_	_	_	_
+2	kurtsoko	_	PROPN	_	_	_	_	_	_
+3	ildoari	_	PROPN	_	_	_	_	_	_
+4	jarraiki	_	PROPN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	unibertsitatean	_	NOUN	_	_	_	_	_	_
+7	ez	_	AUX	_	_	_	_	_	_
+8	da	_	AUX	_	_	_	_	_	_
+9	denbora	_	NOUN	_	_	_	_	_	_
+10	asko	_	ADV	_	_	_	_	_	_
+11	behar	_	VERB	_	_	_	_	_	_
+12	izan	_	VERB	_	_	_	_	_	_
+13	klaseak	_	NOUN	_	_	_	_	_	_
+14	martxan	_	ADV	_	_	_	_	_	_
+15	daudela	_	ADV	_	_	_	_	_	_
+16	konturatzeko	_	VERB	_	_	_	_	_	_
+17	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-4
+1	Azkenean	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	espera-esperra	_	PROPN	_	_	_	_	_	_
+4	eginda	_	PROPN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	erabaki	_	VERB	_	_	_	_	_	_
+7	latza	_	VERB	_	_	_	_	_	_
+8	hartu	_	VERB	_	_	_	_	_	_
+9	zuen	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-5
+1	Baina	_	PROPN	_	_	_	_	_	_
+2	Jonasi	_	PROPN	_	_	_	_	_	_
+3	ez	_	ADV	_	_	_	_	_	_
+4	zion	_	NOUN	_	_	_	_	_	_
+5	axola	_	NOUN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	ardura	_	NOUN	_	_	_	_	_	_
+8	garrantzizkoagoak	_	ADJ	_	_	_	_	_	_
+9	zituen	_	VERB	_	_	_	_	_	_
+10	jai	_	NOUN	_	_	_	_	_	_
+11	bat	_	NUM	_	_	_	_	_	_
+12	baino	_	ADV	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-6
+1	Aitzindarrek	_	PROPN	_	_	_	_	_	_
+2	egunetan	_	ADV	_	_	_	_	_	_
+3	bizi	_	VERB	_	_	_	_	_	_
+4	beharko	_	AUX	_	_	_	_	_	_
+5	dute	_	VERB	_	_	_	_	_	_
+6	;	_	PUNCT	_	_	_	_	_	_
+7	aitarik	_	PROPN	_	_	_	_	_	_
+8	da	_	AUX	_	_	_	_	_	_
+9	umeari	_	NOUN	_	_	_	_	_	_
+10	buruz	_	ADP	_	_	_	_	_	_
+11	erabakitzeko	_	VERB	_	_	_	_	_	_
+12	pertsonarik	_	NOUN	_	_	_	_	_	_
+13	egokiena	_	ADJ	_	_	_	_	_	_
+14	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-7
+1	Partiduko	_	PROPN	_	_	_	_	_	_
+2	arbitroak	_	NOUN	_	_	_	_	_	_
+3	Euskal	_	PROPN	_	_	_	_	_	_
+4	Herrikoak	_	ADJ	_	_	_	_	_	_
+5	izango	_	VERB	_	_	_	_	_	_
+6	dira	_	AUX	_	_	_	_	_	_
+
+# sent_id = synthetic-8
+1	Iragan	_	PROPN	_	_	_	_	_	_
+2	kutsoko	_	PROPN	_	_	_	_	_	_
+3	ildoari	_	PROPN	_	_	_	_	_	_
+4	jarraiki	_	PROPN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	unibertsitatean	_	NOUN	_	_	_	_	_	_
+7	ez	_	AUX	_	_	_	_	_	_
+8	da	_	AUX	_	_	_	_	_	_
+9	denbora	_	NOUN	_	_	_	_	_	_
+10	asko	_	ADJ	_	_	_	_	_	_
+11	behar	_	VERB	_	_	_	_	_	_
+12	izan	_	VERB	_	_	_	_	_	_
+13	klaseak	_	NOUN	_	_	_	_	_	_
+14	martxan	_	ADV	_	_	_	_	_	_
+15	daudela	_	ADV	_	_	_	_	_	_
+16	konturatzeko	_	VERB	_	_	_	_	_	_
+17	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-9
+1	Azkenean	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	hurtsu-hurtsu	_	VERB	_	_	_	_	_	_
+4	eginda	_	NOUN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	erabaki	_	VERB	_	_	_	_	_	_
+7	latza	_	NOUN	_	_	_	_	_	_
+8	hartu	_	VERB	_	_	_	_	_	_
+9	zuen	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-10
+1	Baina	_	PROPN	_	_	_	_	_	_
+2	Aitor	_	PROPN	_	_	_	_	_	_
+3	ez	_	ADV	_	_	_	_	_	_
+4	zion	_	PROPN	_	_	_	_	_	_
+5	axola	_	PROPN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	ardura	_	NOUN	_	_	_	_	_	_
+8	garrantzizkoagoak	_	ADJ	_	_	_	_	_	_
+9	zituen	_	VERB	_	_	_	_	_	_
+10	jai	_	PRON	_	_	_	_	_	_
+11	bat	_	PRON	_	_	_	_	_	_
+12	baino	_	ADV	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-11
+1	Mende	_	PROPN	_	_	_	_	_	_
+2	honen	_	NOUN	_	_	_	_	_	_
+3	berrogeigarren	_	NOUN	_	_	_	_	_	_
+4	hamarkadan	_	NOUN	_	_	_	_	_	_
+5	oraindik	_	ADV	_	_	_	_	_	_
+6	Nafarroako	_	PROPN	_	_	_	_	_	_
+7	Sakana	_	NOUN	_	_	_	_	_	_
+8	bailarako	_	ADP	_	_	_	_	_	_
+9	haurrek	_	PRON	_	_	_	_	_	_
+10	jotzen	_	VERB	_	_	_	_	_	_
+11	zituzten	_	VERB	_	_	_	_	_	_
+12	txulubita	_	NOUN	_	_	_	_	_	_
+13	hauek	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-12
+1	Ez	_	PRON	_	_	_	_	_	_
+2	dakit	_	ADJ	_	_	_	_	_	_
+3	,	_	PUNCT	_	_	_	_	_	_
+4	baina	_	VERB	_	_	_	_	_	_
+5	nire	_	PRON	_	_	_	_	_	_
+6	hankak	_	NOUN	_	_	_	_	_	_
+7	ondo	_	ADP	_	_	_	_	_	_
+8	badaude	_	ADV	_	_	_	_	_	_
+9	,	_	ADP	_	_	_	_	_	_
+10	datorren	_	NOUN	_	_	_	_	_	_
+11	urtean	_	NOUN	_	_	_	_	_	_
+12	ere	_	ADV	_	_	_	_	_	_
+13	hor	_	PRON	_	_	_	_	_	_
+14	izango	_	VERB	_	_	_	_	_	_
+15	naiz	_	VERB	_	_	_	_	_	_
+16	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-13
+1	Lerro	_	PROPN	_	_	_	_	_	_
+2	guztien	_	NOUN	_	_	_	_	_	_
+3	artean	_	VERB	_	_	_	_	_	_
+4	oreka	_	NOUN	_	_	_	_	_	_
+5	da	_	AUX	_	_	_	_	_	_
+6	Frantziaren	_	PROPN	_	_	_	_	_	_
+7	dohain	_	NOUN	_	_	_	_	_	_
+8	nagusia	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-14
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	hizkuntzan	_	NOUN	_	_	_	_	_	_
+3	suk	_	ADV	_	_	_	_	_	_
+4	ezagutzea	_	NOUN	_	_	_	_	_	_
+5	ezinezkoa	_	ADJ	_	_	_	_	_	_
+6	da	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-15
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	zoaz	_	PROPN	_	_	_	_	_	_
+3	hizteginak	_	NOUN	_	_	_	_	_	_
+4	eta	_	ADV	_	_	_	_	_	_
+5	guztiak	_	NOUN	_	_	_	_	_	_
+6	berregokitzeko	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-16
+1	G	_	PROPN	_	_	_	_	_	_
+2	IIIan	_	PROPN	_	_	_	_	_	_
+3	gailurra	_	PROPN	_	_	_	_	_	_
+4	9:00ak	_	NUM	_	_	_	_	_	_
+5	aldera	_	NOUN	_	_	_	_	_	_
+6	egin	_	PART	_	_	_	_	_	_
+7	genuen	_	NOUN	_	_	_	_	_	_
+8	,	_	PUNCT	_	_	_	_	_	_
+9	eta	_	NOUN	_	_	_	_	_	_
+10	hirugarren	_	ADJ	_	_	_	_	_	_
+11	kanpamendura	_	NOUN	_	_	_	_	_	_
+12	jaitsita	_	VERB	_	_	_	_	_	_
+13	,	_	VERB	_	_	_	_	_	_
+14	7.200	_	PUNCT	_	_	_	_	_	_
+15	metroetan	_	NUM	_	_	_	_	_	_
+16	atseden	_	NOUN	_	_	_	_	_	_
+17	hartu	_	VERB	_	_	_	_	_	_
+18	genuen	_	NOUN	_	_	_	_	_	_
+19	,	_	PUNCT	_	_	_	_	_	_
+20	eta	_	NOUN	_	_	_	_	_	_
+21	jan	_	VERB	_	_	_	_	_	_
+22	eta	_	PART	_	_	_	_	_	_
+23	edan	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-17
+1	Udako	_	PROPN	_	_	_	_	_	_
+2	oporrak	_	PROPN	_	_	_	_	_	_
+3	zetozen	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-18
+1	Munduan	_	PROPN	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	den	_	AUX	_	_	_	_	_	_
+4	guztiak	_	NOUN	_	_	_	_	_	_
+5	gure	_	PRON	_	_	_	_	_	_
+6	ardura	_	NOUN	_	_	_	_	_	_
+7	ere	_	ADV	_	_	_	_	_	_
+8	badela	_	ADV	_	_	_	_	_	_
+9	pentsatu	_	VERB	_	_	_	_	_	_
+10	behar	_	VERB	_	_	_	_	_	_
+11	dugu	_	AUX	_	_	_	_	_	_
+
+# sent_id = synthetic-19
+1	Bestetik	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	Pauek	_	PROPN	_	_	_	_	_	_
+4	28-27	_	NUM	_	_	_	_	_	_
+5	irabazi	_	VERB	_	_	_	_	_	_
+6	zion	_	PROPN	_	_	_	_	_	_
+7	atzo	_	VERB	_	_	_	_	_	_
+8	Montferrandi	_	PROPN	_	_	_	_	_	_
+9	,	_	PUNCT	_	_	_	_	_	_
+10	hiru	_	NUM	_	_	_	_	_	_
+11	entsegu	_	VERB	_	_	_	_	_	_
+12	eginda	_	VERB	_	_	_	_	_	_
+13	,	_	PUNCT	_	_	_	_	_	_
+14	eta	_	ADV	_	_	_	_	_	_
+15	finalerdi	_	VERB	_	_	_	_	_	_
+16	bat	_	NUM	_	_	_	_	_	_
+17	jokatuko	_	VERB	_	_	_	_	_	_
+18	du	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-20
+1	Aitzinek	_	PROPN	_	_	_	_	_	_
+2	eskuarki	_	ADJ	_	_	_	_	_	_
+3	egon	_	VERB	_	_	_	_	_	_
+4	behar	_	VERB	_	_	_	_	_	_
+5	du	_	NUM	_	_	_	_	_	_
+6	;	_	PUNCT	_	_	_	_	_	_
+7	eskuarki	_	ADJ	_	_	_	_	_	_
+8	da	_	AUX	_	_	_	_	_	_
+9	umeari	_	VERB	_	_	_	_	_	_
+10	buruz	_	ADP	_	_	_	_	_	_
+11	erabakitzeko	_	VERB	_	_	_	_	_	_
+12	pertsonarik	_	NOUN	_	_	_	_	_	_
+13	egokiena	_	ADJ	_	_	_	_	_	_
+14	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-21
+1	Partiduko	_	PROPN	_	_	_	_	_	_
+2	arbitroak	_	NOUN	_	_	_	_	_	_
+3	Euskal	_	PROPN	_	_	_	_	_	_
+4	Hitzak	_	NOUN	_	_	_	_	_	_
+5	izango	_	VERB	_	_	_	_	_	_
+6	dira	_	VERB	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	Espainiakoak	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-22
+1	Elianek	_	PROPN	_	_	_	_	_	_
+2	aitarekin	_	PROPN	_	_	_	_	_	_
+3	egon	_	PROPN	_	_	_	_	_	_
+4	beharko	_	VERB	_	_	_	_	_	_
+5	du	_	PRON	_	_	_	_	_	_
+6	;	_	PUNCT	_	_	_	_	_	_
+7	aita	_	PRON	_	_	_	_	_	_
+8	da	_	PRON	_	_	_	_	_	_
+9	umeari	_	VERB	_	_	_	_	_	_
+10	buruz	_	ADP	_	_	_	_	_	_
+11	erabakitzeko	_	VERB	_	_	_	_	_	_
+12	pertsonarik	_	NOUN	_	_	_	_	_	_
+13	egokiena	_	ADJ	_	_	_	_	_	_
+14	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-23
+1	Partiduko	_	PROPN	_	_	_	_	_	_
+2	arbitroak	_	NOUN	_	_	_	_	_	_
+3	Kekes	_	PROPN	_	_	_	_	_	_
+4	anaiak	_	NOUN	_	_	_	_	_	_
+5	izango	_	VERB	_	_	_	_	_	_
+6	dira	_	AUX	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	Espainiakoak	_	PROPN	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-24
+1	Azkenean	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	asagera	_	PROPN	_	_	_	_	_	_
+4	asagera	_	PROPN	_	_	_	_	_	_
+5	eginda	_	PROPN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	erabaki	_	PROPN	_	_	_	_	_	_
+8	latza	_	PROPN	_	_	_	_	_	_
+9	hartu	_	PROPN	_	_	_	_	_	_
+10	zuen	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-25
+1	Baina	_	PROPN	_	_	_	_	_	_
+2	Miren	_	PROPN	_	_	_	_	_	_
+3	ez	_	ADV	_	_	_	_	_	_
+4	zion	_	PROPN	_	_	_	_	_	_
+5	axola	_	PROPN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	ardura	_	NOUN	_	_	_	_	_	_
+8	garrantzizkoagoak	_	ADJ	_	_	_	_	_	_
+9	zituen	_	VERB	_	_	_	_	_	_
+10	jai	_	PRON	_	_	_	_	_	_
+11	bat	_	PRON	_	_	_	_	_	_
+12	baino	_	ADV	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-26
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	dago	_	PROPN	_	_	_	_	_	_
+3	gune	_	PROPN	_	_	_	_	_	_
+4	hura	_	PROPN	_	_	_	_	_	_
+5	zehaztuta	_	ADJ	_	_	_	_	_	_
+
+# sent_id = synthetic-27
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	zoaz	_	PROPN	_	_	_	_	_	_
+3	hobeto	_	PROPN	_	_	_	_	_	_
+4	eskerrik	_	PROPN	_	_	_	_	_	_
+5	beste	_	ADJ	_	_	_	_	_	_
+6	beste	_	ADJ	_	_	_	_	_	_
+7	beste	_	ADJ	_	_	_	_	_	_
+
+# sent_id = synthetic-28
+1	G	_	PROPN	_	_	_	_	_	_
+2	IIIan	_	PROPN	_	_	_	_	_	_
+3	gailurra	_	PROPN	_	_	_	_	_	_
+4	9:00ak	_	NUM	_	_	_	_	_	_
+5	aldera	_	NOUN	_	_	_	_	_	_
+6	egin	_	PART	_	_	_	_	_	_
+7	genuen	_	NOUN	_	_	_	_	_	_
+8	,	_	PUNCT	_	_	_	_	_	_
+9	eta	_	NOUN	_	_	_	_	_	_
+10	hirugarren	_	ADJ	_	_	_	_	_	_
+11	kanpamendura	_	NOUN	_	_	_	_	_	_
+12	jaitsita	_	VERB	_	_	_	_	_	_
+13	,	_	VERB	_	_	_	_	_	_
+14	7.200	_	PUNCT	_	_	_	_	_	_
+15	metroetan	_	NUM	_	_	_	_	_	_
+16	atseden	_	NOUN	_	_	_	_	_	_
+17	hartu	_	VERB	_	_	_	_	_	_
+18	genuen	_	NOUN	_	_	_	_	_	_
+19	,	_	PUNCT	_	_	_	_	_	_
+20	eta	_	NOUN	_	_	_	_	_	_
+21	jan	_	VERB	_	_	_	_	_	_
+22	eta	_	PART	_	_	_	_	_	_
+23	edan	_	VERB	_	_	_	_	_	_
+24	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-29
+1	Munduan	_	PROPN	_	_	_	_	_	_
+2	gertatzen	_	VERB	_	_	_	_	_	_
+3	den	_	AUX	_	_	_	_	_	_
+4	guztia	_	NOUN	_	_	_	_	_	_
+5	gure	_	PRON	_	_	_	_	_	_
+6	ardura	_	NOUN	_	_	_	_	_	_
+7	ere	_	ADV	_	_	_	_	_	_
+8	badela	_	ADV	_	_	_	_	_	_
+9	pentsatu	_	VERB	_	_	_	_	_	_
+10	behar	_	VERB	_	_	_	_	_	_
+11	dugu	_	AUX	_	_	_	_	_	_
+
+# sent_id = synthetic-30
+1	Gainera	_	PROPN	_	_	_	_	_	_
+2	arazo	_	NOUN	_	_	_	_	_	_
+3	psikikoak	_	NOUN	_	_	_	_	_	_
+4	izen ditut	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-31
+1	Lehenik	_	PROPN	_	_	_	_	_	_
+2	20.000	_	NUM	_	_	_	_	_	_
+3	baimen	_	NOUN	_	_	_	_	_	_
+4	banatuko	_	ADJ	_	_	_	_	_	_
+5	dira	_	VERB	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	beste	_	DET	_	_	_	_	_	_
+9	hainbeste	_	ADJ	_	_	_	_	_	_
+10	geroago	_	ADV	_	_	_	_	_	_
+
+# sent_id = synthetic-32
+1	Aitzoek	_	PROPN	_	_	_	_	_	_
+2	gizonarekin	_	NOUN	_	_	_	_	_	_
+3	egon	_	VERB	_	_	_	_	_	_
+4	beharko	_	VERB	_	_	_	_	_	_
+5	du	_	PRON	_	_	_	_	_	_
+6	;	_	PUNCT	_	_	_	_	_	_
+7	gizon	_	NOUN	_	_	_	_	_	_
+8	da	_	AUX	_	_	_	_	_	_
+9	umeari	_	VERB	_	_	_	_	_	_
+10	buruz	_	ADP	_	_	_	_	_	_
+11	erabakitzeko	_	VERB	_	_	_	_	_	_
+12	pertsonarik	_	NOUN	_	_	_	_	_	_
+13	egokiena	_	ADJ	_	_	_	_	_	_
+14	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-33
+1	Partiduko	_	PROPN	_	_	_	_	_	_
+2	arbitroak	_	NOUN	_	_	_	_	_	_
+3	Kekes	_	PROPN	_	_	_	_	_	_
+4	anaiak	_	NOUN	_	_	_	_	_	_
+5	izango	_	VERB	_	_	_	_	_	_
+6	dira	_	AUX	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	Espainiakoak	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-34
+1	Azkenean	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	sukain	_	NOUN	_	_	_	_	_	_
+4	sukain	_	NOUN	_	_	_	_	_	_
+5	eginda	_	NOUN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	erabaki	_	VERB	_	_	_	_	_	_
+8	latza	_	NOUN	_	_	_	_	_	_
+9	hartu	_	VERB	_	_	_	_	_	_
+10	zuen	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-35
+1	Gizakia	_	PROPN	_	_	_	_	_	_
+2	ez	_	ADV	_	_	_	_	_	_
+3	da	_	ADP	_	_	_	_	_	_
+4	hitz	_	NOUN	_	_	_	_	_	_
+5	baldintza	_	NOUN	_	_	_	_	_	_
+6	tz	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-36
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	zoz	_	PROPN	_	_	_	_	_	_
+3	oporretan	_	NOUN	_	_	_	_	_	_
+4	ala	_	PRON	_	_	_	_	_	_
+5	?	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-37
+1	G	_	PROPN	_	_	_	_	_	_
+2	IIIan	_	PROPN	_	_	_	_	_	_
+3	gailurra	_	PROPN	_	_	_	_	_	_
+4	9:00ak	_	NUM	_	_	_	_	_	_
+5	aldera	_	NOUN	_	_	_	_	_	_
+6	egin	_	VERB	_	_	_	_	_	_
+7	genuen	_	NOUN	_	_	_	_	_	_
+8	,	_	PUNCT	_	_	_	_	_	_
+9	eta	_	NOUN	_	_	_	_	_	_
+10	hirugarren	_	ADJ	_	_	_	_	_	_
+11	kanpamendura	_	NOUN	_	_	_	_	_	_
+12	jaitsita	_	VERB	_	_	_	_	_	_
+13	,	_	VERB	_	_	_	_	_	_
+14	7.500	_	PUNCT	_	_	_	_	_	_
+15	metroetan	_	NUM	_	_	_	_	_	_
+16	atseden	_	NOUN	_	_	_	_	_	_
+17	hartu	_	VERB	_	_	_	_	_	_
+18	genuen	_	NOUN	_	_	_	_	_	_
+19	,	_	PUNCT	_	_	_	_	_	_
+20	eta	_	NOUN	_	_	_	_	_	_
+21	jan	_	VERB	_	_	_	_	_	_
+22	eta	_	NOUN	_	_	_	_	_	_
+23	edan	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-38
+1	Udako	_	PROPN	_	_	_	_	_	_
+2	oporrak	_	PROPN	_	_	_	_	_	_
+3	zetozen	_	PROPN	_	_	_	_	_	_
+4	eta	_	ADV	_	_	_	_	_	_
+5	herritarrak	_	NOUN	_	_	_	_	_	_
+6	zuk	_	PRON	_	_	_	_	_	_
+7	zaituzte	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-39
+1	Gainera	_	PROPN	_	_	_	_	_	_
+2	arazo	_	NOUN	_	_	_	_	_	_
+3	psikikoak	_	NOUN	_	_	_	_	_	_
+4	izen dizut	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-40
+1	Eneko	_	PROPN	_	_	_	_	_	_
+2	eta	_	PRON	_	_	_	_	_	_
+3	Amaiaren	_	PROPN	_	_	_	_	_	_
+4	etxea	_	NOUN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	etxe	_	NOUN	_	_	_	_	_	_
+7	bloke	_	NOUN	_	_	_	_	_	_
+8	bateko	_	NUM	_	_	_	_	_	_
+9	hirugarren	_	NUM	_	_	_	_	_	_
+10	solairuan	_	NOUN	_	_	_	_	_	_
+11	dago	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-41
+1	Lehenik	_	PROPN	_	_	_	_	_	_
+2	5000	_	NUM	_	_	_	_	_	_
+3	baimen	_	NOUN	_	_	_	_	_	_
+4	banatuko	_	ADJ	_	_	_	_	_	_
+5	dira	_	VERB	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	beste	_	DET	_	_	_	_	_	_
+9	hainbeste	_	ADJ	_	_	_	_	_	_
+10	geroago	_	ADV	_	_	_	_	_	_
+
+# sent_id = synthetic-42
+1	EGUN	_	PROPN	_	_	_	_	_	_
+2	handia	_	ADJ	_	_	_	_	_	_
+3	izan	_	VERB	_	_	_	_	_	_
+4	daiteke	_	VERB	_	_	_	_	_	_
+5	biharkoa	_	ADJ	_	_	_	_	_	_
+6	Espainiako	_	PROPN	_	_	_	_	_	_
+7	futbolarentzat	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-43
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	derbia	_	NOUN	_	_	_	_	_	_
+3	da	_	ADV	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	partidu	_	NOUN	_	_	_	_	_	_
+6	berezia	_	ADJ	_	_	_	_	_	_
+7	da	_	ADV	_	_	_	_	_	_
+8	guretzat	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-44
+1	Urralburu	_	PROPN	_	_	_	_	_	_
+2	kasuko	_	PROPN	_	_	_	_	_	_
+3	inputatuek	_	VERB	_	_	_	_	_	_
+4	jarri	_	VERB	_	_	_	_	_	_
+5	errekurtsoak	_	NOUN	_	_	_	_	_	_
+6	datorren	_	ADJ	_	_	_	_	_	_
+7	urtarrilaren	_	NOUN	_	_	_	_	_	_
+8	10ean	_	NUM	_	_	_	_	_	_
+9	aztertuko	_	VERB	_	_	_	_	_	_
+10	ditu	_	AUX	_	_	_	_	_	_
+11	Auzitegi	_	PROPN	_	_	_	_	_	_
+12	Gorenak	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-45
+1	Aurkikuntza	_	PROPN	_	_	_	_	_	_
+2	baldintzatik	_	ADP	_	_	_	_	_	_
+3	hurbil	_	ADV	_	_	_	_	_	_
+4	egun	_	NOUN	_	_	_	_	_	_
+5	hondartzan	_	NOUN	_	_	_	_	_	_
+6	zehaztu	_	VERB	_	_	_	_	_	_
+7	izenak	_	NOUN	_	_	_	_	_	_
+8	hain	_	ADV	_	_	_	_	_	_
+9	beste	_	DET	_	_	_	_	_	_
+10	hizkuntza	_	NOUN	_	_	_	_	_	_
+11	hobeto	_	ADJ	_	_	_	_	_	_
+12	egiten	_	VERB	_	_	_	_	_	_
+13	dut	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-46
+1	Horrek	_	PROPN	_	_	_	_	_	_
+2	haserretu	_	PROPN	_	_	_	_	_	_
+3	egin	_	VERB	_	_	_	_	_	_
+4	du	_	PRON	_	_	_	_	_	_
+5	Eritreako	_	PROPN	_	_	_	_	_	_
+6	Gobernua	_	NOUN	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	okupatutako	_	PART	_	_	_	_	_	_
+9	lurrak	_	NOUN	_	_	_	_	_	_
+10	bere	_	PRON	_	_	_	_	_	_
+11	subiranotasunpekoak	_	NOUN	_	_	_	_	_	_
+12	direla	_	ADV	_	_	_	_	_	_
+13	ustetzen	_	VERB	_	_	_	_	_	_
+14	baitu	_	ADV	_	_	_	_	_	_
+
+# sent_id = synthetic-47
+1	Baina	_	PROPN	_	_	_	_	_	_
+2	ordurako	_	ADJ	_	_	_	_	_	_
+3	Kurt	_	PROPN	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	zutitu	_	VERB	_	_	_	_	_	_
+6	ondoren	_	ADP	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	aldentzen	_	VERB	_	_	_	_	_	_
+9	ari	_	VERB	_	_	_	_	_	_
+10	zen	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-48
+1	Saia	_	PROPN	_	_	_	_	_	_
+2	zaitez	_	VERB	_	_	_	_	_	_
+3	zeure	_	PRON	_	_	_	_	_	_
+4	inguruan	_	NOUN	_	_	_	_	_	_
+5	ezagunak	_	ADJ	_	_	_	_	_	_
+6	izen	_	NOUN	_	_	_	_	_	_
+7	ditezkeen	_	VERB	_	_	_	_	_	_
+8	substantzia	_	NOUN	_	_	_	_	_	_
+9	puruen	_	PROPN	_	_	_	_	_	_
+10	zerrenda	_	NOUN	_	_	_	_	_	_
+11	bat	_	NUM	_	_	_	_	_	_
+12	bilatzen	_	VERB	_	_	_	_	_	_
+13	eta	_	CCONJ	_	_	_	_	_	_
+14	osatu	_	VERB	_	_	_	_	_	_
+15	hurrengo	_	ADJ	_	_	_	_	_	_
+16	taularen	_	NOUN	_	_	_	_	_	_
+17	tankerako	_	ADJ	_	_	_	_	_	_
+18	bat	_	NUM	_	_	_	_	_	_
+
+# sent_id = synthetic-49
+1	LONDRES	_	PROPN	_	_	_	_	_	_
+2	hiriareko	_	ADJ	_	_	_	_	_	_
+3	Poliziak	_	NOUN	_	_	_	_	_	_
+4	52	_	NUM	_	_	_	_	_	_
+5	urteko	_	ADJ	_	_	_	_	_	_
+6	gizonezko	_	ADJ	_	_	_	_	_	_
+7	bat	_	PRON	_	_	_	_	_	_
+8	atxilotu	_	VERB	_	_	_	_	_	_
+9	du	_	AUX	_	_	_	_	_	_
+10	,	_	PUNCT	_	_	_	_	_	_
+11	Emma	_	PROPN	_	_	_	_	_	_
+12	Smith	_	PROPN	_	_	_	_	_	_
+13	10	_	NUM	_	_	_	_	_	_
+14	urteko	_	ADJ	_	_	_	_	_	_
+15	neskatoa	_	NOUN	_	_	_	_	_	_
+16	bahitu	_	VERB	_	_	_	_	_	_
+17	eta	_	CCONJ	_	_	_	_	_	_
+18	hiltzeaz	_	VERB	_	_	_	_	_	_
+19	susmagarri	_	SCONJ	_	_	_	_	_	_
+20	baita	_	VERB	_	_	_	_	_	_
+21	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-50
+1	Errepide	_	PROPN	_	_	_	_	_	_
+2	bat	_	PRON	_	_	_	_	_	_
+3	moztu	_	PRON	_	_	_	_	_	_
+4	zituzten	_	VERB	_	_	_	_	_	_
+5	manifestariek	_	NOUN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	denda	_	NOUN	_	_	_	_	_	_
+9	eta	_	CCONJ	_	_	_	_	_	_
+10	lantegi	_	NOUN	_	_	_	_	_	_
+11	asko	_	NOUN	_	_	_	_	_	_
+12	itxi	_	VERB	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-51
+1	Gainera	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	bost	_	NOUN	_	_	_	_	_	_
+4	gol	_	NOUN	_	_	_	_	_	_
+5	jaso	_	NOUN	_	_	_	_	_	_
+6	eta	_	NOUN	_	_	_	_	_	_
+7	bi	_	ADV	_	_	_	_	_	_
+8	sartu	_	VERB	_	_	_	_	_	_
+9	dute	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-52
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	dauka	_	PROPN	_	_	_	_	_	_
+3	atsedenik	_	PROPN	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	guztiz	_	PRON	_	_	_	_	_	_
+6	jarraipeneko	_	ADJ	_	_	_	_	_	_
+7	bidea	_	NOUN	_	_	_	_	_	_
+8	da	_	VERB	_	_	_	_	_	_
+9	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-53
+1	Gertatu	_	PROPN	_	_	_	_	_	_
+2	da	_	AUX	_	_	_	_	_	_
+3	zaurituetatik	_	NOUN	_	_	_	_	_	_
+4	batzuk	_	DET	_	_	_	_	_	_
+5	oso	_	ADJ	_	_	_	_	_	_
+6	egoera	_	NOUN	_	_	_	_	_	_
+7	larrian	_	NOUN	_	_	_	_	_	_
+8	daude	_	VERB	_	_	_	_	_	_
+9	eta	_	CCONJ	_	_	_	_	_	_
+10	litekeena	_	ADJ	_	_	_	_	_	_
+11	da	_	AUX	_	_	_	_	_	_
+12	baten	_	DET	_	_	_	_	_	_
+13	bat	_	PRON	_	_	_	_	_	_
+14	hiltzea	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-54
+1	Katzavek	_	PROPN	_	_	_	_	_	_
+2	irabazi	_	VERB	_	_	_	_	_	_
+3	izenak	_	NOUN	_	_	_	_	_	_
+4	agerian	_	NOUN	_	_	_	_	_	_
+5	utzi	_	PART	_	_	_	_	_	_
+6	du	_	PRON	_	_	_	_	_	_
+7	etsipen	_	VERB	_	_	_	_	_	_
+8	handia	_	ADJ	_	_	_	_	_	_
+9	sortu	_	VERB	_	_	_	_	_	_
+10	duela	_	ADV	_	_	_	_	_	_
+11	Baraken	_	PROPN	_	_	_	_	_	_
+12	politikak	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-55
+1	Iragan	_	PROPN	_	_	_	_	_	_
+2	kurtsoko	_	PROPN	_	_	_	_	_	_
+3	ildoari	_	PROPN	_	_	_	_	_	_
+4	jarraiki	_	PROPN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	unibertsitatean	_	NOUN	_	_	_	_	_	_
+7	ez	_	AUX	_	_	_	_	_	_
+8	da	_	AUX	_	_	_	_	_	_
+9	denbora	_	NOUN	_	_	_	_	_	_
+10	asko	_	ADV	_	_	_	_	_	_
+11	behar	_	VERB	_	_	_	_	_	_
+12	izen	_	NOUN	_	_	_	_	_	_
+13	klaseak	_	NOUN	_	_	_	_	_	_
+14	martxan	_	ADV	_	_	_	_	_	_
+15	daudela	_	VERB	_	_	_	_	_	_
+16	konturatzeko	_	VERB	_	_	_	_	_	_
+17	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-56
+1	Lerro	_	PROPN	_	_	_	_	_	_
+2	guztien	_	NOUN	_	_	_	_	_	_
+3	arteeko	_	NOUN	_	_	_	_	_	_
+4	oreka	_	NOUN	_	_	_	_	_	_
+5	da	_	AUX	_	_	_	_	_	_
+6	Espainiaren	_	PROPN	_	_	_	_	_	_
+7	dohain	_	NOUN	_	_	_	_	_	_
+8	nagusia	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-57
+1	Gizakia	_	PROPN	_	_	_	_	_	_
+2	ez	_	ADV	_	_	_	_	_	_
+3	da	_	ADV	_	_	_	_	_	_
+4	mugatua	_	VERB	_	_	_	_	_	_
+5	espazioan	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-58
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	zoaz	_	PROPN	_	_	_	_	_	_
+3	hizkuntzaz	_	NOUN	_	_	_	_	_	_
+4	aldiz	_	NOUN	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	beste	_	DET	_	_	_	_	_	_
+7	hizkuntza	_	NOUN	_	_	_	_	_	_
+8	bat	_	PRON	_	_	_	_	_	_
+9	beste	_	DET	_	_	_	_	_	_
+
+# sent_id = synthetic-59
+1	Gainera	_	PROPN	_	_	_	_	_	_
+2	arazo	_	NOUN	_	_	_	_	_	_
+3	psikikoak	_	NOUN	_	_	_	_	_	_
+4	izen	_	NOUN	_	_	_	_	_	_
+5	ditut	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-60
+1	Eneko	_	PROPN	_	_	_	_	_	_
+2	eta	_	PRON	_	_	_	_	_	_
+3	Ainhoa	_	PROPN	_	_	_	_	_	_
+4	ren	_	PRON	_	_	_	_	_	_
+5	etxea	_	NOUN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	etxe	_	NOUN	_	_	_	_	_	_
+8	bloke	_	NOUN	_	_	_	_	_	_
+9	bateko	_	NOUN	_	_	_	_	_	_
+10	hirugarren	_	ADJ	_	_	_	_	_	_
+11	solairuan	_	NOUN	_	_	_	_	_	_
+12	dago	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-61
+1	Gaurko	_	PROPN	_	_	_	_	_	_
+2	ikasketan	_	VERB	_	_	_	_	_	_
+3	estatistiketan	_	NOUN	_	_	_	_	_	_
+4	laborategiaren	_	NOUN	_	_	_	_	_	_
+5	bidean	_	NOUN	_	_	_	_	_	_
+6	lortu	_	VERB	_	_	_	_	_	_
+7	dute	_	AUX	_	_	_	_	_	_
+8	datu	_	NOUN	_	_	_	_	_	_
+9	kantitatea	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-62
+1	Horrek	_	PROPN	_	_	_	_	_	_
+2	haserretu	_	PROPN	_	_	_	_	_	_
+3	egin	_	VERB	_	_	_	_	_	_
+4	du	_	PRON	_	_	_	_	_	_
+5	Eritreako	_	PROPN	_	_	_	_	_	_
+6	Gobernua	_	NOUN	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	okupatutako	_	PART	_	_	_	_	_	_
+9	lurrak	_	NOUN	_	_	_	_	_	_
+10	bere	_	PRON	_	_	_	_	_	_
+11	subiranotasunpekoak	_	NOUN	_	_	_	_	_	_
+12	direla	_	ADV	_	_	_	_	_	_
+13	ustetzen	_	VERB	_	_	_	_	_	_
+14	baitu	_	ADV	_	_	_	_	_	_
+15	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-63
+1	Gainera	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	bost	_	NOUN	_	_	_	_	_	_
+4	gol	_	NOUN	_	_	_	_	_	_
+5	jaso	_	NOUN	_	_	_	_	_	_
+6	eta	_	NOUN	_	_	_	_	_	_
+7	bakarra	_	NOUN	_	_	_	_	_	_
+8	sartu	_	VERB	_	_	_	_	_	_
+9	dute	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-64
+1	Gertatzen	_	VERB	_	_	_	_	_	_
+2	den	_	PRON	_	_	_	_	_	_
+3	zaurituetatik	_	NOUN	_	_	_	_	_	_
+4	batzuk	_	PRON	_	_	_	_	_	_
+5	oso	_	ADJ	_	_	_	_	_	_
+6	egoera	_	NOUN	_	_	_	_	_	_
+7	larrian	_	NOUN	_	_	_	_	_	_
+8	daude	_	VERB	_	_	_	_	_	_
+9	eta	_	CCONJ	_	_	_	_	_	_
+10	litekeena	_	ADJ	_	_	_	_	_	_
+11	da	_	AUX	_	_	_	_	_	_
+12	baten	_	DET	_	_	_	_	_	_
+13	bat	_	PRON	_	_	_	_	_	_
+14	hiltzea	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-65
+1	Jendeak	_	PROPN	_	_	_	_	_	_
+2	ez	_	PRON	_	_	_	_	_	_
+3	dira	_	NOUN	_	_	_	_	_	_
+4	ezkontzen	_	VERB	_	_	_	_	_	_
+5	hona	_	ADV	_	_	_	_	_	_
+
+# sent_id = synthetic-66
+1	Eguraldi	_	PROPN	_	_	_	_	_	_
+2	freskoak	_	NOUN	_	_	_	_	_	_
+3	lasterketa	_	NOUN	_	_	_	_	_	_
+4	azkarra	_	ADJ	_	_	_	_	_	_
+5	eragingo	_	VERB	_	_	_	_	_	_
+6	du	_	PRON	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	ibilbidea	_	NOUN	_	_	_	_	_	_
+9	ere	_	ADV	_	_	_	_	_	_
+10	oso	_	ADJ	_	_	_	_	_	_
+11	egokia	_	ADJ	_	_	_	_	_	_
+12	da	_	AUX	_	_	_	_	_	_
+13	niretzat	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-67
+1	Belaunketa	_	PROPN	_	_	_	_	_	_
+2	erabiltzen	_	VERB	_	_	_	_	_	_
+3	da	_	AUX	_	_	_	_	_	_
+4	landare	_	NOUN	_	_	_	_	_	_
+5	hurtagarriak	_	ADJ	_	_	_	_	_	_
+6	edo	_	CCONJ	_	_	_	_	_	_
+7	herrestariak	_	NOUN	_	_	_	_	_	_
+8	ugaltzeko	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-68
+1	Komisariak	_	NOUN	_	_	_	_	_	_
+2	diligentziak	_	NOUN	_	_	_	_	_	_
+3	egin	_	VERB	_	_	_	_	_	_
+4	ondoren	_	ADV	_	_	_	_	_	_
+5	aske	_	ADV	_	_	_	_	_	_
+6	utzi	_	VERB	_	_	_	_	_	_
+7	zuten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-69
+1	Bao	_	PROPN	_	_	_	_	_	_
+2	gehienak	_	ADJ	_	_	_	_	_	_
+3	erdi-puntuko	_	NOUN	_	_	_	_	_	_
+4	arkukoak	_	ADJ	_	_	_	_	_	_
+5	dira	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-70
+1	GUARDIA	_	PROPN	_	_	_	_	_	_
+2	ZIBILAK	_	PROPN	_	_	_	_	_	_
+3	agiririk	_	VERB	_	_	_	_	_	_
+4	gabeko	_	VERB	_	_	_	_	_	_
+5	75	_	NUM	_	_	_	_	_	_
+6	magrebiar	_	PROPN	_	_	_	_	_	_
+7	atzeman	_	NOUN	_	_	_	_	_	_
+8	zituen	_	VERB	_	_	_	_	_	_
+9	atzo	_	ADV	_	_	_	_	_	_
+10	Cadi	_	PROPN	_	_	_	_	_	_
+11	zen	_	ADV	_	_	_	_	_	_
+12	Espainia	_	PROPN	_	_	_	_	_	_
+13	hegoaldean	_	ADP	_	_	_	_	_	_
+
+# sent_id = synthetic-71
+1	Eskolako	_	PROPN	_	_	_	_	_	_
+2	ikasleak	_	NOUN	_	_	_	_	_	_
+3	hizkuntza	_	NOUN	_	_	_	_	_	_
+4	bat	_	NUM	_	_	_	_	_	_
+5	garrantzitsu	_	ADJ	_	_	_	_	_	_
+6	dute	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-72
+1	Iñaki	_	PROPN	_	_	_	_	_	_
+2	Ochoa	_	PROPN	_	_	_	_	_	_
+3	etapa	_	NOUN	_	_	_	_	_	_
+4	garaileak	_	NOUN	_	_	_	_	_	_
+5	eta	_	ADV	_	_	_	_	_	_
+6	Markus	_	PROPN	_	_	_	_	_	_
+7	Ferber	_	PROPN	_	_	_	_	_	_
+8	alemaniarrak	_	NOUN	_	_	_	_	_	_
+9	hurrengo	_	ADJ	_	_	_	_	_	_
+10	egunetako	_	ADJ	_	_	_	_	_	_
+11	etapa	_	NOUN	_	_	_	_	_	_
+12	zailei	_	NOUN	_	_	_	_	_	_
+13	ekiteko	_	PART	_	_	_	_	_	_
+14	indartsu	_	ADJ	_	_	_	_	_	_
+15	daudela	_	ADV	_	_	_	_	_	_
+16	erakusi	_	VERB	_	_	_	_	_	_
+17	nahi	_	ADV	_	_	_	_	_	_
+18	izan	_	VERB	_	_	_	_	_	_
+19	zuten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-73
+1	Bostugarren	_	PROPN	_	_	_	_	_	_
+2	lerro	_	VERB	_	_	_	_	_	_
+3	osatua	_	VERB	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	orekatua	_	VERB	_	_	_	_	_	_
+6	dute	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-74
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiria	_	NOUN	_	_	_	_	_	_
+3	herrialdeko	_	ADJ	_	_	_	_	_	_
+4	ekarpenak	_	NOUN	_	_	_	_	_	_
+5	Euskal	_	PROPN	_	_	_	_	_	_
+6	Hirian	_	NOUN	_	_	_	_	_	_
+7	bizantzia	_	NOUN	_	_	_	_	_	_
+8	lanean	_	NOUN	_	_	_	_	_	_
+9	dut	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-75
+1	Espezie	_	PROPN	_	_	_	_	_	_
+2	honetek	_	PROPN	_	_	_	_	_	_
+3	ez	_	PRON	_	_	_	_	_	_
+4	du	_	PRON	_	_	_	_	_	_
+5	interes	_	NOUN	_	_	_	_	_	_
+6	gastronomikorik	_	NOUN	_	_	_	_	_	_
+7	mamia	_	PRON	_	_	_	_	_	_
+8	oso	_	NOUN	_	_	_	_	_	_
+9	gogorra	_	NOUN	_	_	_	_	_	_
+10	eta	_	PRON	_	_	_	_	_	_
+11	larruaren	_	NOUN	_	_	_	_	_	_
+12	antzekoa	_	ADJ	_	_	_	_	_	_
+13	duelako	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-76
+1	Denboraldi	_	PROPN	_	_	_	_	_	_
+2	honetan	_	ADP	_	_	_	_	_	_
+3	lortutako	_	ADP	_	_	_	_	_	_
+4	heldutasuna	_	NOUN	_	_	_	_	_	_
+5	datorren	_	ADP	_	_	_	_	_	_
+6	denboraldirako	_	ADP	_	_	_	_	_	_
+7	balio	_	NOUN	_	_	_	_	_	_
+8	handikoa	_	ADJ	_	_	_	_	_	_
+9	izango	_	VERB	_	_	_	_	_	_
+10	da	_	VERB	_	_	_	_	_	_
+11	dudarik	_	ADV	_	_	_	_	_	_
+12	gabe	_	PART	_	_	_	_	_	_
+
+# sent_id = synthetic-77
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiria	_	NOUN	_	_	_	_	_	_
+3	du	_	AUX	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	%40	_	SYM	_	_	_	_	_	_
+6	pobrezian	_	NOUN	_	_	_	_	_	_
+7	bizi	_	VERB	_	_	_	_	_	_
+8	dira	_	AUX	_	_	_	_	_	_
+
+# sent_id = synthetic-78
+1	Uste	_	PROPN	_	_	_	_	_	_
+2	guztien	_	NOUN	_	_	_	_	_	_
+3	arabera	_	NOUN	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	Vojislav	_	PROPN	_	_	_	_	_	_
+6	Kostunica	_	PROPN	_	_	_	_	_	_
+7	koalizio	_	NOUN	_	_	_	_	_	_
+8	ERROTA	_	PROPN	_	_	_	_	_	_
+9	ko	_	PRON	_	_	_	_	_	_
+10	Serbiako	_	PROPN	_	_	_	_	_	_
+11	Opozizio	_	NOUN	_	_	_	_	_	_
+12	Demokratikoa	_	NOUN	_	_	_	_	_	_
+13	irabaziko	_	VERB	_	_	_	_	_	_
+14	du	_	AUX	_	_	_	_	_	_
+15	,	_	PUNCT	_	_	_	_	_	_
+16	eta	_	CCONJ	_	_	_	_	_	_
+17	hala	_	ADV	_	_	_	_	_	_
+18	balitz	_	VERB	_	_	_	_	_	_
+19	,	_	PUNCT	_	_	_	_	_	_
+20	Zoran	_	PROPN	_	_	_	_	_	_
+21	Djinjic	_	PROPN	_	_	_	_	_	_
+22	izango	_	VERB	_	_	_	_	_	_
+23	litzateke	_	VERB	_	_	_	_	_	_
+24	Serbiako	_	PROPN	_	_	_	_	_	_
+25	lehen	_	ADJ	_	_	_	_	_	_
+26	ministro	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-79
+1	Hala	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	ostiraleko	_	NOUN	_	_	_	_	_	_
+4	egunean	_	NOUN	_	_	_	_	_	_
+5	zehar	_	ADV	_	_	_	_	_	_
+6	euriak	_	NOUN	_	_	_	_	_	_
+7	bustitako	_	ADJ	_	_	_	_	_	_
+8	lurrean	_	NOUN	_	_	_	_	_	_
+9	irrist	_	NOUN	_	_	_	_	_	_
+10	egin	_	VERB	_	_	_	_	_	_
+11	zuten	_	VERB	_	_	_	_	_	_
+12	aitzinaldeko	_	ADJ	_	_	_	_	_	_
+13	hainbat	_	NUM	_	_	_	_	_	_
+14	ikuslek	_	NOUN	_	_	_	_	_	_
+15	eta	_	CCONJ	_	_	_	_	_	_
+16	jarraian	_	ADV	_	_	_	_	_	_
+17	bultzakada	_	NOUN	_	_	_	_	_	_
+18	handiak	_	ADJ	_	_	_	_	_	_
+19	izen	_	NOUN	_	_	_	_	_	_
+20	ziren	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-80
+1	Jontxuk	_	PROPN	_	_	_	_	_	_
+2	ezin	_	PRON	_	_	_	_	_	_
+3	zuen	_	PRON	_	_	_	_	_	_
+4	lorik	_	NOUN	_	_	_	_	_	_
+5	egin	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-81
+1	Begira	_	PROPN	_	_	_	_	_	_
+2	nola	_	PRON	_	_	_	_	_	_
+3	utzi	_	PRON	_	_	_	_	_	_
+4	nauzun	_	NOUN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	txo	_	ADV	_	_	_	_	_	_
+7	!	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-82
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hizkuntza	_	NOUN	_	_	_	_	_	_
+3	Aholkutu	_	NOUN	_	_	_	_	_	_
+4	Euskal	_	PROPN	_	_	_	_	_	_
+5	Hizkuntzarako	_	NOUN	_	_	_	_	_	_
+6	Hizkuntza	_	NOUN	_	_	_	_	_	_
+7	Aholkutu	_	NOUN	_	_	_	_	_	_
+8	Euskal	_	PROPN	_	_	_	_	_	_
+9	Hizkuntza	_	NOUN	_	_	_	_	_	_
+10	Aholkutu	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-83
+1	Albo	_	PROPN	_	_	_	_	_	_
+2	batera	_	NOUN	_	_	_	_	_	_
+3	utzi	_	PRON	_	_	_	_	_	_
+4	zuen	_	PRON	_	_	_	_	_	_
+5	gutuna	_	NOUN	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	haren	_	PRON	_	_	_	_	_	_
+8	kontenplazioa	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-84
+1	Alustiza	_	PROPN	_	_	_	_	_	_
+2	eta	_	PRON	_	_	_	_	_	_
+3	Rai	_	PROPN	_	_	_	_	_	_
+4	pixka	_	PROPN	_	_	_	_	_	_
+5	bat	_	NOUN	_	_	_	_	_	_
+6	esnatu	_	NOUN	_	_	_	_	_	_
+7	ziren	_	NOUN	_	_	_	_	_	_
+8	bukaerarako	_	ADP	_	_	_	_	_	_
+9	,	_	ADV	_	_	_	_	_	_
+10	baina	_	AUX	_	_	_	_	_	_
+11	ezin	_	NOUN	_	_	_	_	_	_
+12	izen	_	VERB	_	_	_	_	_	_
+13	zuten	_	NUM	_	_	_	_	_	_
+14	17tik	_	ADP	_	_	_	_	_	_
+15	haratago	_	ADV	_	_	_	_	_	_
+16	joan	_	VERB	_	_	_	_	_	_
+17	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-85
+1	Datu	_	PROPN	_	_	_	_	_	_
+2	garrantzitsua	_	NOUN	_	_	_	_	_	_
+3	da	_	VERB	_	_	_	_	_	_
+4	hori	_	PRON	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	datozen	_	PRON	_	_	_	_	_	_
+7	egunotan	_	NOUN	_	_	_	_	_	_
+8	irundarrek	_	NOUN	_	_	_	_	_	_
+9	erronka	_	NOUN	_	_	_	_	_	_
+10	handiak	_	ADJ	_	_	_	_	_	_
+11	baitituzte	_	VERB	_	_	_	_	_	_
+12	,	_	PUNCT	_	_	_	_	_	_
+13	Ligan	_	PROPN	_	_	_	_	_	_
+14	zein	_	DET	_	_	_	_	_	_
+15	Europan	_	PROPN	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-86
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	nafarra	_	PROPN	_	_	_	_	_	_
+4	izango	_	VERB	_	_	_	_	_	_
+5	da	_	AUX	_	_	_	_	_	_
+6	derbiko	_	PROPN	_	_	_	_	_	_
+7	epaile	_	NOUN	_	_	_	_	_	_
+8	nagusia	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-87
+1	EHUN	_	PROPN	_	_	_	_	_	_
+2	hondoratzen	_	VERB	_	_	_	_	_	_
+3	dugu	_	AUX	_	_	_	_	_	_
+4	horrela	_	ADV	_	_	_	_	_	_
+5	ez	_	ADV	_	_	_	_	_	_
+6	dakar	_	VERB	_	_	_	_	_	_
+7	guztiak	_	NOUN	_	_	_	_	_	_
+8	zehaztasun	_	NOUN	_	_	_	_	_	_
+9	garrantzitsuak	_	ADJ	_	_	_	_	_	_
+10	dut	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-88
+1	Normala	_	ADJ	_	_	_	_	_	_
+2	da	_	ADP	_	_	_	_	_	_
+3	kanpoko	_	NOUN	_	_	_	_	_	_
+4	taldeak	_	NOUN	_	_	_	_	_	_
+5	presio	_	NOUN	_	_	_	_	_	_
+6	modu	_	NOUN	_	_	_	_	_	_
+7	diferenteak	_	ADJ	_	_	_	_	_	_
+8	pairatu	_	VERB	_	_	_	_	_	_
+9	beharko	_	ADV	_	_	_	_	_	_
+10	luzatzea	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-89
+1	Bestelakorik	_	PROPN	_	_	_	_	_	_
+2	erran	_	PROPN	_	_	_	_	_	_
+3	daiteke	_	PROPN	_	_	_	_	_	_
+4	Bidasoa	_	PROPN	_	_	_	_	_	_
+5	z	_	SYM	_	_	_	_	_	_
+6	iparraldera	_	ADP	_	_	_	_	_	_
+
+# sent_id = synthetic-90
+1	EEBB-EK	_	PROPN	_	_	_	_	_	_
+2	Aucklandko	_	PROPN	_	_	_	_	_	_
+3	Jokoetara	_	PROPN	_	_	_	_	_	_
+4	eramango	_	PROPN	_	_	_	_	_	_
+5	duten	_	VERB	_	_	_	_	_	_
+6	saskibaloi	_	PROPN	_	_	_	_	_	_
+7	taldeak	_	NOUN	_	_	_	_	_	_
+8	atzo	_	PRON	_	_	_	_	_	_
+9	jokatu	_	VERB	_	_	_	_	_	_
+10	zuen	_	PRON	_	_	_	_	_	_
+11	prestaketako	_	VERB	_	_	_	_	_	_
+12	lehen	_	ADJ	_	_	_	_	_	_
+13	partidua	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-91
+1	Hitzaurreko	_	ADJ	_	_	_	_	_	_
+2	neska	_	NOUN	_	_	_	_	_	_
+3	atzeratua	_	ADJ	_	_	_	_	_	_
+4	hazero	_	NOUN	_	_	_	_	_	_
+5	edo	_	CCONJ	_	_	_	_	_	_
+6	hogeita	_	NUM	_	_	_	_	_	_
+7	urteko	_	ADJ	_	_	_	_	_	_
+8	neskatila	_	NOUN	_	_	_	_	_	_
+9	oso	_	ADV	_	_	_	_	_	_
+10	polit	_	PROPN	_	_	_	_	_	_
+11	bihurtu	_	VERB	_	_	_	_	_	_
+12	da	_	AUX	_	_	_	_	_	_
+
+# sent_id = synthetic-92
+1	Ez	_	PRON	_	_	_	_	_	_
+2	zuen	_	VERB	_	_	_	_	_	_
+3	jakin	_	NOUN	_	_	_	_	_	_
+4	erantzuten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-93
+1	Luis	_	PROPN	_	_	_	_	_	_
+2	Fernandezek	_	PROPN	_	_	_	_	_	_
+3	fitxatu	_	VERB	_	_	_	_	_	_
+4	zuen	_	PRON	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	ikusteke	_	VERB	_	_	_	_	_	_
+7	dago	_	AUX	_	_	_	_	_	_
+8	zer	_	PRON	_	_	_	_	_	_
+9	erabakitzen	_	VERB	_	_	_	_	_	_
+10	duen	_	AUX	_	_	_	_	_	_
+11	Rojok	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-94
+1	Neuk	_	PROPN	_	_	_	_	_	_
+2	sartuko	_	NOUN	_	_	_	_	_	_
+3	zaitut	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-95
+1	Formula	_	PROPN	_	_	_	_	_	_
+2	hori	_	ADV	_	_	_	_	_	_
+3	frantses	_	PROPN	_	_	_	_	_	_
+4	askori	_	PROPN	_	_	_	_	_	_
+5	bihotzetik	_	ADP	_	_	_	_	_	_
+6	ateratzen	_	VERB	_	_	_	_	_	_
+7	zitzaien	_	VERB	_	_	_	_	_	_
+8	aldaketa	_	NOUN	_	_	_	_	_	_
+9	espektatibo	_	ADJ	_	_	_	_	_	_
+10	handiz	_	ADV	_	_	_	_	_	_
+11	ikusten	_	VERB	_	_	_	_	_	_
+12	baitzuten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-96
+1	Elianek	_	PROPN	_	_	_	_	_	_
+2	aitarekin	_	PROPN	_	_	_	_	_	_
+3	egon	_	PROPN	_	_	_	_	_	_
+4	behar	_	NOUN	_	_	_	_	_	_
+5	du	_	PRON	_	_	_	_	_	_
+6	;	_	PUNCT	_	_	_	_	_	_
+7	aita	_	PRON	_	_	_	_	_	_
+8	da	_	PRON	_	_	_	_	_	_
+9	umeari	_	VERB	_	_	_	_	_	_
+10	buruz	_	ADP	_	_	_	_	_	_
+11	erabakitzeko	_	VERB	_	_	_	_	_	_
+12	pertsonarik	_	NOUN	_	_	_	_	_	_
+13	egokiena	_	ADJ	_	_	_	_	_	_
+14	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-97
+1	Partiduko	_	PROPN	_	_	_	_	_	_
+2	arbitroak	_	NOUN	_	_	_	_	_	_
+3	Euskal	_	PROPN	_	_	_	_	_	_
+4	Hiria	_	NOUN	_	_	_	_	_	_
+5	izango	_	VERB	_	_	_	_	_	_
+6	dira	_	AUX	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	Frantziakoak	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-98
+1	Gaiari	_	PROPN	_	_	_	_	_	_
+2	ezagutuz	_	VERB	_	_	_	_	_	_
+3	ezin	_	VERB	_	_	_	_	_	_
+4	nezake	_	ADJ	_	_	_	_	_	_
+5	ezer	_	ADJ	_	_	_	_	_	_
+6	erran	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-99
+1	G	_	PROPN	_	_	_	_	_	_
+2	IIIan	_	PROPN	_	_	_	_	_	_
+3	gailurra	_	PROPN	_	_	_	_	_	_
+4	9:00ak	_	NUM	_	_	_	_	_	_
+5	aldera	_	NOUN	_	_	_	_	_	_
+6	egin	_	PART	_	_	_	_	_	_
+7	genuen	_	NOUN	_	_	_	_	_	_
+8	,	_	PUNCT	_	_	_	_	_	_
+9	eta	_	NOUN	_	_	_	_	_	_
+10	hirugarren	_	ADJ	_	_	_	_	_	_
+11	kanpamendura	_	NOUN	_	_	_	_	_	_
+12	jaitsita	_	VERB	_	_	_	_	_	_
+13	,	_	VERB	_	_	_	_	_	_
+14	7.100	_	PUNCT	_	_	_	_	_	_
+15	metroetan	_	NUM	_	_	_	_	_	_
+16	atseden	_	NOUN	_	_	_	_	_	_
+17	hartu	_	VERB	_	_	_	_	_	_
+18	genuen	_	NOUN	_	_	_	_	_	_
+19	,	_	PUNCT	_	_	_	_	_	_
+20	eta	_	NOUN	_	_	_	_	_	_
+21	jan	_	VERB	_	_	_	_	_	_
+22	eta	_	PART	_	_	_	_	_	_
+23	edan	_	VERB	_	_	_	_	_	_
+24	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-100
+1	Eneko	_	PROPN	_	_	_	_	_	_
+2	eta	_	PRON	_	_	_	_	_	_
+3	Aintzira	_	PROPN	_	_	_	_	_	_
+4	ren	_	PRON	_	_	_	_	_	_
+5	etxea	_	NOUN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	etxe	_	NOUN	_	_	_	_	_	_
+8	bloke	_	NOUN	_	_	_	_	_	_
+9	bateko	_	NOUN	_	_	_	_	_	_
+10	hurrengo	_	ADJ	_	_	_	_	_	_
+11	solairuan	_	NOUN	_	_	_	_	_	_
+12	dago	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-101
+1	Lehenik	_	PROPN	_	_	_	_	_	_
+2	15.000	_	NUM	_	_	_	_	_	_
+3	baimen	_	NOUN	_	_	_	_	_	_
+4	banatuko	_	ADJ	_	_	_	_	_	_
+5	dira	_	VERB	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	beste	_	DET	_	_	_	_	_	_
+9	hainbeste	_	ADJ	_	_	_	_	_	_
+10	geroago	_	ADV	_	_	_	_	_	_
+
+# sent_id = synthetic-102
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiriko	_	PROPN	_	_	_	_	_	_
+3	Zuzendaritza	_	NOUN	_	_	_	_	_	_
+4	kaskoak	_	NOUN	_	_	_	_	_	_
+5	jarri	_	VERB	_	_	_	_	_	_
+6	errekurtsoak	_	NOUN	_	_	_	_	_	_
+7	datorren	_	ADV	_	_	_	_	_	_
+8	ostiraleko	_	NOUN	_	_	_	_	_	_
+9	15ean	_	NUM	_	_	_	_	_	_
+10	aztertuko	_	VERB	_	_	_	_	_	_
+11	ditu	_	VERB	_	_	_	_	_	_
+12	Auzitegi	_	PROPN	_	_	_	_	_	_
+13	Gorenak	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-103
+1	Larunbatako	_	PROPN	_	_	_	_	_	_
+2	saioan	_	NOUN	_	_	_	_	_	_
+3	ikasleei	_	VERB	_	_	_	_	_	_
+4	ikastaroaren	_	NOUN	_	_	_	_	_	_
+5	gaiari	_	NOUN	_	_	_	_	_	_
+6	erantzun	_	VERB	_	_	_	_	_	_
+7	beharko	_	AUX	_	_	_	_	_	_
+8	zieten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-104
+1	Saia	_	PROPN	_	_	_	_	_	_
+2	zaitez	_	VERB	_	_	_	_	_	_
+3	zeure	_	PRON	_	_	_	_	_	_
+4	inguruan	_	NOUN	_	_	_	_	_	_
+5	ezagunak	_	ADJ	_	_	_	_	_	_
+6	izen	_	NOUN	_	_	_	_	_	_
+7	daitezkeen	_	VERB	_	_	_	_	_	_
+8	substantzia	_	NOUN	_	_	_	_	_	_
+9	puruen	_	PROPN	_	_	_	_	_	_
+10	zerrenda	_	NOUN	_	_	_	_	_	_
+11	bat	_	NUM	_	_	_	_	_	_
+12	bilatzen	_	VERB	_	_	_	_	_	_
+13	eta	_	CCONJ	_	_	_	_	_	_
+14	osatu	_	VERB	_	_	_	_	_	_
+15	hurrengo	_	ADJ	_	_	_	_	_	_
+16	taularen	_	NOUN	_	_	_	_	_	_
+17	tankerako	_	ADJ	_	_	_	_	_	_
+18	bat	_	NUM	_	_	_	_	_	_
+
+# sent_id = synthetic-105
+1	Gipuzkoa	_	PROPN	_	_	_	_	_	_
+2	konterriko	_	ADJ	_	_	_	_	_	_
+3	Poliziak	_	NOUN	_	_	_	_	_	_
+4	50	_	NUM	_	_	_	_	_	_
+5	urteko	_	ADJ	_	_	_	_	_	_
+6	gizonezko	_	ADJ	_	_	_	_	_	_
+7	bat	_	PRON	_	_	_	_	_	_
+8	atxilotu	_	VERB	_	_	_	_	_	_
+9	du	_	AUX	_	_	_	_	_	_
+10	,	_	PUNCT	_	_	_	_	_	_
+11	Amaia	_	PROPN	_	_	_	_	_	_
+12	Sáez	_	PROPN	_	_	_	_	_	_
+13	8	_	NUM	_	_	_	_	_	_
+14	urteko	_	ADJ	_	_	_	_	_	_
+15	neskatoa	_	NOUN	_	_	_	_	_	_
+16	bahitu	_	VERB	_	_	_	_	_	_
+17	eta	_	CCONJ	_	_	_	_	_	_
+18	hiltzeaz	_	VERB	_	_	_	_	_	_
+19	susmagarri	_	SCONJ	_	_	_	_	_	_
+20	baita	_	VERB	_	_	_	_	_	_
+21	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-106
+1	Gainera	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	bertso	_	PROPN	_	_	_	_	_	_
+4	bat	_	NOUN	_	_	_	_	_	_
+5	jaso	_	NOUN	_	_	_	_	_	_
+6	eta	_	NOUN	_	_	_	_	_	_
+7	bikor	_	VERB	_	_	_	_	_	_
+8	sartu	_	VERB	_	_	_	_	_	_
+9	dute	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-107
+1	Gaitz	_	PROPN	_	_	_	_	_	_
+2	ontzeko	_	ADJ	_	_	_	_	_	_
+3	zaurituetatik	_	NOUN	_	_	_	_	_	_
+4	batzuk	_	PRON	_	_	_	_	_	_
+5	oso	_	ADJ	_	_	_	_	_	_
+6	egoera	_	NOUN	_	_	_	_	_	_
+7	larrian	_	NOUN	_	_	_	_	_	_
+8	daude	_	VERB	_	_	_	_	_	_
+9	eta	_	CCONJ	_	_	_	_	_	_
+10	litekeena	_	ADJ	_	_	_	_	_	_
+11	da	_	AUX	_	_	_	_	_	_
+12	baten	_	DET	_	_	_	_	_	_
+13	bat	_	PRON	_	_	_	_	_	_
+14	hiltzea	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-108
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	hizkuntzan	_	NOUN	_	_	_	_	_	_
+3	ez	_	ADV	_	_	_	_	_	_
+4	diren	_	AUX	_	_	_	_	_	_
+5	ezkontzen	_	VERB	_	_	_	_	_	_
+6	hank	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-109
+1	Txapeldunak	_	PROPN	_	_	_	_	_	_
+2	herritar	_	NOUN	_	_	_	_	_	_
+3	dabil	_	VERB	_	_	_	_	_	_
+4	zuk	_	PRON	_	_	_	_	_	_
+5	beste	_	DET	_	_	_	_	_	_
+6	txapeldun	_	NOUN	_	_	_	_	_	_
+7	bait	_	ADV	_	_	_	_	_	_
+8	dabil	_	VERB	_	_	_	_	_	_
+9	zuk	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-110
+1	Komisariaren	_	PROPN	_	_	_	_	_	_
+2	diligentziak	_	NOUN	_	_	_	_	_	_
+3	egin	_	VERB	_	_	_	_	_	_
+4	ondoren	_	ADV	_	_	_	_	_	_
+5	aske	_	ADV	_	_	_	_	_	_
+6	utzi	_	VERB	_	_	_	_	_	_
+7	zuten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-111
+1	Ibilbidea	_	PROPN	_	_	_	_	_	_
+2	oso	_	ADJ	_	_	_	_	_	_
+3	teknikoa	_	ADJ	_	_	_	_	_	_
+4	ez zen	_	ADV	_	_	_	_	_	_
+5	oztopoa	_	NOUN	_	_	_	_	_	_
+6	izan	_	VERB	_	_	_	_	_	_
+7	Zijlaardentzat	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-112
+1	Lurretik	_	PROPN	_	_	_	_	_	_
+2	behera	_	NOUN	_	_	_	_	_	_
+3	bidea	_	NOUN	_	_	_	_	_	_
+4	osatua	_	ADJ	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	orekatua	_	ADJ	_	_	_	_	_	_
+7	dute	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-113
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiria	_	NOUN	_	_	_	_	_	_
+3	gizakien	_	NOUN	_	_	_	_	_	_
+4	araberatzea	_	NOUN	_	_	_	_	_	_
+5	derramatu	_	VERB	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+
+# sent_id = synthetic-114
+1	Espezie	_	PROPN	_	_	_	_	_	_
+2	honetek	_	PROPN	_	_	_	_	_	_
+3	ez	_	PRON	_	_	_	_	_	_
+4	du	_	PRON	_	_	_	_	_	_
+5	interes	_	NOUN	_	_	_	_	_	_
+6	gastonomikorik	_	NOUN	_	_	_	_	_	_
+7	mamia	_	PRON	_	_	_	_	_	_
+8	oso	_	NOUN	_	_	_	_	_	_
+9	gogorra	_	NOUN	_	_	_	_	_	_
+10	eta	_	PRON	_	_	_	_	_	_
+11	larruaren	_	NOUN	_	_	_	_	_	_
+12	antzekoa	_	ADJ	_	_	_	_	_	_
+13	duelako	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-115
+1	Aitzindariak	_	PROPN	_	_	_	_	_	_
+2	haurra	_	NOUN	_	_	_	_	_	_
+3	egon	_	VERB	_	_	_	_	_	_
+4	beharko	_	VERB	_	_	_	_	_	_
+5	du	_	AUX	_	_	_	_	_	_
+6	;	_	PUNCT	_	_	_	_	_	_
+7	aita	_	PRON	_	_	_	_	_	_
+8	da	_	AUX	_	_	_	_	_	_
+9	umeari	_	VERB	_	_	_	_	_	_
+10	buruz	_	ADP	_	_	_	_	_	_
+11	erabakitzeko	_	VERB	_	_	_	_	_	_
+12	pertsonarik	_	NOUN	_	_	_	_	_	_
+13	egokiena	_	ADJ	_	_	_	_	_	_
+14	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-116
+1	Azkenean	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	herritarrak	_	NOUN	_	_	_	_	_	_
+4	herritar	_	NOUN	_	_	_	_	_	_
+5	eginda	_	VERB	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	erabaki	_	VERB	_	_	_	_	_	_
+8	latza	_	NOUN	_	_	_	_	_	_
+9	hartu	_	VERB	_	_	_	_	_	_
+10	zuen	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-117
+1	Lerro	_	PROPN	_	_	_	_	_	_
+2	guztien	_	NOUN	_	_	_	_	_	_
+3	arte	_	NOUN	_	_	_	_	_	_
+4	ko	_	ADP	_	_	_	_	_	_
+5	oreka	_	NOUN	_	_	_	_	_	_
+6	da	_	AUX	_	_	_	_	_	_
+7	Espainiaren	_	PROPN	_	_	_	_	_	_
+8	dohain	_	NOUN	_	_	_	_	_	_
+9	nagusia	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-118
+1	Ohia	_	INTJ	_	_	_	_	_	_
+2	ez	_	ADV	_	_	_	_	_	_
+3	ezagutuz	_	VERB	_	_	_	_	_	_
+4	ezin	_	PRON	_	_	_	_	_	_
+5	nezake	_	ADJ	_	_	_	_	_	_
+6	ezer	_	NOUN	_	_	_	_	_	_
+7	erran	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-119
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	zoaz	_	PROPN	_	_	_	_	_	_
+3	saiotan	_	PROPN	_	_	_	_	_	_
+4	ala	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-120
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Herriko	_	PROPN	_	_	_	_	_	_
+3	Euskal	_	PROPN	_	_	_	_	_	_
+4	Hizkuntzaren	_	NOUN	_	_	_	_	_	_
+5	Auzitegiak	_	NOUN	_	_	_	_	_	_
+6	jarri	_	VERB	_	_	_	_	_	_
+7	errekurtsoak	_	NOUN	_	_	_	_	_	_
+8	datorren	_	ADJ	_	_	_	_	_	_
+9	ostiraleko	_	ADJ	_	_	_	_	_	_
+10	15ean	_	NUM	_	_	_	_	_	_
+11	aztertuko	_	VERB	_	_	_	_	_	_
+12	ditu	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-121
+1	Gaurko	_	PROPN	_	_	_	_	_	_
+2	ekitaldiak	_	NOUN	_	_	_	_	_	_
+3	gizarte	_	NOUN	_	_	_	_	_	_
+4	gaietan	_	NOUN	_	_	_	_	_	_
+5	zentzuan	_	NOUN	_	_	_	_	_	_
+6	ikusi	_	VERB	_	_	_	_	_	_
+7	bizik	_	PRON	_	_	_	_	_	_
+8	estatistikak	_	NOUN	_	_	_	_	_	_
+9	guztiak	_	NOUN	_	_	_	_	_	_
+10	ikasteko	_	VERB	_	_	_	_	_	_
+11	hobekuntza	_	NOUN	_	_	_	_	_	_
+12	lau	_	NUM	_	_	_	_	_	_
+13	ordu	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-122
+1	Horrek	_	PROPN	_	_	_	_	_	_
+2	haserretu	_	PROPN	_	_	_	_	_	_
+3	egin	_	VERB	_	_	_	_	_	_
+4	du	_	PRON	_	_	_	_	_	_
+5	Eritreako	_	PROPN	_	_	_	_	_	_
+6	Gobernua	_	NOUN	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	okupatutako	_	PART	_	_	_	_	_	_
+9	lurrak	_	NOUN	_	_	_	_	_	_
+10	bere	_	PRON	_	_	_	_	_	_
+11	subiranotasunpekoak	_	NOUN	_	_	_	_	_	_
+12	direla	_	ADV	_	_	_	_	_	_
+13	usten	_	VERB	_	_	_	_	_	_
+14	baitu	_	ADV	_	_	_	_	_	_
+
+# sent_id = synthetic-123
+1	Gipuzkoako	_	PROPN	_	_	_	_	_	_
+2	Poliziak	_	NOUN	_	_	_	_	_	_
+3	53	_	NUM	_	_	_	_	_	_
+4	urteko	_	ADJ	_	_	_	_	_	_
+5	gizonezko	_	ADJ	_	_	_	_	_	_
+6	bat	_	PRON	_	_	_	_	_	_
+7	atxilotu	_	VERB	_	_	_	_	_	_
+8	du	_	AUX	_	_	_	_	_	_
+9	,	_	PUNCT	_	_	_	_	_	_
+10	Ainhoa	_	PROPN	_	_	_	_	_	_
+11	Etxebarri	_	PROPN	_	_	_	_	_	_
+12	12	_	NUM	_	_	_	_	_	_
+13	urteko	_	ADJ	_	_	_	_	_	_
+14	neskatoa	_	NOUN	_	_	_	_	_	_
+15	bahitu	_	VERB	_	_	_	_	_	_
+16	eta	_	CCONJ	_	_	_	_	_	_
+17	hiltzeaz	_	NOUN	_	_	_	_	_	_
+18	susmagarri	_	NOUN	_	_	_	_	_	_
+19	baita	_	ADJ	_	_	_	_	_	_
+
+# sent_id = synthetic-124
+1	Errepide	_	PROPN	_	_	_	_	_	_
+2	ugari	_	NOUN	_	_	_	_	_	_
+3	moztu	_	NOUN	_	_	_	_	_	_
+4	zituzten	_	VERB	_	_	_	_	_	_
+5	manifestariek	_	NOUN	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	eta	_	ADV	_	_	_	_	_	_
+8	denda	_	VERB	_	_	_	_	_	_
+9	eta	_	ADV	_	_	_	_	_	_
+10	lantegi	_	NOUN	_	_	_	_	_	_
+11	asko	_	ADV	_	_	_	_	_	_
+12	itxi	_	VERB	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-125
+1	Gainera	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	bost	_	NOUN	_	_	_	_	_	_
+4	gol	_	NOUN	_	_	_	_	_	_
+5	jaso	_	NOUN	_	_	_	_	_	_
+6	eta	_	NOUN	_	_	_	_	_	_
+7	birreran	_	NOUN	_	_	_	_	_	_
+8	sartu	_	VERB	_	_	_	_	_	_
+9	dute	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-126
+1	Gainontzeko	_	VERB	_	_	_	_	_	_
+2	zaurituetatik	_	ADP	_	_	_	_	_	_
+3	batzuk	_	PRON	_	_	_	_	_	_
+4	oso	_	ADJ	_	_	_	_	_	_
+5	egoera	_	NOUN	_	_	_	_	_	_
+6	larrian	_	NOUN	_	_	_	_	_	_
+7	daude	_	VERB	_	_	_	_	_	_
+8	eta	_	CCONJ	_	_	_	_	_	_
+9	litekeena	_	ADJ	_	_	_	_	_	_
+10	da	_	AUX	_	_	_	_	_	_
+11	baten	_	DET	_	_	_	_	_	_
+12	bat	_	PRON	_	_	_	_	_	_
+13	hiltzea	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-127
+1	Eguraldi	_	PROPN	_	_	_	_	_	_
+2	freskoak	_	NOUN	_	_	_	_	_	_
+3	lasterketa	_	NOUN	_	_	_	_	_	_
+4	azkarra	_	ADJ	_	_	_	_	_	_
+5	eragingo	_	VERB	_	_	_	_	_	_
+6	du	_	PRON	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	eta	_	CCONJ	_	_	_	_	_	_
+9	ibilbidea	_	NOUN	_	_	_	_	_	_
+10	ere	_	ADV	_	_	_	_	_	_
+11	oso	_	ADJ	_	_	_	_	_	_
+12	egokia	_	ADJ	_	_	_	_	_	_
+13	da	_	AUX	_	_	_	_	_	_
+14	niretzat	_	PRON	_	_	_	_	_	_
+15	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-128
+1	Aurkitu	_	PROPN	_	_	_	_	_	_
+2	belaunketa	_	NOUN	_	_	_	_	_	_
+3	herritarraren	_	NOUN	_	_	_	_	_	_
+4	zuri	_	ADJ	_	_	_	_	_	_
+5	gorri	_	ADJ	_	_	_	_	_	_
+6	zatia	_	NOUN	_	_	_	_	_	_
+7	erabiltzeko	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-129
+1	Ibilbidea	_	PROPN	_	_	_	_	_	_
+2	oso	_	ADJ	_	_	_	_	_	_
+3	teknikoa	_	ADJ	_	_	_	_	_	_
+4	zen	_	NUM	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	bihurgune	_	NOUN	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	aldapaz	_	NOUN	_	_	_	_	_	_
+9	josita	_	NOUN	_	_	_	_	_	_
+10	,	_	PUNCT	_	_	_	_	_	_
+11	baina	_	ADV	_	_	_	_	_	_
+12	hori	_	PRON	_	_	_	_	_	_
+13	ez	_	ADV	_	_	_	_	_	_
+14	zen	_	NUM	_	_	_	_	_	_
+15	oztopoa	_	NOUN	_	_	_	_	_	_
+16	izan	_	VERB	_	_	_	_	_	_
+17	Zijlaardentzat	_	PROPN	_	_	_	_	_	_
+18	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-130
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hizkuntza	_	PROPN	_	_	_	_	_	_
+3	bidean	_	NOUN	_	_	_	_	_	_
+4	"	_	PUNCT	_	_	_	_	_	_
+5	hizkuntza	_	NOUN	_	_	_	_	_	_
+6	ere	_	ADV	_	_	_	_	_	_
+7	"	_	PUNCT	_	_	_	_	_	_
+8	garbitu	_	VERB	_	_	_	_	_	_
+9	dituela	_	VERB	_	_	_	_	_	_
+10	esan	_	VERB	_	_	_	_	_	_
+11	du	_	AUX	_	_	_	_	_	_
+12	Deportivoko	_	PROPN	_	_	_	_	_	_
+13	entrenatzaileak	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-131
+1	Iñaki	_	PROPN	_	_	_	_	_	_
+2	Olabarri	_	PROPN	_	_	_	_	_	_
+3	etapa	_	NOUN	_	_	_	_	_	_
+4	garaileak	_	NOUN	_	_	_	_	_	_
+5	eta	_	ADV	_	_	_	_	_	_
+6	Mark	_	PROPN	_	_	_	_	_	_
+7	Sutton	_	PROPN	_	_	_	_	_	_
+8	britаниarrak	_	PROPN	_	_	_	_	_	_
+9	hurrengo	_	ADJ	_	_	_	_	_	_
+10	egunetako	_	ADJ	_	_	_	_	_	_
+11	etapa	_	NOUN	_	_	_	_	_	_
+12	zailei	_	NOUN	_	_	_	_	_	_
+13	ekiteko	_	PART	_	_	_	_	_	_
+14	indartsu	_	ADJ	_	_	_	_	_	_
+15	daudela	_	ADV	_	_	_	_	_	_
+16	erakusi	_	VERB	_	_	_	_	_	_
+17	nahi	_	ADV	_	_	_	_	_	_
+18	izan	_	VERB	_	_	_	_	_	_
+19	zuten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-132
+1	Birugarren	_	ADJ	_	_	_	_	_	_
+2	lerroa	_	NOUN	_	_	_	_	_	_
+3	osatua	_	VERB	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	orekatua	_	ADJ	_	_	_	_	_	_
+6	dute	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-133
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Herriko	_	PROPN	_	_	_	_	_	_
+3	hizkuntza	_	NOUN	_	_	_	_	_	_
+4	Errepublikaren	_	NOUN	_	_	_	_	_	_
+5	batasunean	_	NOUN	_	_	_	_	_	_
+6	beharriz	_	ADV	_	_	_	_	_	_
+7	dago	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-134
+1	Espezie	_	PROPN	_	_	_	_	_	_
+2	honetek	_	PROPN	_	_	_	_	_	_
+3	ez	_	PRON	_	_	_	_	_	_
+4	du	_	PRON	_	_	_	_	_	_
+5	interes	_	NOUN	_	_	_	_	_	_
+6	gastro-nomiko	_	NOUN	_	_	_	_	_	_
+7	rik	_	PRON	_	_	_	_	_	_
+8	mamia	_	NOUN	_	_	_	_	_	_
+9	oso	_	NOUN	_	_	_	_	_	_
+10	gogorra	_	NOUN	_	_	_	_	_	_
+11	eta	_	PRON	_	_	_	_	_	_
+12	larruaren	_	NOUN	_	_	_	_	_	_
+13	antzekoa	_	ADJ	_	_	_	_	_	_
+14	duelako	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-135
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	gizarte	_	NOUN	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	ekintza	_	NOUN	_	_	_	_	_	_
+6	hobetsi	_	VERB	_	_	_	_	_	_
+7	diren	_	VERB	_	_	_	_	_	_
+8	guztiak	_	NOUN	_	_	_	_	_	_
+9	bizi	_	VERB	_	_	_	_	_	_
+10	dira	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-136
+1	Uste	_	PROPN	_	_	_	_	_	_
+2	guztien	_	NOUN	_	_	_	_	_	_
+3	arabera	_	NOUN	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	Vojislav	_	PROPN	_	_	_	_	_	_
+6	Kostunica	_	PROPN	_	_	_	_	_	_
+7	koalizio	_	NOUN	_	_	_	_	_	_
+8	HIRU	_	PROPN	_	_	_	_	_	_
+9	ek	_	NOUN	_	_	_	_	_	_
+10	(	_	PUNCT	_	_	_	_	_	_
+11	Serbiako	_	PROPN	_	_	_	_	_	_
+12	Opposizio	_	NOUN	_	_	_	_	_	_
+13	Demokratikoa	_	NOUN	_	_	_	_	_	_
+14	)	_	PUNCT	_	_	_	_	_	_
+15	irabaziko	_	VERB	_	_	_	_	_	_
+16	du	_	AUX	_	_	_	_	_	_
+17	,	_	PUNCT	_	_	_	_	_	_
+18	eta	_	CCONJ	_	_	_	_	_	_
+19	hala	_	ADV	_	_	_	_	_	_
+20	balitz	_	VERB	_	_	_	_	_	_
+21	,	_	PUNCT	_	_	_	_	_	_
+22	Zoran	_	PROPN	_	_	_	_	_	_
+23	Djinjic	_	PROPN	_	_	_	_	_	_
+24	izango	_	VERB	_	_	_	_	_	_
+25	litzateke	_	VERB	_	_	_	_	_	_
+26	Serbiako	_	PROPN	_	_	_	_	_	_
+27	lehen	_	PROPN	_	_	_	_	_	_
+28	ministro	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-137
+1	Shas	_	PROPN	_	_	_	_	_	_
+2	aldertu	_	PROPN	_	_	_	_	_	_
+3	da	_	PRON	_	_	_	_	_	_
+4	erlijioso	_	PROPN	_	_	_	_	_	_
+5	ultraortodoxora	_	PROPN	_	_	_	_	_	_
+6	jo	_	PRON	_	_	_	_	_	_
+7	du	_	PRON	_	_	_	_	_	_
+8	Barakek	_	PROPN	_	_	_	_	_	_
+9	babes	_	NOUN	_	_	_	_	_	_
+10	eske	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-138
+1	Datu	_	PROPN	_	_	_	_	_	_
+2	garrantzitsua	_	NOUN	_	_	_	_	_	_
+3	da	_	VERB	_	_	_	_	_	_
+4	horri	_	PRON	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	datozen	_	PRON	_	_	_	_	_	_
+7	egunotan	_	NOUN	_	_	_	_	_	_
+8	irundarrek	_	NOUN	_	_	_	_	_	_
+9	erronka	_	NOUN	_	_	_	_	_	_
+10	handiak	_	ADJ	_	_	_	_	_	_
+11	baitituzte	_	VERB	_	_	_	_	_	_
+12	,	_	PUNCT	_	_	_	_	_	_
+13	Ligan	_	PROPN	_	_	_	_	_	_
+14	zein	_	DET	_	_	_	_	_	_
+15	Europan	_	PROPN	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-139
+1	EAJk	_	PROPN	_	_	_	_	_	_
+2	eta	_	ADV	_	_	_	_	_	_
+3	EAk	_	PROPN	_	_	_	_	_	_
+4	bikarrik	_	NOUN	_	_	_	_	_	_
+5	ezin	_	VERB	_	_	_	_	_	_
+6	dugu	_	VERB	_	_	_	_	_	_
+7	horri	_	NOUN	_	_	_	_	_	_
+8	egin	_	VERB	_	_	_	_	_	_
+9	,	_	PUNCT	_	_	_	_	_	_
+10	nahikoa	_	PROPN	_	_	_	_	_	_
+11	masa	_	NOUN	_	_	_	_	_	_
+12	kritiko	_	ADJ	_	_	_	_	_	_
+13	ez	_	ADV	_	_	_	_	_	_
+14	dugulako	_	VERB	_	_	_	_	_	_
+15	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-140
+1	Normala	_	ADJ	_	_	_	_	_	_
+2	da	_	ADP	_	_	_	_	_	_
+3	kanpoko	_	NOUN	_	_	_	_	_	_
+4	taldeak	_	NOUN	_	_	_	_	_	_
+5	presio	_	NOUN	_	_	_	_	_	_
+6	modu	_	NOUN	_	_	_	_	_	_
+7	diferenteak	_	ADJ	_	_	_	_	_	_
+8	pairatu	_	VERB	_	_	_	_	_	_
+9	behar	_	NOUN	_	_	_	_	_	_
+10	izatea	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-141
+1	EEBB-EK	_	PROPN	_	_	_	_	_	_
+2	Melbourneko	_	PROPN	_	_	_	_	_	_
+3	Jokoetara	_	PROPN	_	_	_	_	_	_
+4	eramango	_	PROPN	_	_	_	_	_	_
+5	duten	_	VERB	_	_	_	_	_	_
+6	saskibaloi	_	PROPN	_	_	_	_	_	_
+7	taldeak	_	NOUN	_	_	_	_	_	_
+8	atzo	_	ADV	_	_	_	_	_	_
+9	jokatu	_	VERB	_	_	_	_	_	_
+10	zuen	_	PRON	_	_	_	_	_	_
+11	prestaketako	_	VERB	_	_	_	_	_	_
+12	lehen	_	ADJ	_	_	_	_	_	_
+13	partidua	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-142
+1	Hitzaurreko	_	ADJ	_	_	_	_	_	_
+2	neska	_	NOUN	_	_	_	_	_	_
+3	atzeratua	_	ADJ	_	_	_	_	_	_
+4	hazarte	_	VERB	_	_	_	_	_	_
+5	edo	_	CCONJ	_	_	_	_	_	_
+6	hogeita	_	NUM	_	_	_	_	_	_
+7	urreko	_	ADJ	_	_	_	_	_	_
+8	neskatila	_	NOUN	_	_	_	_	_	_
+9	oso	_	ADJ	_	_	_	_	_	_
+10	polit	_	PROPN	_	_	_	_	_	_
+11	bihurtu	_	VERB	_	_	_	_	_	_
+12	da	_	AUX	_	_	_	_	_	_
+
+# sent_id = synthetic-143
+1	Nik	_	PROPN	_	_	_	_	_	_
+2	sartuko	_	PROPN	_	_	_	_	_	_
+3	zaitut	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-144
+1	Formula	_	PROPN	_	_	_	_	_	_
+2	hori	_	ADV	_	_	_	_	_	_
+3	frantsesiar	_	PROPN	_	_	_	_	_	_
+4	askori	_	PROPN	_	_	_	_	_	_
+5	bihotzetik	_	ADP	_	_	_	_	_	_
+6	ateratzen	_	VERB	_	_	_	_	_	_
+7	zitzaien	_	VERB	_	_	_	_	_	_
+8	aldaketa	_	NOUN	_	_	_	_	_	_
+9	espektatibo	_	ADJ	_	_	_	_	_	_
+10	handiz	_	ADV	_	_	_	_	_	_
+11	ikusten	_	VERB	_	_	_	_	_	_
+12	baitzuten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-145
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hitzak	_	NOUN	_	_	_	_	_	_
+3	Bere	_	PRON	_	_	_	_	_	_
+4	Erdi	_	NOUN	_	_	_	_	_	_
+5	Hegazkian	_	NOUN	_	_	_	_	_	_
+6	Ariko	_	PROPN	_	_	_	_	_	_
+7	dira	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-146
+1	PPko	_	PROPN	_	_	_	_	_	_
+2	agintarien	_	PROPN	_	_	_	_	_	_
+3	arabera	_	NOUN	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	„	_	PUNCT	_	_	_	_	_	_
+6	Gobernuaren	_	PROPN	_	_	_	_	_	_
+7	jarreran	_	NOUN	_	_	_	_	_	_
+8	kontraesanak	_	NOUN	_	_	_	_	_	_
+9	ikus	_	VERB	_	_	_	_	_	_
+10	daitezke	_	AUX	_	_	_	_	_	_
+11	:	_	PUNCT	_	_	_	_	_	_
+12	„	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-147
+1	Hasiera	_	VERB	_	_	_	_	_	_
+2	batean	_	NOUN	_	_	_	_	_	_
+3	ez	_	ADV	_	_	_	_	_	_
+4	dela	_	PART	_	_	_	_	_	_
+5	titutar	_	NOUN	_	_	_	_	_	_
+6	izango	_	VERB	_	_	_	_	_	_
+7	dirudi	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-148
+1	Txarra	_	ADJ	_	_	_	_	_	_
+2	da	_	AUX	_	_	_	_	_	_
+3	eratzea	_	NOUN	_	_	_	_	_	_
+4	eta	_	CCONJ	_	_	_	_	_	_
+5	erauntsietara	_	NOUN	_	_	_	_	_	_
+6	ohitzea	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-149
+1	Oraindik	_	PROPN	_	_	_	_	_	_
+2	ibil	_	PART	_	_	_	_	_	_
+3	badabiltzan	_	NOUN	_	_	_	_	_	_
+4	taldeetan	_	NOUN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	ordea	_	NOUN	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	izan	_	VERB	_	_	_	_	_	_
+9	da	_	AUX	_	_	_	_	_	_
+10	estreinurik	_	NOUN	_	_	_	_	_	_
+11	,	_	CCONJ	_	_	_	_	_	_
+12	eta	_	NOUN	_	_	_	_	_	_
+13	gauza	_	ADV	_	_	_	_	_	_
+14	ez	_	ADV	_	_	_	_	_	_
+15	dago	_	AUX	_	_	_	_	_	_
+16	hain	_	ADV	_	_	_	_	_	_
+17	geldi	_	ADV	_	_	_	_	_	_
+18	,	_	ADV	_	_	_	_	_	_
+19	ez	_	ADV	_	_	_	_	_	_
+20	behintzat	_	ADV	_	_	_	_	_	_
+21	Hego	_	PROPN	_	_	_	_	_	_
+22	Euskal	_	PROPN	_	_	_	_	_	_
+23	Herrian	_	PROPN	_	_	_	_	_	_
+24	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-150
+1	Biek	_	PROPN	_	_	_	_	_	_
+2	Euskal	_	PROPN	_	_	_	_	_	_
+3	Herrian	_	PROPN	_	_	_	_	_	_
+4	bazterketa	_	NOUN	_	_	_	_	_	_
+5	pairatzen	_	VERB	_	_	_	_	_	_
+6	dute	_	AUX	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	eta	_	CCONJ	_	_	_	_	_	_
+9	Espainian	_	PROPN	_	_	_	_	_	_
+10	,	_	PUNCT	_	_	_	_	_	_
+11	aldiz	_	ADV	_	_	_	_	_	_
+12	,	_	PUNCT	_	_	_	_	_	_
+13	jazarpena	_	NOUN	_	_	_	_	_	_
+14	eta	_	CCONJ	_	_	_	_	_	_
+15	heriotza	_	NOUN	_	_	_	_	_	_
+16	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-151
+1	Azken	_	PROPN	_	_	_	_	_	_
+2	honetak	_	VERB	_	_	_	_	_	_
+3	bi	_	ADV	_	_	_	_	_	_
+4	poto	_	NOUN	_	_	_	_	_	_
+5	segidan	_	NOUN	_	_	_	_	_	_
+6	egin	_	VERB	_	_	_	_	_	_
+7	zituen	_	VERB	_	_	_	_	_	_
+8	kartzelako	_	ADP	_	_	_	_	_	_
+9	gaian	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-152
+1	Esan	_	PROPN	_	_	_	_	_	_
+2	zuen	_	PROPN	_	_	_	_	_	_
+3	bere	_	PROPN	_	_	_	_	_	_
+4	golkorako	_	PROPN	_	_	_	_	_	_
+5	harriturik	_	ADV	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	kinka	_	PROPN	_	_	_	_	_	_
+8	hartatik	_	ADP	_	_	_	_	_	_
+9	ateratzeko	_	VERB	_	_	_	_	_	_
+10	hain	_	ADV	_	_	_	_	_	_
+11	modu	_	NOUN	_	_	_	_	_	_
+12	erraza	_	ADJ	_	_	_	_	_	_
+13	bilatu	_	VERB	_	_	_	_	_	_
+14	uzte	_	VERB	_	_	_	_	_	_
+15	zuelako	_	ADV	_	_	_	_	_	_
+16	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-153
+1	Bilbo	_	PROPN	_	_	_	_	_	_
+2	herritar	_	VERB	_	_	_	_	_	_
+3	erraztasun	_	NOUN	_	_	_	_	_	_
+4	oso	_	NOUN	_	_	_	_	_	_
+5	nagusitu	_	ADJ	_	_	_	_	_	_
+6	da	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-154
+1	Ostean	_	PROPN	_	_	_	_	_	_
+2	Gamerriko	_	PROPN	_	_	_	_	_	_
+3	tituluak	_	NOUN	_	_	_	_	_	_
+4	25	_	NUM	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	eurotan	_	NOUN	_	_	_	_	_	_
+7	kotizatu	_	VERB	_	_	_	_	_	_
+8	zuten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-155
+1	Eta	_	PROPN	_	_	_	_	_	_
+2	denok	_	PROPN	_	_	_	_	_	_
+3	esaten	_	PROPN	_	_	_	_	_	_
+4	dugunean	_	PROPN	_	_	_	_	_	_
+5	printzipioz	_	PROPN	_	_	_	_	_	_
+6	Espainia	_	PROPN	_	_	_	_	_	_
+7	eta	_	PRON	_	_	_	_	_	_
+8	Frantzia	_	PROPN	_	_	_	_	_	_
+9	ez	_	ADV	_	_	_	_	_	_
+10	dugu	_	VERB	_	_	_	_	_	_
+11	kontutan	_	ADP	_	_	_	_	_	_
+12	hartzen	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-156
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Herriko	_	PROPN	_	_	_	_	_	_
+3	Gobiernoaren	_	NOUN	_	_	_	_	_	_
+4	agiri	_	NOUN	_	_	_	_	_	_
+5	baten	_	PART	_	_	_	_	_	_
+6	arabera	_	ADP	_	_	_	_	_	_
+7	"	_	PUNCT	_	_	_	_	_	_
+8	probokazio	_	NOUN	_	_	_	_	_	_
+9	garbia	_	ADJ	_	_	_	_	_	_
+10	da	_	AUX	_	_	_	_	_	_
+11	Euskal	_	PROPN	_	_	_	_	_	_
+12	Herria	_	PROPN	_	_	_	_	_	_
+13	eta	_	CCONJ	_	_	_	_	_	_
+14	Errusia	_	PROPN	_	_	_	_	_	_
+15	aren	_	PART	_	_	_	_	_	_
+16	arteko	_	ADJ	_	_	_	_	_	_
+17	harremanak	_	NOUN	_	_	_	_	_	_
+18	nahita	_	ADV	_	_	_	_	_	_
+19	hondatzeko	_	VERB	_	_	_	_	_	_
+20	"	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-157
+1	Euskal	_	PROPN	_	_	_	_	_	_
+2	Hiria	_	NOUN	_	_	_	_	_	_
+3	honi	_	PRON	_	_	_	_	_	_
+4	esker	_	ADV	_	_	_	_	_	_
+5	hitz	_	NOUN	_	_	_	_	_	_
+6	hartzeko	_	VERB	_	_	_	_	_	_
+7	nahi	_	ADV	_	_	_	_	_	_
+8	du	_	AUX	_	_	_	_	_	_
+9	EH Bildu	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-158
+1	Atsedenaldiaren	_	PROPN	_	_	_	_	_	_
+2	ostean	_	ADP	_	_	_	_	_	_
+3	,	_	PUNCT	_	_	_	_	_	_
+4	Lotinak	_	PROPN	_	_	_	_	_	_
+5	zazpi	_	NUM	_	_	_	_	_	_
+6	ordezko	_	ADJ	_	_	_	_	_	_
+7	zelairatu	_	VERB	_	_	_	_	_	_
+8	zituen	_	VERB	_	_	_	_	_	_
+9	,	_	PUNCT	_	_	_	_	_	_
+10	baina	_	ADV	_	_	_	_	_	_
+11	hala	_	ADV	_	_	_	_	_	_
+12	ere	_	ADV	_	_	_	_	_	_
+13	Osasunak	_	PROPN	_	_	_	_	_	_
+14	itzura	_	NOUN	_	_	_	_	_	_
+15	ona	_	ADJ	_	_	_	_	_	_
+16	eskaintzen	_	VERB	_	_	_	_	_	_
+17	jarraitu	_	VERB	_	_	_	_	_	_
+18	zuen	_	VERB	_	_	_	_	_	_
+19	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-159
+1	Ez	_	PRON	_	_	_	_	_	_
+2	naiz	_	VERB	_	_	_	_	_	_
+3	buru-belarri	_	NOUN	_	_	_	_	_	_
+4	aritu	_	VERB	_	_	_	_	_	_
+5	prestatzen	_	VERB	_	_	_	_	_	_
+6	,	_	PUNCT	_	_	_	_	_	_
+7	eta	_	CCONJ	_	_	_	_	_	_
+8	zaila	_	ADJ	_	_	_	_	_	_
+9	izango	_	VERB	_	_	_	_	_	_
+10	dut	_	AUX	_	_	_	_	_	_
+11	marka	_	NOUN	_	_	_	_	_	_
+12	ontzea	_	NOUN	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-160
+1	Hernandoak	_	PROPN	_	_	_	_	_	_
+2	EAJk	_	PROPN	_	_	_	_	_	_
+3	atzo	_	NOUN	_	_	_	_	_	_
+4	Aznarri	_	PROPN	_	_	_	_	_	_
+5	emandako	_	NOUN	_	_	_	_	_	_
+6	erantzunaren	_	NOUN	_	_	_	_	_	_
+7	ildotik	_	NOUN	_	_	_	_	_	_
+8	egin	_	VERB	_	_	_	_	_	_
+9	zituen	_	VERB	_	_	_	_	_	_
+10	adierazpenok	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-161
+1	Akziodunentzat	_	PROPN	_	_	_	_	_	_
+2	ordea	_	NOUN	_	_	_	_	_	_
+3	,	_	PUNCT	_	_	_	_	_	_
+4	garrantzitsuena	_	ADJ	_	_	_	_	_	_
+5	enpresaren	_	NOUN	_	_	_	_	_	_
+6	proiektuaren	_	NOUN	_	_	_	_	_	_
+7	etorkizuna	_	NOUN	_	_	_	_	_	_
+8	da	_	VERB	_	_	_	_	_	_
+9	,	_	PUNCT	_	_	_	_	_	_
+10	Garridoren	_	PROPN	_	_	_	_	_	_
+11	hitzetan	_	NOUN	_	_	_	_	_	_
+12	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-162
+1	Harrera	_	PROPN	_	_	_	_	_	_
+2	egin	_	VERB	_	_	_	_	_	_
+3	ostean	_	VERB	_	_	_	_	_	_
+4	ENAren	_	PROPN	_	_	_	_	_	_
+5	biltzarra	_	NOUN	_	_	_	_	_	_
+6	egin	_	VERB	_	_	_	_	_	_
+7	genuen	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-163
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	du	_	PRON	_	_	_	_	_	_
+3	inoiz	_	VERB	_	_	_	_	_	_
+4	ahaztuko	_	VERB	_	_	_	_	_	_
+5	Euskadiko	_	PROPN	_	_	_	_	_	_
+6	selekzioarekin	_	NOUN	_	_	_	_	_	_
+7	jokatu	_	VERB	_	_	_	_	_	_
+8	izana	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-164
+1	Testuan	_	PROPN	_	_	_	_	_	_
+2	horrela	_	PROPN	_	_	_	_	_	_
+3	dio	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-165
+1	Bi	_	PROPN	_	_	_	_	_	_
+2	taldeok	_	NOUN	_	_	_	_	_	_
+3	parekatuta	_	NOUN	_	_	_	_	_	_
+4	gaude	_	VERB	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	nirek	_	PRON	_	_	_	_	_	_
+7	ez	_	AUX	_	_	_	_	_	_
+8	dut	_	AUX	_	_	_	_	_	_
+9	faborito	_	NOUN	_	_	_	_	_	_
+10	garbirik	_	NOUN	_	_	_	_	_	_
+11	ikusten	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-166
+1	Nik	_	PROPN	_	_	_	_	_	_
+2	aitortu	_	NOUN	_	_	_	_	_	_
+3	nuen	_	NOUN	_	_	_	_	_	_
+4	desobediensia	_	NOUN	_	_	_	_	_	_
+5	zibila	_	VERB	_	_	_	_	_	_
+6	egiten	_	VERB	_	_	_	_	_	_
+7	dugula	_	NOUN	_	_	_	_	_	_
+8	, 	_	PUNCT	_	_	_	_	_	_
+9	dena	_	PROPN	_	_	_	_	_	_
+10	publikoa	_	NOUN	_	_	_	_	_	_
+11	dela	_	NOUN	_	_	_	_	_	_
+12	eta	_	CCONJ	_	_	_	_	_	_
+13	abar	_	ADV	_	_	_	_	_	_
+14	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-167
+1	Zer	_	PROPN	_	_	_	_	_	_
+2	beste	_	PROPN	_	_	_	_	_	_
+3	hildakaria	_	PROPN	_	_	_	_	_	_
+4	dago	_	PROPN	_	_	_	_	_	_
+5	kontrol	_	NOUN	_	_	_	_	_	_
+6	faltsu	_	ADJ	_	_	_	_	_	_
+7	batera	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-168
+1	Gure	_	PROPN	_	_	_	_	_	_
+2	taldeak	_	NOUN	_	_	_	_	_	_
+3	gaitasuna	_	ADJ	_	_	_	_	_	_
+4	du	_	AUX	_	_	_	_	_	_
+5	gauza	_	NOUN	_	_	_	_	_	_
+6	handiak	_	ADJ	_	_	_	_	_	_
+7	egiteko	_	PART	_	_	_	_	_	_
+8	eta	_	CCONJ	_	_	_	_	_	_
+9	ziur	_	ADV	_	_	_	_	_	_
+10	nago	_	AUX	_	_	_	_	_	_
+11	lortuko	_	VERB	_	_	_	_	_	_
+12	ditugula	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-169
+1	Emeki-emeki	_	PROPN	_	_	_	_	_	_
+2	Baturantz	_	PROPN	_	_	_	_	_	_
+3	idekitzen	_	VERB	_	_	_	_	_	_
+4	hasten	_	VERB	_	_	_	_	_	_
+5	dira	_	AUX	_	_	_	_	_	_
+
+# sent_id = synthetic-170
+1	Euskal Herriko	_	PROPN	_	_	_	_	_	_
+2	hiru	_	NUM	_	_	_	_	_	_
+3	guztiak	_	NOUN	_	_	_	_	_	_
+4	batera	_	ADV	_	_	_	_	_	_
+5	jartzea	_	NOUN	_	_	_	_	_	_
+6	espero	_	VERB	_	_	_	_	_	_
+7	dugu	_	AUX	_	_	_	_	_	_
+8	eta	_	CCONJ	_	_	_	_	_	_
+9	prozesua	_	NOUN	_	_	_	_	_	_
+10	azkarra	_	ADJ	_	_	_	_	_	_
+11	izatea	_	NOUN	_	_	_	_	_	_
+12	bai	_	ADV	_	_	_	_	_	_
+
+# sent_id = synthetic-171
+1	Leku	_	PROPN	_	_	_	_	_	_
+2	horretan	_	PROPN	_	_	_	_	_	_
+3	kokatzen	_	VERB	_	_	_	_	_	_
+4	da	_	AUX	_	_	_	_	_	_
+5	hain	_	ADV	_	_	_	_	_	_
+6	zuzen	_	ADJ	_	_	_	_	_	_
+7	ere	_	ADV	_	_	_	_	_	_
+8	Gatzagako	_	PROPN	_	_	_	_	_	_
+9	Udalak	_	PROPN	_	_	_	_	_	_
+10	martxan	_	ADP	_	_	_	_	_	_
+11	jarri	_	VERB	_	_	_	_	_	_
+12	duen	_	AUX	_	_	_	_	_	_
+13	proiektu	_	NOUN	_	_	_	_	_	_
+14	berria	_	NOUN	_	_	_	_	_	_
+15	:	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-172
+1	Noski	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	ez	_	PRON	_	_	_	_	_	_
+4	nuk	_	AUX	_	_	_	_	_	_
+5	nahi	_	ADV	_	_	_	_	_	_
+6	lagunek	_	NOUN	_	_	_	_	_	_
+7	horrela	_	NOUN	_	_	_	_	_	_
+8	ikus	_	VERB	_	_	_	_	_	_
+9	nazaten	_	PROPN	_	_	_	_	_	_
+
+# sent_id = synthetic-173
+1	Miren	_	PROPN	_	_	_	_	_	_
+2	Etxeberria	_	PROPN	_	_	_	_	_	_
+3	EH Bildu	_	PROPN	_	_	_	_	_	_
+4	ko	_	ADV	_	_	_	_	_	_
+5	bozeramaileak	_	NOUN	_	_	_	_	_	_
+6	atzo	_	ADV	_	_	_	_	_	_
+7	EITB	_	PROPN	_	_	_	_	_	_
+8	ean	_	ADV	_	_	_	_	_	_
+9	eginiko	_	ADJ	_	_	_	_	_	_
+10	adierazpenetan	_	NOUN	_	_	_	_	_	_
+11	zera	_	NOUN	_	_	_	_	_	_
+12	azpimarratu	_	VERB	_	_	_	_	_	_
+13	zuen	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-174
+1	Horretarako	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	Egipton	_	PROPN	_	_	_	_	_	_
+4	lehen	_	ADJ	_	_	_	_	_	_
+5	ministroak	_	NOUN	_	_	_	_	_	_
+6	dirutza	_	NOUN	_	_	_	_	_	_
+7	bat	_	DET	_	_	_	_	_	_
+8	bideratu	_	VERB	_	_	_	_	_	_
+9	beharko	_	ADV	_	_	_	_	_	_
+10	du	_	AUX	_	_	_	_	_	_
+11	Shasen	_	PROPN	_	_	_	_	_	_
+12	ikastetxe	_	NOUN	_	_	_	_	_	_
+13	erlijiosoetara	_	ADP	_	_	_	_	_	_
+14	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-175
+1	Espainiarrek	_	PROPN	_	_	_	_	_	_
+2	berek	_	PRON	_	_	_	_	_	_
+3	beti	_	ADV	_	_	_	_	_	_
+4	esaten	_	VERB	_	_	_	_	_	_
+5	zuten	_	VERB	_	_	_	_	_	_
+6	goi	_	ADV	_	_	_	_	_	_
+7	mailako	_	ADJ	_	_	_	_	_	_
+8	txapelketetan	_	NOUN	_	_	_	_	_	_
+9	kikildu	_	VERB	_	_	_	_	_	_
+10	egiten	_	VERB	_	_	_	_	_	_
+11	zirela	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-176
+1	Atzo	_	PROPN	_	_	_	_	_	_
+2	aurkeztu	_	VERB	_	_	_	_	_	_
+3	ziren	_	VERB	_	_	_	_	_	_
+4	Kongresuan	_	PROPN	_	_	_	_	_	_
+5	lehiatuko	_	VERB	_	_	_	_	_	_
+6	diren	_	VERB	_	_	_	_	_	_
+7	hautagaitza	_	NOUN	_	_	_	_	_	_
+8	biak	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-177
+1	Bergarako	_	PROPN	_	_	_	_	_	_
+2	atzelaria	_	NOUN	_	_	_	_	_	_
+3	oinazpiko	_	ADJ	_	_	_	_	_	_
+4	minez	_	NOUN	_	_	_	_	_	_
+5	ibili	_	VERB	_	_	_	_	_	_
+6	da	_	AUX	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	eta	_	CCONJ	_	_	_	_	_	_
+9	azken	_	ADJ	_	_	_	_	_	_
+10	lansaioak	_	NOUN	_	_	_	_	_	_
+11	harmaleten	_	NOUN	_	_	_	_	_	_
+12	tik	_	ADP	_	_	_	_	_	_
+13	ikusi	_	VERB	_	_	_	_	_	_
+14	behar	_	VERB	_	_	_	_	_	_
+15	izen	_	NOUN	_	_	_	_	_	_
+16	zituen	_	VERB	_	_	_	_	_	_
+17	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-178
+1	Hori	_	PROPN	_	_	_	_	_	_
+2	esan	_	PROPN	_	_	_	_	_	_
+3	eta	_	VERB	_	_	_	_	_	_
+4	Kurt	_	PROPN	_	_	_	_	_	_
+5	kotxetik	_	ADP	_	_	_	_	_	_
+6	irten	_	VERB	_	_	_	_	_	_
+7	zen	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-179
+1	Astelehenean	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	15	_	NUM	_	_	_	_	_	_
+4	eta	_	NOUN	_	_	_	_	_	_
+5	18	_	NUM	_	_	_	_	_	_
+6	urte	_	NOUN	_	_	_	_	_	_
+7	arte	_	NOUN	_	_	_	_	_	_
+8	gazte	_	NOUN	_	_	_	_	_	_
+9	talde	_	NOUN	_	_	_	_	_	_
+10	batek	_	ADV	_	_	_	_	_	_
+11	irakiar	_	NOUN	_	_	_	_	_	_
+12	sendi	_	NOUN	_	_	_	_	_	_
+13	bati	_	ADP	_	_	_	_	_	_
+14	eraso	_	NOUN	_	_	_	_	_	_
+15	zion	_	PUNCT	_	_	_	_	_	_
+16	,	_	PROPN	_	_	_	_	_	_
+17	Munich	_	NOUN	_	_	_	_	_	_
+18	hirian	_	ADP	_	_	_	_	_	_
+19	(	_	PUNCT	_	_	_	_	_	_
+20	ekialdean	_	NOUN	_	_	_	_	_	_
+21	)	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-180
+1	Imazek	_	PROPN	_	_	_	_	_	_
+2	Jaurlaritza	_	PROPN	_	_	_	_	_	_
+3	aurrean	_	ADV	_	_	_	_	_	_
+4	egindako	_	PART	_	_	_	_	_	_
+5	gaitzespen	_	NOUN	_	_	_	_	_	_
+6	kontzentrazioan	_	NOUN	_	_	_	_	_	_
+7	egin	_	VERB	_	_	_	_	_	_
+8	zituen	_	AUX	_	_	_	_	_	_
+9	adierazpenok	_	NOUN	_	_	_	_	_	_
+10	,	_	PUNCT	_	_	_	_	_	_
+11	eta	_	CCONJ	_	_	_	_	_	_
+12	hildakoen	_	NOUN	_	_	_	_	_	_
+13	senitartekoei	_	NOUN	_	_	_	_	_	_
+14	„	_	PUNCT	_	_	_	_	_	_
+15	euskal	_	ADJ	_	_	_	_	_	_
+16	gizartearen	_	NOUN	_	_	_	_	_	_
+17	gehiekoaren	_	NOUN	_	_	_	_	_	_
+18	elkartasuna	_	NOUN	_	_	_	_	_	_
+19	“	_	PUNCT	_	_	_	_	_	_
+20	igorri	_	NOUN	_	_	_	_	_	_
+21	zien	_	AUX	_	_	_	_	_	_
+22	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-181
+1	Kanpoko	_	PROPN	_	_	_	_	_	_
+2	hormak	_	VERB	_	_	_	_	_	_
+3	lau	_	ADV	_	_	_	_	_	_
+4	kontra-horma	_	NOUN	_	_	_	_	_	_
+5	txikiz	_	ADV	_	_	_	_	_	_
+6	indartuta	_	ADJ	_	_	_	_	_	_
+7	daude	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-182
+1	Bada	_	AUX	_	_	_	_	_	_
+2	garaia	_	VERB	_	_	_	_	_	_
+3	prozesu	_	NOUN	_	_	_	_	_	_
+4	hauetan	_	ADV	_	_	_	_	_	_
+5	berme	_	ADJ	_	_	_	_	_	_
+6	juridikoak	_	ADJ	_	_	_	_	_	_
+7	exijitzeko	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-183
+1	adierazi	_	PROPN	_	_	_	_	_	_
+2	zion	_	PROPN	_	_	_	_	_	_
+3	,	_	PUNCT	_	_	_	_	_	_
+4	ordea	_	PROPN	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	batasuna	_	NOUN	_	_	_	_	_	_
+7	ahaztu	_	VERB	_	_	_	_	_	_
+8	behar	_	NOUN	_	_	_	_	_	_
+9	zuela	_	CCONJ	_	_	_	_	_	_
+10	eta	_	PROPN	_	_	_	_	_	_
+11	aoa	_	VERB	_	_	_	_	_	_
+12	itxi	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-184
+1	Gogo	_	PROPN	_	_	_	_	_	_
+2	itzela	_	PROPN	_	_	_	_	_	_
+3	dut	_	PRON	_	_	_	_	_	_
+4	aurtengo	_	VERB	_	_	_	_	_	_
+5	Ligan	_	PROPN	_	_	_	_	_	_
+6	debutatzeko	_	VERB	_	_	_	_	_	_
+7	baina	_	ADV	_	_	_	_	_	_
+8	pazientzia	_	NOUN	_	_	_	_	_	_
+9	izen	_	NOUN	_	_	_	_	_	_
+10	beharko	_	AUX	_	_	_	_	_	_
+11	dut	_	PRON	_	_	_	_	_	_
+
+# sent_id = synthetic-185
+1	Hornitzeko	_	VERB	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	80eko	_	NUM	_	_	_	_	_	_
+4	amaieran	_	ADV	_	_	_	_	_	_
+5	orduko	_	ADV	_	_	_	_	_	_
+6	alderriz	_	ADV	_	_	_	_	_	_
+7	beldurtu	_	VERB	_	_	_	_	_	_
+8	ondoren	_	ADV	_	_	_	_	_	_
+9	,	_	PUNCT	_	_	_	_	_	_
+10	Gobernuan	_	PROPN	_	_	_	_	_	_
+11	sartu	_	VERB	_	_	_	_	_	_
+12	ziren	_	AUX	_	_	_	_	_	_
+13	,	_	PUNCT	_	_	_	_	_	_
+14	koalizioan	_	NOUN	_	_	_	_	_	_
+15	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-186
+1	BONBA-auto	_	PROPN	_	_	_	_	_	_
+2	batek	_	PROPN	_	_	_	_	_	_
+3	eztanda	_	PROPN	_	_	_	_	_	_
+4	egin	_	VERB	_	_	_	_	_	_
+5	zuen	_	PRON	_	_	_	_	_	_
+6	atzo	_	PRON	_	_	_	_	_	_
+7	Tbilisi	_	PROPN	_	_	_	_	_	_
+8	hiriburuan	_	ADJ	_	_	_	_	_	_
+9	,	_	PUNCT	_	_	_	_	_	_
+10	eta	_	CCONJ	_	_	_	_	_	_
+11	Defentsa	_	PROPN	_	_	_	_	_	_
+12	ministroaren	_	NOUN	_	_	_	_	_	_
+13	anaia	_	NOUN	_	_	_	_	_	_
+14	Guram	_	PROPN	_	_	_	_	_	_
+15	Tevsadze	_	PROPN	_	_	_	_	_	_
+16	hil	_	VERB	_	_	_	_	_	_
+17	zuen	_	PRON	_	_	_	_	_	_
+18	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-187
+1	Orain	_	PROPN	_	_	_	_	_	_
+2	ere	_	ADV	_	_	_	_	_	_
+3	erritmo	_	NOUN	_	_	_	_	_	_
+4	asko	_	VERB	_	_	_	_	_	_
+5	sartu	_	VERB	_	_	_	_	_	_
+6	ditzu	_	VERB	_	_	_	_	_	_
+7	diskoan	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-188
+1	Atzokoak	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	baina	_	ADV	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	mugak	_	NOUN	_	_	_	_	_	_
+6	gainditu	_	VERB	_	_	_	_	_	_
+7	zituen	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-189
+1	Herri	_	PROPN	_	_	_	_	_	_
+2	batzuetan	_	ADP	_	_	_	_	_	_
+3	eliza	_	NOUN	_	_	_	_	_	_
+4	berak	_	PRON	_	_	_	_	_	_
+5	,	_	PUNCT	_	_	_	_	_	_
+6	bere	_	PRON	_	_	_	_	_	_
+7	zerbitzurako	_	ADJ	_	_	_	_	_	_
+8	izen	_	NOUN	_	_	_	_	_	_
+9	ditu	_	VERB	_	_	_	_	_	_
+10	bere	_	PRON	_	_	_	_	_	_
+11	jabegoko	_	NOUN	_	_	_	_	_	_
+12	diren	_	VERB	_	_	_	_	_	_
+13	halako	_	ADV	_	_	_	_	_	_
+14	karrakak	_	NOUN	_	_	_	_	_	_
+15	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-190
+1	Herrian	_	PROPN	_	_	_	_	_	_
+2	eliza	_	PROPN	_	_	_	_	_	_
+3	berak	_	NOUN	_	_	_	_	_	_
+4	bere	_	PRON	_	_	_	_	_	_
+5	zerbitzurako	_	NOUN	_	_	_	_	_	_
+6	izen	_	NOUN	_	_	_	_	_	_
+7	ditu	_	VERB	_	_	_	_	_	_
+8	bere	_	PRON	_	_	_	_	_	_
+9	jabegoko	_	NOUN	_	_	_	_	_	_
+10	diren	_	VERB	_	_	_	_	_	_
+11	halako	_	ADV	_	_	_	_	_	_
+12	karrakak	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-191
+1	Ez	_	PROPN	_	_	_	_	_	_
+2	sinetsizkoa	_	PROPN	_	_	_	_	_	_
+3	dun	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-192
+1	Orain	_	PROPN	_	_	_	_	_	_
+2	hirugarren	_	NUM	_	_	_	_	_	_
+3	fase	_	NOUN	_	_	_	_	_	_
+4	bat	_	PRON	_	_	_	_	_	_
+5	irekitzen	_	VERB	_	_	_	_	_	_
+6	da	_	AUX	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	Nafarri	_	PROPN	_	_	_	_	_	_
+9	dagoion	_	VERB	_	_	_	_	_	_
+10	legeriaren	_	NOUN	_	_	_	_	_	_
+11	eremu	_	NOUN	_	_	_	_	_	_
+12	territoriala	_	NOUN	_	_	_	_	_	_
+13	eta	_	CCONJ	_	_	_	_	_	_
+14	materiala	_	NOUN	_	_	_	_	_	_
+15	finkatu	_	VERB	_	_	_	_	_	_
+16	beharko	_	AUX	_	_	_	_	_	_
+17	delarik	_	PART	_	_	_	_	_	_
+18	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-193
+1	Hitzak	_	PROPN	_	_	_	_	_	_
+2	erabiltzen	_	VERB	_	_	_	_	_	_
+3	du	_	AUX	_	_	_	_	_	_
+4	zinemaldian	_	NOUN	_	_	_	_	_	_
+5	eta	_	CCONJ	_	_	_	_	_	_
+6	bidea	_	NOUN	_	_	_	_	_	_
+7	izenetan	_	NOUN	_	_	_	_	_	_
+8	erakutsi	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-194
+1	KPMG	_	PROPN	_	_	_	_	_	_
+2	bazkide	_	PROPN	_	_	_	_	_	_
+3	batek	_	PROPN	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	Preben	_	PROPN	_	_	_	_	_	_
+6	Sorensenek	_	PROPN	_	_	_	_	_	_
+7	,	_	PUNCT	_	_	_	_	_	_
+8	eman	_	PROPN	_	_	_	_	_	_
+9	zion	_	PROPN	_	_	_	_	_	_
+10	saria	_	PROPN	_	_	_	_	_	_
+11	Maria	_	PROPN	_	_	_	_	_	_
+12	Iturriagagoitiari	_	PROPN	_	_	_	_	_	_
+13	(	_	PUNCT	_	_	_	_	_	_
+14	korporazioko	_	PROPN	_	_	_	_	_	_
+15	lehendakaria	_	PROPN	_	_	_	_	_	_
+16	eta	_	PROPN	_	_	_	_	_	_
+17	Nafarroako	_	PROPN	_	_	_	_	_	_
+18	Gobernuko	_	PROPN	_	_	_	_	_	_
+19	Industri	_	PROPN	_	_	_	_	_	_
+20	sailburua	_	PROPN	_	_	_	_	_	_
+21	bera	_	PROPN	_	_	_	_	_	_
+22	)	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-195
+1	Ile	_	PROPN	_	_	_	_	_	_
+2	beltz	_	PROPN	_	_	_	_	_	_
+3	ugaria	_	PROPN	_	_	_	_	_	_
+4	txukun	_	PROPN	_	_	_	_	_	_
+5	ebakita	_	PROPN	_	_	_	_	_	_
+6	eta	_	ADV	_	_	_	_	_	_
+7	orraztuta	_	VERB	_	_	_	_	_	_
+8	zeraman	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-196
+1	nagusia	_	PROPN	_	_	_	_	_	_
+2	elkarri	_	PROPN	_	_	_	_	_	_
+3	lagunduko	_	ADJ	_	_	_	_	_	_
+4	dugu	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-197
+1	Gaztelanean	_	PROPN	_	_	_	_	_	_
+2	hartutako	_	ADJ	_	_	_	_	_	_
+3	neurrien	_	NOUN	_	_	_	_	_	_
+4	ondorio	_	NOUN	_	_	_	_	_	_
+5	ekonomiko	_	ADJ	_	_	_	_	_	_
+6	eta	_	CCONJ	_	_	_	_	_	_
+7	sozialak	_	ADJ	_	_	_	_	_	_
+8	gogor	_	ADV	_	_	_	_	_	_
+9	gaitzetsi	_	VERB	_	_	_	_	_	_
+10	zituzten	_	VERB	_	_	_	_	_	_
+11	atzo	_	ADV	_	_	_	_	_	_
+12	Euskal	_	PROPN	_	_	_	_	_	_
+13	Herriko	_	PROPN	_	_	_	_	_	_
+14	kideek	_	NOUN	_	_	_	_	_	_
+
+# sent_id = synthetic-198
+1	Entzierro	_	PROPN	_	_	_	_	_	_
+2	piloa	_	PROPN	_	_	_	_	_	_
+3	egina	_	PROPN	_	_	_	_	_	_
+4	nago	_	VERB	_	_	_	_	_	_
+5	ni	_	ADV	_	_	_	_	_	_
+6	entzierrozale	_	PROPN	_	_	_	_	_	_
+7	itsua	_	ADV	_	_	_	_	_	_
+8	naiz	_	VERB	_	_	_	_	_	_
+
+# sent_id = synthetic-199
+1	Akziodunentzat	_	PROPN	_	_	_	_	_	_
+2	,	_	PUNCT	_	_	_	_	_	_
+3	ordea	_	NOUN	_	_	_	_	_	_
+4	,	_	PUNCT	_	_	_	_	_	_
+5	garrantzitsuena	_	ADJ	_	_	_	_	_	_
+6	enpresaren	_	NOUN	_	_	_	_	_	_
+7	proiektuaren	_	NOUN	_	_	_	_	_	_
+8	etorkizuna	_	NOUN	_	_	_	_	_	_
+9	da	_	VERB	_	_	_	_	_	_
+10	,	_	PUNCT	_	_	_	_	_	_
+11	Garridoren	_	PROPN	_	_	_	_	_	_
+12	hitzetan	_	NOUN	_	_	_	_	_	_
+13	.	_	PUNCT	_	_	_	_	_	_
+
+# sent_id = synthetic-200
+1	LURRA	_	PROPN	_	_	_	_	_	_
+2	ARGALDU	_	PROPN	_	_	_	_	_	_
+3	ET	_	CCONJ	_	_	_	_	_	_
+4	GORRI	_	PROPN	_	_	_	_	_	_
+

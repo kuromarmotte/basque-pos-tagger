@@ -1,0 +1,12 @@
+{
+  "generated": 317,
+  "accepted": 200,
+  "disagreements": 1538,
+  "kept": 19,
+  "revised": 2,
+  "uncertain": 1517,
+  "duplicates": 80,
+  "generation_errors": 0,
+  "annotation_errors": 37,
+  "decision_errors": 0
+}
