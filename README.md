@@ -249,7 +249,7 @@ Ces améliorations sont des directions possibles pour la suite et ne font pas pa
 
 ---
 
-## 11. Remerciements et sources de données
+## 11. Sources de données
 
 Ce projet utilise le treebank UD Basque-BDT développé par la communauté Universal Dependencies et ses contributeurs.
 
