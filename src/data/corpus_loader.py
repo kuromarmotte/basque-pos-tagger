@@ -8,14 +8,14 @@ COLUMNS = ["sentence_id", "token_id", "form", "upos", "feats"]
 
 def load_conllu(file_path: str | Path) -> pd.DataFrame:
     """
-    Charge un fichier CoNLL-U et extrait les informations des tokens.
+    Load a CoNLL-U file and extract token information.
 
-    Chaque token contient :
-        sentence_id : identifiant de la phrase
-        token_id    : position du token dans la phrase
-        form        : forme écrite du token
-        upos        : catégorie grammaticale
-        feats       : traits morphologiques (dictionnaire ou None)
+    Each token contains:
+        sentence_id : sentence identifier
+        token_id    : token position within the sentence
+        form        : written form of the token
+        upos        : part-of-speech category
+        feats       : morphological features (dictionary or None)
     """
 
     tokens = []
@@ -23,8 +23,8 @@ def load_conllu(file_path: str | Path) -> pd.DataFrame:
     with Path(file_path).open(encoding="utf-8") as file:
         for sentence_id, sentence in enumerate(parse_incr(file), start=1):
             for token in sentence:
-                # On ignore les lignes qui ne représentent
-                # pas des tokens ordinaires.
+                # Ignore lines that do not represent
+                # ordinary tokens.
                 if not isinstance(token["id"], int):
                     continue
 
@@ -45,31 +45,31 @@ def load_conllu(file_path: str | Path) -> pd.DataFrame:
 
 def clean_conllu(df: pd.DataFrame) -> pd.DataFrame:
     """
-    Nettoie les données extraites du fichier CoNLL-U.
+    Clean the data extracted from the CoNLL-U file.
 
-    Les colonnes sentence_id, token_id, form et upos sont
-    obligatoires. La colonne feats est facultative.
+    The sentence_id, token_id, form and upos columns are
+    required. The feats column is optional.
     """
 
     required_columns = {"sentence_id", "token_id", "form", "upos"}
     missing_columns = required_columns - set(df.columns)
 
     if missing_columns:
-        raise ValueError(f"Colonnes manquantes : {sorted(missing_columns)}")
+        raise ValueError(f"Missing columns: {sorted(missing_columns)}")
 
     df = df.copy()
 
-    # Suppression des formes manquantes
+    # Remove missing forms
     df = df.dropna(subset=["form"])
 
-    # Suppression des espaces superflus
+    # Remove leading and trailing whitespace
     df["form"] = df["form"].str.strip()
 
-    # Suppression des formes vides
+    # Remove empty forms
     df = df[df["form"].ne("")]
 
-    # Les étiquettes UPOS sont indispensables à l'entraînement.
+    # UPOS tags are required for training.
     if df["upos"].isna().any() or df["upos"].eq("").any():
-        raise ValueError("Certaines annotations UPOS sont manquantes.")
+        raise ValueError("Some UPOS annotations are missing.")
 
     return df.reset_index(drop=True)

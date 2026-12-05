@@ -9,18 +9,18 @@ from sklearn.metrics import (
 
 def compute_pos_metrics(eval_prediction):
     """
-    Calcule les métriques d'évaluation du POS tagger.
+    Compute the evaluation metrics for the POS tagger.
 
-    Les positions associées au label -100 sont ignorées,
-    car elles correspondent aux tokens spéciaux ou aux sous-tokens.
+    Positions associated with the -100 label are ignored,
+    as they correspond to special tokens or subtokens.
 
     Args:
-        eval_prediction: Objet contenant les prédictions du modèle
-            et les labels de référence.
+        eval_prediction: Object containing the model predictions
+            and the reference labels.
 
     Returns:
-        dict: Accuracy, précision macro, rappel macro,
-            F1 macro et F1 pondéré.
+        dict: Accuracy, macro precision, macro recall,
+            macro F1 and weighted F1.
     """
     predictions = eval_prediction.predictions
     labels = eval_prediction.label_ids

@@ -3,30 +3,30 @@ import pandas as pd
 
 def build_pos_dataset(df: pd.DataFrame) -> list[dict]:
     """
-    Construit un dataset destiné à l'entraînement et à l'évaluation
-    d'un modèle de POS-tagging.
+    Build a dataset for training and evaluating
+    a POS-tagging model.
 
     Args:
-    pd.DataFrame [token, sentence_id, token_id, form et upos].
+    pd.DataFrame [token, sentence_id, token_id, form and upos].
 
     Process:
-        DataFrame (1 ligne = 1 token)
-        -> vérification des colonnes nécessaires
-        -> regroupement des tokens par sentence_id
-        -> tri des tokens selon leur token_id
-        -> extraction des formes et de leurs étiquettes UPOS
-        -> création d'un exemple par phrase
+        DataFrame (1 row = 1 token)
+        -> check required columns
+        -> group tokens by sentence_id
+        -> sort tokens by token_id
+        -> extract forms and their UPOS tags
+        -> create one example per sentence
 
-    Chaque exemple contient :
-        tokens    = liste des formes de la phrase
-        upos_tags = liste des catégories grammaticales correspondantes
-        feats     : traits morphologiques
+    Each example contains:
+        tokens    = list of sentence forms
+        upos_tags = list of corresponding part-of-speech categories
+        feats     : morphological features
 
     Returns:
-        list[dict] : liste d'exemples annotés,
-        avec 1 élément = 1 phrase.
+        list[dict] : list of annotated examples,
+        with 1 element = 1 sentence.
 
-        Exemple :
+        Example:
         {
             "tokens": ["Gaur", "etxera", "joan"],
             "upos_tags": ["ADV", "NOUN", "VERB"]
@@ -37,15 +37,15 @@ def build_pos_dataset(df: pd.DataFrame) -> list[dict]:
     missing_columns = required_columns - set(df.columns)
 
     if missing_columns:
-        raise ValueError(f"Colonnes manquantes : {sorted(missing_columns)}")
+        raise ValueError(f"Missing columns: {sorted(missing_columns)}")
 
     dataset = []
 
-    # Regroupement des tokens par phrase
+    # Group tokens by sentence
     for _, sentence in df.groupby("sentence_id", sort=True):
         sentence = sentence.sort_values("token_id")
 
-        # Compatibilité avec les anciens DataFrames sans colonne feats
+        # Compatibility with older DataFrames without a feats column
         if "feats" in sentence.columns:
             feats = sentence["feats"].tolist()
         else:
@@ -60,4 +60,3 @@ def build_pos_dataset(df: pd.DataFrame) -> list[dict]:
         )
 
     return dataset
-

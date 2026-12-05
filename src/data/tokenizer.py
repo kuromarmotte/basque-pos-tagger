@@ -10,72 +10,68 @@ def tokenize_and_align_labels(
 ) -> dict[str, list]:
     """
     Args:
-        Exemple :
-                {
-                    "tokens": ["Gaur", "etxera", "joan"],
-                    "upos_tags": ["ADV", "NOUN", "VERB"]
-                }
+        Example:
+            {
+                "tokens": ["Gaur", "etxera", "joan"],
+                "upos_tags": ["ADV", "NOUN", "VERB"]
+            }
 
-        tokenizer : tokenizer Hugging Face associé au modèle XLM-RoBERTa.
+        tokenizer : Hugging Face tokenizer associated with the XLM-RoBERTa model.
 
         label2id = UPOS -> id
 
-        max_length : longueur maximale de la séquence après tokenisation,
-            tokens spéciaux compris.
+        max_length : maximum sequence length after tokenization,
+            including special tokens.
 
     Process:
-        - Vérification des données et du tokenizer.
-        - Conversion des catégories UPOS en identifiants numériques.
-        - Tokenisation des phrases en conservant la séparation des mots.
-        - Attribution du label au premier sous-token de chaque mot.
-        - Attribution de -100 aux sous-tokens suivants et aux tokens spéciaux.
+        - Validate the data and the tokenizer.
+        - Convert UPOS categories into numerical IDs.
+        - Tokenize sentences while preserving word boundaries.
+        - Assign the label to the first subtoken of each word.
+        - Assign -100 to subsequent subtokens and special tokens.
 
     Returns:
-        dict : dictionnaire contenant notamment :
-            - input_ids : ids des sous tokens
-            - attention_mask : masque indiquant les positions utiles.
-            - labels : ids des UPOS alignés sur les sous-tokens.
+        dict : dictionary containing, among other things:
+            - input_ids : subtoken IDs
+            - attention_mask : mask indicating relevant positions.
+            - labels : UPOS IDs aligned with the subtokens.
 
     Note:
-        La valeur -100 indique à la fonction de perte de ne pas
-        prendre en compte la position correspondante.
+        The value -100 tells the loss function to ignore
+        the corresponding position.
     """
 
     if not examples:
-        raise ValueError("Le jeu d'exemples est vide.")
+        raise ValueError("The dataset is empty.")
 
     if not getattr(tokenizer, "is_fast", False):
-        raise ValueError(
-            "Un tokenizer Fast est nécessaire pour récupérer les word_ids."
-        )
+        raise ValueError("A Fast tokenizer is required to retrieve word_ids.")
 
     if max_length <= 0:
-        raise ValueError("max_length doit être strictement positif.")
+        raise ValueError("max_length must be strictly positive.")
 
     if not label2id:
-        raise ValueError("Le dictionnaire label2id est vide.")
+        raise ValueError("The label2id dictionary is empty.")
 
     all_tokens = []
     all_labels = []
 
     for example in examples:
         if "tokens" not in example or "upos_tags" not in example:
-            raise ValueError("Chaque exemple doit contenir 'tokens' et 'upos_tags'.")
+            raise ValueError("Each example must contain 'tokens' and 'upos_tags'.")
 
         tokens = example["tokens"]
         upos_tags = example["upos_tags"]
 
         if len(tokens) != len(upos_tags):
-            raise ValueError(
-                "Le nombre de tokens et de labels UPOS doit être identique."
-            )
+            raise ValueError("The number of tokens and UPOS labels must be identical.")
 
         if not tokens:
-            raise ValueError("Une phrase ne peut pas être vide.")
+            raise ValueError("A sentence cannot be empty.")
 
         unknown_labels = set(upos_tags) - set(label2id)
         if unknown_labels:
-            raise ValueError(f"Labels UPOS inconnus : {sorted(unknown_labels)}")
+            raise ValueError(f"Unknown UPOS labels: {sorted(unknown_labels)}")
 
         all_tokens.append(list(tokens))
         all_labels.append([label2id[label] for label in upos_tags])

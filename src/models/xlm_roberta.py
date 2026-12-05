@@ -14,23 +14,23 @@ def load_pos_tagger(
         id2label = id -> UPOS
 
     Process:
-        - Vérification de la cohérence des mappings.
-        - Chargement du modèle XLM-RoBERTa pré-entraîné.
-        - Ajout d'une tête de classification avec une sortie par catégorie UPOS.
+        - Check the consistency of the mappings.
+        - Load the pre-trained XLM-RoBERTa model.
+        - Add a classification head with one output per UPOS category.
 
     Returns:
-        Modèle XLM-RoBERTa configuré pour le POS-tagging.
+        XLM-RoBERTa model configured for POS tagging.
     """
 
     if not label2id or not id2label:
-        raise ValueError("Les mappings UPOS ne peuvent pas être vides.")
+        raise ValueError("UPOS mappings cannot be empty.")
 
     if len(label2id) != len(id2label):
-        raise ValueError("Les mappings UPOS ont des tailles différentes.")
+        raise ValueError("UPOS mappings have different sizes.")
 
     for label, idx in label2id.items():
         if id2label.get(idx) != label:
-            raise ValueError("Les mappings UPOS ne sont pas cohérents.")
+            raise ValueError("UPOS mappings are inconsistent.")
 
     model = AutoModelForTokenClassification.from_pretrained(
         MODEL_NAME,

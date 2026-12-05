@@ -6,18 +6,18 @@ from src.evaluation.metrics import compute_pos_metrics
 
 class POSDataset(Dataset):
     """
-    Représente un jeu de données destiné à la classification de tokens.
+    Represents a dataset intended for token classification.
 
-    Chaque exemple contient les identifiants des tokens, le masque
-    d'attention et les labels UPOS correspondants.
+    Each example contains token IDs, the attention mask
+    and the corresponding UPOS labels.
 
     Args:
-        tokenized_data (dict): Dictionnaire contenant les séquences
-            tokenisées, les masques d'attention et les labels alignés.
+        tokenized_data (dict): Dictionary containing the tokenized
+            sequences, attention masks and aligned labels.
 
     Returns:
-        Un exemple contenant input_ids, attention_mask et labels
-        pour une phrase donnée.
+        An example containing input_ids, attention_mask and labels
+        for a given sentence.
     """
 
     def __init__(self, tokenized_data):
@@ -26,11 +26,11 @@ class POSDataset(Dataset):
         self.labels = tokenized_data["labels"]
 
     def __len__(self):
-        """Renvoie le nombre de phrases dans le jeu de données."""
+        """Returns the number of sentences in the dataset."""
         return len(self.input_ids)
 
     def __getitem__(self, index):
-        """Renvoie les données tokenisées d'une phrase."""
+        """Returns the tokenized data for a sentence."""
         return {
             "input_ids": self.input_ids[index],
             "attention_mask": self.attention_mask[index],
@@ -40,18 +40,17 @@ class POSDataset(Dataset):
 
 def create_data_collator(tokenizer):
     """
-    Le collateur ajoute dynamiquement du padding aux séquences
-    d'entrée et à leurs labels afin que toutes les séquences
-    d'un même batch aient la même longueur.
+    The collator dynamically adds padding to input sequences
+    and their labels so that all sequences in the same batch
+    have the same length.
 
     Args:
-        tokenizer: Tokenizer Hugging Face utilisé pour compléter
-            les séquences.
+        tokenizer: Hugging Face tokenizer used to pad
+            the sequences.
 
     Returns:
-        DataCollatorForTokenClassification: Un collateur qui prépare
-        les batches de séquences tokenisées pour l'entraînement
-        du modèle.
+        DataCollatorForTokenClassification: A collator that prepares
+        batches of tokenized sequences for model training.
     """
 
     return DataCollatorForTokenClassification(
@@ -68,17 +67,17 @@ def create_trainer(
     output_dir="outputs/pos-tagger",
 ):
     """
-    Configure le Trainer Hugging Face pour le fine-tuning du POS tagger.
+    Configures the Hugging Face Trainer for POS tagger fine-tuning.
 
     Args:
-        model: Modèle de classification de tokens à entraîner.
-        train_dataset: Jeu de données utilisé pour l'entraînement.
-        dev_dataset: Jeu de données utilisé pour la validation.
-        tokenizer: Tokenizer associé au modèle.
-        output_dir (str): Répertoire de sauvegarde des résultats.
+        model: Token classification model to be trained.
+        train_dataset: Dataset used for training.
+        dev_dataset: Dataset used for validation.
+        tokenizer: Tokenizer associated with the model.
+        output_dir (str): Directory where results are saved.
 
     Returns:
-        Trainer: Objet configuré pour entraîner et évaluer le modèle.
+        Trainer: Object configured to train and evaluate the model.
     """
 
     training_args = TrainingArguments(
